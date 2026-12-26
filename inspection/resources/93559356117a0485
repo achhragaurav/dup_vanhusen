@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <path id="hq9yw1961a" d="m36.53 21 1.061 1.06-9.47 9.47 9.47 9.47-1.06 1.06L26 31.53z"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <use fill="#000" fill-rule="nonzero" xlink:href="#hq9yw1961a"/>   
+    </g>
+</svg>

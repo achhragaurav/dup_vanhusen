@@ -1,0 +1,41 @@
+{
+  "results": [
+    [
+      "fresh-login",
+      true
+    ],
+    [
+      "markup",
+      true
+    ],
+    [
+      "hero",
+      true
+    ],
+    [
+      "menu",
+      true
+    ],
+    [
+      "tabs-and-wishlist",
+      true
+    ],
+    [
+      "filter",
+      true
+    ],
+    [
+      "buy",
+      true
+    ],
+    [
+      "stores",
+      true
+    ],
+    [
+      "mobile-drawer",
+      true
+    ]
+  ],
+  "errors": []
+}

@@ -1,0 +1,14 @@
+<svg width="50" height="50" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <path d="M7.794 0A7.794 7.794 0 0 1 13.7 12.878l4.453 4.537-.837.82-4.445-4.528A7.794 7.794 0 1 1 7.794 0zm0 1.172a6.622 6.622 0 1 0 0 13.244 6.622 6.622 0 0 0 0-13.244z" id="y8qui0e0aa"/>
+    </defs>
+    <g transform="translate(15.04 15.04)" fill="none" fill-rule="evenodd">
+        <mask id="op7kb6adwb" fill="#fff">
+            <use xlink:href="#y8qui0e0aa"/>
+        </mask>
+        <use fill="#1E1E19" fill-rule="nonzero" xlink:href="#y8qui0e0aa"/>
+        <g mask="url(#op7kb6adwb)" fill="#FFF">
+            <path d="M-15.04-15.04h50v50h-50z"/>
+        </g>
+    </g>
+</svg>

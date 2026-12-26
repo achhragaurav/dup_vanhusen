@@ -1,0 +1,8 @@
+<svg width="25" height="25" viewBox="0 0 25 25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <path d="M12.431 7.987a.287.287 0 0 1 .528 0l1.304 3.042h3.027c.247 0 .375.287.222.47l-.019.02-2.182 2.183.88 3.518a.287.287 0 0 1-.423.319l-.023-.016-3.05-2.178-3.05 2.178a.287.287 0 0 1-.45-.275l.005-.028.88-3.518-2.183-2.183a.287.287 0 0 1 .175-.489l.028-.001h3.027z" id="sg091mvlaa"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <use fill="#C59A37" fill-rule="nonzero" xlink:href="#sg091mvlaa"/>
+    </g>
+</svg>

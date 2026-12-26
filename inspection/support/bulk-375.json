@@ -1,0 +1,6095 @@
+{
+ "path": "/bulkorder",
+ "status": 200,
+ "events": {
+  "window": [
+   [
+    "mousedown",
+    true,
+    false
+   ],
+   [
+    "load",
+    true,
+    false
+   ],
+   [
+    "pagehide",
+    false,
+    false
+   ],
+   [
+    "pageshow",
+    false,
+    false
+   ],
+   [
+    "pageshow",
+    false,
+    false
+   ],
+   [
+    "pageshow",
+    false,
+    false
+   ],
+   [
+    "message",
+    false,
+    false
+   ],
+   [
+    "message",
+    false,
+    false
+   ],
+   [
+    "message",
+    false,
+    false
+   ],
+   [
+    "scroll",
+    false,
+    false
+   ],
+   [
+    "scroll",
+    false,
+    false
+   ],
+   [
+    "online",
+    false,
+    false
+   ],
+   [
+    "offline",
+    false,
+    false
+   ],
+   [
+    "error",
+    false,
+    false
+   ],
+   [
+    "unhandledrejection",
+    false,
+    false
+   ],
+   [
+    "popstate",
+    false,
+    false
+   ],
+   [
+    "popstate",
+    false,
+    false
+   ],
+   [
+    "hashchange",
+    false,
+    false
+   ],
+   [
+    "hashchange",
+    false,
+    false
+   ],
+   [
+    "load",
+    false,
+    false
+   ],
+   [
+    "beforeunload",
+    false,
+    false
+   ]
+  ],
+  "document": [
+   [
+    "DOMContentLoaded",
+    true,
+    false
+   ],
+   [
+    "abort",
+    true,
+    false
+   ],
+   [
+    "auxclick",
+    true,
+    false
+   ],
+   [
+    "beforetoggle",
+    true,
+    false
+   ],
+   [
+    "cancel",
+    true,
+    false
+   ],
+   [
+    "canplay",
+    true,
+    false
+   ],
+   [
+    "canplaythrough",
+    true,
+    false
+   ],
+   [
+    "click",
+    true,
+    false
+   ],
+   [
+    "close",
+    true,
+    false
+   ],
+   [
+    "contextmenu",
+    true,
+    false
+   ],
+   [
+    "copy",
+    true,
+    false
+   ],
+   [
+    "cut",
+    true,
+    false
+   ],
+   [
+    "drag",
+    true,
+    false
+   ],
+   [
+    "dragend",
+    true,
+    false
+   ],
+   [
+    "dragenter",
+    true,
+    false
+   ],
+   [
+    "dragexit",
+    true,
+    false
+   ],
+   [
+    "dragleave",
+    true,
+    false
+   ],
+   [
+    "dragover",
+    true,
+    false
+   ],
+   [
+    "dragstart",
+    true,
+    false
+   ],
+   [
+    "drop",
+    true,
+    false
+   ],
+   [
+    "durationchange",
+    true,
+    false
+   ],
+   [
+    "emptied",
+    true,
+    false
+   ],
+   [
+    "encrypted",
+    true,
+    false
+   ],
+   [
+    "ended",
+    true,
+    false
+   ],
+   [
+    "error",
+    true,
+    false
+   ],
+   [
+    "gotpointercapture",
+    true,
+    false
+   ],
+   [
+    "input",
+    true,
+    false
+   ],
+   [
+    "invalid",
+    true,
+    false
+   ],
+   [
+    "keydown",
+    true,
+    false
+   ],
+   [
+    "keydown",
+    true,
+    false
+   ],
+   [
+    "keypress",
+    true,
+    false
+   ],
+   [
+    "keyup",
+    true,
+    false
+   ],
+   [
+    "load",
+    true,
+    false
+   ],
+   [
+    "loadeddata",
+    true,
+    false
+   ],
+   [
+    "loadedmetadata",
+    true,
+    false
+   ],
+   [
+    "loadstart",
+    true,
+    false
+   ],
+   [
+    "lostpointercapture",
+    true,
+    false
+   ],
+   [
+    "mousedown",
+    true,
+    false
+   ],
+   [
+    "mousemove",
+    true,
+    false
+   ],
+   [
+    "mouseout",
+    true,
+    false
+   ],
+   [
+    "mouseover",
+    true,
+    false
+   ],
+   [
+    "mouseup",
+    true,
+    false
+   ],
+   [
+    "paste",
+    true,
+    false
+   ],
+   [
+    "pause",
+    true,
+    false
+   ],
+   [
+    "play",
+    true,
+    false
+   ],
+   [
+    "playing",
+    true,
+    false
+   ],
+   [
+    "pointercancel",
+    true,
+    false
+   ],
+   [
+    "pointerdown",
+    true,
+    false
+   ],
+   [
+    "pointermove",
+    true,
+    false
+   ],
+   [
+    "pointerout",
+    true,
+    false
+   ],
+   [
+    "pointerover",
+    true,
+    false
+   ],
+   [
+    "pointerup",
+    true,
+    false
+   ],
+   [
+    "progress",
+    true,
+    false
+   ],
+   [
+    "ratechange",
+    true,
+    false
+   ],
+   [
+    "reset",
+    true,
+    false
+   ],
+   [
+    "resize",
+    true,
+    false
+   ],
+   [
+    "seeked",
+    true,
+    false
+   ],
+   [
+    "seeking",
+    true,
+    false
+   ],
+   [
+    "stalled",
+    true,
+    false
+   ],
+   [
+    "submit",
+    true,
+    false
+   ],
+   [
+    "suspend",
+    true,
+    false
+   ],
+   [
+    "timeupdate",
+    true,
+    false
+   ],
+   [
+    "touchcancel",
+    true,
+    false
+   ],
+   [
+    "touchend",
+    true,
+    false
+   ],
+   [
+    "touchstart",
+    true,
+    true
+   ],
+   [
+    "volumechange",
+    true,
+    false
+   ],
+   [
+    "scroll",
+    true,
+    false
+   ],
+   [
+    "toggle",
+    true,
+    false
+   ],
+   [
+    "touchmove",
+    true,
+    true
+   ],
+   [
+    "waiting",
+    true,
+    false
+   ],
+   [
+    "wheel",
+    true,
+    true
+   ],
+   [
+    "scrollend",
+    true,
+    false
+   ],
+   [
+    "animationend",
+    true,
+    false
+   ],
+   [
+    "animationiteration",
+    true,
+    false
+   ],
+   [
+    "animationstart",
+    true,
+    false
+   ],
+   [
+    "dblclick",
+    true,
+    false
+   ],
+   [
+    "focusin",
+    true,
+    false
+   ],
+   [
+    "focusout",
+    true,
+    false
+   ],
+   [
+    "transitionrun",
+    true,
+    false
+   ],
+   [
+    "transitionstart",
+    true,
+    false
+   ],
+   [
+    "transitioncancel",
+    true,
+    false
+   ],
+   [
+    "transitionend",
+    true,
+    false
+   ],
+   [
+    "change",
+    true,
+    false
+   ],
+   [
+    "compositionend",
+    true,
+    false
+   ],
+   [
+    "textInput",
+    true,
+    false
+   ],
+   [
+    "compositionstart",
+    true,
+    false
+   ],
+   [
+    "compositionupdate",
+    true,
+    false
+   ],
+   [
+    "DOMContentLoaded",
+    false,
+    false
+   ],
+   [
+    "auxclick",
+    false,
+    false
+   ],
+   [
+    "click",
+    false,
+    false
+   ],
+   [
+    "click",
+    false,
+    false
+   ],
+   [
+    "click",
+    false,
+    false
+   ],
+   [
+    "contextmenu",
+    false,
+    false
+   ],
+   [
+    "contextmenu",
+    false,
+    true
+   ],
+   [
+    "contextmenu",
+    false,
+    false
+   ],
+   [
+    "contextmenu",
+    false,
+    true
+   ],
+   [
+    "contextmenu",
+    false,
+    true
+   ],
+   [
+    "copy",
+    false,
+    false
+   ],
+   [
+    "cut",
+    false,
+    false
+   ],
+   [
+    "drag",
+    false,
+    false
+   ],
+   [
+    "dragend",
+    false,
+    false
+   ],
+   [
+    "dragenter",
+    false,
+    false
+   ],
+   [
+    "dragexit",
+    false,
+    false
+   ],
+   [
+    "dragleave",
+    false,
+    false
+   ],
+   [
+    "dragover",
+    false,
+    false
+   ],
+   [
+    "dragstart",
+    false,
+    false
+   ],
+   [
+    "drop",
+    false,
+    false
+   ],
+   [
+    "gotpointercapture",
+    false,
+    false
+   ],
+   [
+    "input",
+    false,
+    false
+   ],
+   [
+    "keydown",
+    false,
+    false
+   ],
+   [
+    "keypress",
+    false,
+    false
+   ],
+   [
+    "keyup",
+    false,
+    false
+   ],
+   [
+    "lostpointercapture",
+    false,
+    false
+   ],
+   [
+    "mousedown",
+    false,
+    false
+   ],
+   [
+    "mousemove",
+    false,
+    false
+   ],
+   [
+    "mouseout",
+    false,
+    false
+   ],
+   [
+    "mouseover",
+    false,
+    false
+   ],
+   [
+    "mouseup",
+    false,
+    false
+   ],
+   [
+    "paste",
+    false,
+    false
+   ],
+   [
+    "pointercancel",
+    false,
+    false
+   ],
+   [
+    "pointercancel",
+    false,
+    true
+   ],
+   [
+    "pointercancel",
+    false,
+    true
+   ],
+   [
+    "pointercancel",
+    false,
+    true
+   ],
+   [
+    "pointerdown",
+    false,
+    false
+   ],
+   [
+    "pointermove",
+    false,
+    false
+   ],
+   [
+    "pointermove",
+    false,
+    false
+   ],
+   [
+    "pointermove",
+    false,
+    false
+   ],
+   [
+    "pointermove",
+    false,
+    false
+   ],
+   [
+    "pointermove",
+    false,
+    false
+   ],
+   [
+    "pointerout",
+    false,
+    false
+   ],
+   [
+    "pointerout",
+    false,
+    true
+   ],
+   [
+    "pointerout",
+    false,
+    true
+   ],
+   [
+    "pointerout",
+    false,
+    true
+   ],
+   [
+    "pointerover",
+    false,
+    false
+   ],
+   [
+    "pointerup",
+    false,
+    false
+   ],
+   [
+    "pointerup",
+    false,
+    true
+   ],
+   [
+    "pointerup",
+    false,
+    true
+   ],
+   [
+    "pointerup",
+    false,
+    true
+   ],
+   [
+    "pointerup",
+    false,
+    true
+   ],
+   [
+    "reset",
+    false,
+    false
+   ],
+   [
+    "submit",
+    false,
+    false
+   ],
+   [
+    "touchcancel",
+    false,
+    false
+   ],
+   [
+    "touchcancel",
+    false,
+    true
+   ],
+   [
+    "touchcancel",
+    false,
+    true
+   ],
+   [
+    "touchcancel",
+    false,
+    true
+   ],
+   [
+    "touchend",
+    false,
+    false
+   ],
+   [
+    "touchend",
+    false,
+    true
+   ],
+   [
+    "touchend",
+    false,
+    true
+   ],
+   [
+    "touchend",
+    false,
+    true
+   ],
+   [
+    "touchstart",
+    false,
+    true
+   ],
+   [
+    "touchstart",
+    false,
+    false
+   ],
+   [
+    "touchstart",
+    false,
+    false
+   ],
+   [
+    "touchstart",
+    false,
+    false
+   ],
+   [
+    "touchmove",
+    false,
+    true
+   ],
+   [
+    "touchmove",
+    false,
+    false
+   ],
+   [
+    "touchmove",
+    false,
+    false
+   ],
+   [
+    "touchmove",
+    false,
+    false
+   ],
+   [
+    "wheel",
+    false,
+    true
+   ],
+   [
+    "animationend",
+    false,
+    false
+   ],
+   [
+    "animationiteration",
+    false,
+    false
+   ],
+   [
+    "animationstart",
+    false,
+    false
+   ],
+   [
+    "dblclick",
+    false,
+    false
+   ],
+   [
+    "focusin",
+    false,
+    false
+   ],
+   [
+    "focusin",
+    false,
+    false
+   ],
+   [
+    "focusout",
+    false,
+    false
+   ],
+   [
+    "transitionrun",
+    false,
+    false
+   ],
+   [
+    "transitionstart",
+    false,
+    false
+   ],
+   [
+    "transitioncancel",
+    false,
+    false
+   ],
+   [
+    "transitionend",
+    false,
+    false
+   ],
+   [
+    "change",
+    false,
+    false
+   ],
+   [
+    "compositionend",
+    false,
+    false
+   ],
+   [
+    "textInput",
+    false,
+    false
+   ],
+   [
+    "compositionstart",
+    false,
+    false
+   ],
+   [
+    "compositionupdate",
+    false,
+    false
+   ],
+   [
+    "pointerleave",
+    false,
+    true
+   ],
+   [
+    "pointerleave",
+    false,
+    true
+   ],
+   [
+    "pointerleave",
+    false,
+    true
+   ],
+   [
+    "growthbookpersist",
+    false,
+    false
+   ],
+   [
+    "growthbookrefresh",
+    false,
+    false
+   ],
+   [
+    "visibilitychange",
+    false,
+    false
+   ],
+   [
+    "visibilitychange",
+    false,
+    false
+   ],
+   [
+    "visibilitychange",
+    false,
+    false
+   ],
+   [
+    "growthbookdata",
+    false,
+    false
+   ]
+  ],
+  "document.querySelector(\"main\")": [],
+  "document.querySelector(\"main button\")": [
+   [
+    "click",
+    false,
+    false
+   ]
+  ],
+  "document.querySelector(\"main a\")": []
+ },
+ "assets": {
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/header_brand_logo_VH.png?auto=format": [
+   "45a396d052bfff18",
+   "image/webp",
+   1268
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/f05eda750a152760.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "07fbc0b58b66b971",
+   "text/css",
+   76085
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/626c5b835ca17bed.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "51233258bd485a1f",
+   "text/css",
+   19865
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/b1aca0b87bad88b9.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "b9dadf30da9ee003",
+   "text/css",
+   91172
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/2ef6f53bef3624cd.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "dab800f96dc7602d",
+   "text/css",
+   46916
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/2062786b702412af.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "c6eb0f90e7032ef4",
+   "text/css",
+   73002
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/4fb251faef4dac7e.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "630a2346fcdb43ac",
+   "text/css",
+   1881
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/fd07ba22fa7040a5.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "a0b480262a4f3dfb",
+   "text/css",
+   23429
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/f231189abe9bc8ee.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "bca77854bfb5c4c5",
+   "text/css",
+   62276
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/381d197f43a614dc.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "a5fd3e6d3572b5c2",
+   "text/css",
+   37340
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1794468952221.jpg?w=469&h=809&auto=format": [
+   "528c792578ba5a67",
+   "image/webp",
+   73630
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Regular.woff2": [
+   "cdfade595a4e7f24",
+   "binary/octet-stream",
+   17908
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1794468952221.jpg?w=375&h=647&auto=format": [
+   "a2c7fd58de619768",
+   "image/webp",
+   52282
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/b5f1f348d389086d.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "6ade429877050325",
+   "text/css",
+   20971
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/50cae09f11d7c87b.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "1fe2275eabefeef0",
+   "text/css",
+   3688
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/1b4ae12cc1031914.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "b588597e9cdc80ef",
+   "text/css",
+   2528
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/d7538dfb6c39de2a.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "19f52fe75f9c4e4c",
+   "text/css",
+   37186
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/sprite_logo_header_v5.png": [
+   "72a31f5ffc23f511",
+   "image/webp",
+   36774
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/icon_sprite.png": [
+   "00c96fa5a743cab1",
+   "image/webp",
+   15024
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Inter/Inter_Regular.woff2": [
+   "9ef8aee392f214b6",
+   "binary/octet-stream",
+   37716
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Heebo/Heebo-Regular.woff2": [
+   "ab91985808d9b015",
+   "application/font-woff2",
+   40160
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Medium.woff2": [
+   "7a5b8a5b0df33b0f",
+   "binary/octet-stream",
+   17908
+  ],
+  "https://vanheusenindia.abfrl.in/wifiIcon/wifiProblemIcon.svg": [
+   "44d32b7786f1b58f",
+   "image/svg+xml",
+   535
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/b627d8932f4de4e8.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "fd94e19e7197bd97",
+   "text/css",
+   22211
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_discovernewafterhours_1798034759590.jpg?w=420&h=536&auto=format": [
+   "fc70bf971e2ff8a9",
+   "image/webp",
+   47984
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_discovernewafterhours_1797756268908.jpg?w=420&h=536&auto=format": [
+   "5f8a5786539e7d05",
+   "image/webp",
+   45804
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_discovernewafterhours_1797756486991.jpg?w=420&h=536&auto=format": [
+   "400566756f24bf67",
+   "image/webp",
+   39914
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_discovernewafterhours_1797756399742.jpg?w=420&h=536&auto=format": [
+   "a6691faa8da8a12c",
+   "image/webp",
+   37792
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/location-pin-v11.png?auto=format": [
+   "431e68f848ded139",
+   "image/png",
+   470
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/chevron_arrow_right.svg": [
+   "f301e3b1d2f69d95",
+   "image/svg+xml",
+   990
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Loader/loader-VH.svg": [
+   "8938618a987f325d",
+   "image/svg+xml",
+   916
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/5f9fa14f8f321c0a.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "7670dea2594ed2d5",
+   "text/css",
+   87918
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/e1e9cb9318bc38bd.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "2a50ccee437fbb01",
+   "text/css",
+   32164
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Heebo/Heebo-Medium.woff2": [
+   "51799bd1b585cf42",
+   "application/font-woff2",
+   33856
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/closeIcon.svg": [
+   "058070ad6eba99bc",
+   "image/svg+xml",
+   483
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/logo-big-as-v3.svg": [
+   "23559325356abf8f",
+   "image/svg+xml",
+   2756
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1797490759355.jpg?w=469&h=809&auto=format": [
+   "45d0eae94c49561f",
+   "image/jpeg",
+   113525
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/LP_UpperCrestLogo.svg": [
+   "8724cf9e3607bc58",
+   "image/svg+xml",
+   62184
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/logo-big-vh-ac-new.svg": [
+   "794925dcb951a375",
+   "image/svg+xml",
+   1971
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/PE_logo_cart_login.png?auto=format": [
+   "cd0c287a6256be23",
+   "image/webp",
+   1730
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/sc_login-cart_logo.png?auto=format": [
+   "6b242368dda7c8b5",
+   "image/webp",
+   4168
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/RBK_logo_blue_1.svg": [
+   "e4073649f5816597",
+   "image/svg+xml",
+   4446
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/americanEagle_logo.svg": [
+   "735de8baa9acb9aa",
+   "image/svg+xml",
+   3539
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1797488213236.jpg?w=469&h=809&auto=format": [
+   "9b159ed9d5cd4c68",
+   "image/jpeg",
+   89335
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1797499314845.png?w=469&h=809&auto=format": [
+   "7842df659f5d761e",
+   "image/webp",
+   69328
+  ],
+  "https://accounts.google.com/gsi/style": [
+   "4055a3a9f7ab70fa",
+   "text/css; charset=utf-8",
+   696
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/e11e16b173d94e3f.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "4c46a4fee4956047",
+   "text/css",
+   14598
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforhimher_1797755811059.png?w=335&h=252&auto=format": [
+   "4b52e1070e001cf1",
+   "image/webp",
+   15382
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforhimher_1797755878367.png?w=335&h=252&auto=format": [
+   "6b50cb7ef5020f01",
+   "image/jpeg",
+   37608
+  ],
+  "https://fonts.gstatic.com/s/googlesans/v62/4UaRrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iq2vgCIhM907w.woff2": [
+   "1dec228b165c8add",
+   "font/woff2",
+   55144
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/4c1190e299dfcf67.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "44a3ce4ffc151aa5",
+   "text/css",
+   43436
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/8c9b208f6ff65daf.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "66cd5eda2c964657",
+   "text/css",
+   30864
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/e2193235e944a9a2.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "a5435a2ddc218fb1",
+   "text/css",
+   2271
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/4880cb98aa646191.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "07afe40be156b0e7",
+   "text/css",
+   57385
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/6d5aca8eb0253b73.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "73792256d1039e77",
+   "text/css",
+   95873
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/aa3e1812e752d15f.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "44ff07fe043700f4",
+   "text/css",
+   45055
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/7e452def431a45de.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "676d590843f4a957",
+   "text/css",
+   8734
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/95639563c4529ff6.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "8e77259066467bc2",
+   "text/css",
+   90909
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/ef07f1d414d7ee97.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "5459dc508510e3a2",
+   "text/css",
+   28893
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1796803804161.jpg?w=469&h=809&auto=format": [
+   "135d630c8e79328a",
+   "image/webp",
+   63818
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforeveryone_1797757354901.jpg?w=277&h=208&auto=format": [
+   "b3f9b573b2345447",
+   "image/webp",
+   17302
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforeveryone_1797757681803.jpg?w=277&h=208&auto=format": [
+   "a72b3ec7a0f227ee",
+   "image/webp",
+   22000
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforeveryone_1797757485911.jpg?w=277&h=208&auto=format": [
+   "cd4f68934a5fe261",
+   "image/webp",
+   18388
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforeveryone_1797757739615.jpg?w=277&h=208&auto=format": [
+   "a41f813bbc65791c",
+   "image/webp",
+   6208
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_left_right_suitstyleguide_1795429597984.jpg?w=503&h=671&auto=format&wid=503&hei=671&w=503&h=671&auto=format": [
+   "ae3ec2f243f4d1a9",
+   "image/jpeg",
+   43622
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/wishlist_icon_black.svg": [
+   "1aeba99ae5bca73c",
+   "image/svg+xml",
+   1007
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/product/4/40626821-33267813.jpg?auto=format&w=487": [
+   "acaa950776322f68",
+   "image/webp",
+   48216
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/product/4/40626823-33267885.jpg?auto=format&w=487": [
+   "9e3fcfc8d07f7ab1",
+   "image/webp",
+   50048
+  ]
+ },
+ "net": [
+  [
+   "document",
+   301,
+   "https://vanheusenindia.abfrl.in/bulkorder"
+  ],
+  [
+   "document",
+   200,
+   "https://vanheusenindia.abfrl.in/"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/header_brand_logo_VH.png"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/f05eda750a152760.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/626c5b835ca17bed.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/b1aca0b87bad88b9.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/2ef6f53bef3624cd.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/2062786b702412af.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/4fb251faef4dac7e.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/fd07ba22fa7040a5.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/f231189abe9bc8ee.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/381d197f43a614dc.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/87702-8cd9344122c3a6a3.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/957-73b538fd08cbd85a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/8312-fc115144e7ceb78c.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/31255-06110bad3a240d7d.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/main-app-59ed80d20ea8aa03.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/webpack-885c261596e6a8a3.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/error-7c4a4476eff8d722.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/layout-8be7b3d822c6e08d.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/not-found-195c45b6efc5730a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/81356-339f6f3f393dbac1.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/36767-e3e537cd640bacd7.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/36933-9d171c264ec8df9e.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/62636-27020df000016a68.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/79728.9ea2dc8f2f8f20fe.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/33077-76b86abac16cba4d.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/15966.86c99f6b79ec203e.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/49050.3a48e6108d89b2a1.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/81551-041b488f15fc3798.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/65774.7259f4b98984cc28.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/12495-6916cb040ffe3735.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/4bd1b696-bad92808725a934a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/36519-c28f7fab4b7586a6.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/23782.cfc0b6b18b0321d0.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/46888.96f235b1e3bd510c.js"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1794468952221.jpg"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/42116.1316bb1bca97e8e1.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/59751.2430e1fddd30f9d2.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/12865.2e3497d44ccf12f6.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/64822-02c6edd95440d58a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/16634.1475288cabbf3324.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/76849d38-7194b9227e1d1e4b.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/67705.151198f91a625e48.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/15724-384df85926c9bf71.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/30463.6f962ac44f6a0044.js"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Regular.woff2"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/96920-abb0bc824b3cca68.js"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1794468952221.jpg"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/b5f1f348d389086d.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/50cae09f11d7c87b.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/1b4ae12cc1031914.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/d7538dfb6c39de2a.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/74551-1d33587a27c2318e.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/40970-78c4b278cea88972.js"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/sprite_logo_header_v5.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/icon_sprite.png"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Inter/Inter_Regular.woff2"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Heebo/Heebo-Regular.woff2"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Medium.woff2"
+  ],
+  [
+   "image",
+   200,
+   "https://vanheusenindia.abfrl.in/wifiIcon/wifiProblemIcon.svg"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/99166-6a9e6de9cbf74ab0.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/25331-51a526ed1f380498.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/96473.372a6db689115149.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/page-2a7bda753c9174d9.js"
+  ],
+  [
+   "other",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/favicon/favicon_vh.ico"
+  ],
+  [
+   "script",
+   200,
+   "https://consent.trustarc.com/v2/notice/2ebtba"
+  ],
+  [
+   "other",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/favicon/favicon_vh.ico"
+  ],
+  [
+   "script",
+   200,
+   "https://cdn.jsdelivr.net/npm/@growthbook/growthbook/dist/bundles/auto.min.js"
+  ],
+  [
+   "script",
+   200,
+   "https://script.crazyegg.com/pages/scripts/0107/1874.js"
+  ],
+  [
+   "xhr",
+   200,
+   "https://script.crazyegg.com/pages/data-scripts/0107/1874/site/vanheusenindia.abfrl.in.json"
+  ],
+  [
+   "script",
+   200,
+   "https://script.crazyegg.com/pages/versioned/common-scripts/326541ce96b3560921b6ba9e39c733fd.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/b627d8932f4de4e8.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/35826.cc2fdf6ad5faf2b1.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/52327.6537a401a61d5876.js"
+  ],
+  [
+   "xhr",
+   200,
+   "https://script.crazyegg.com/pages/data-scripts/0107/1874/sampling/vanheusenindia.abfrl.in.json"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_discovernewafterhours_1798034759590.jpg"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_discovernewafterhours_1797756268908.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_discovernewafterhours_1797756486991.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_discovernewafterhours_1797756399742.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/location-pin-v11.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/chevron_arrow_right.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Loader/loader-VH.svg"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/9681.bd9472c65946bce7.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/73361.08d5d1b8c0de8566.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/45845.dedf8dbe8c563e3f.js"
+  ],
+  [
+   "fetch",
+   200,
+   "https://vanheusenindia.abfrl.in/"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/5f9fa14f8f321c0a.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/74427.1838efed0c324649.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/90701.48d8847099825d44.js"
+  ],
+  [
+   "script",
+   200,
+   "https://d2r1yp2w7bby2u.cloudfront.net/js/clevertap.min.js"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "script",
+   200,
+   "https://in1.clevertap-prod.com/a"
+  ],
+  [
+   "script",
+   200,
+   "https://in1.clevertap-prod.com/a"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/14350.c1a50ce8a0813ed0.js"
+  ],
+  [
+   "script",
+   200,
+   "https://in1.clevertap-prod.com/a"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/e1e9cb9318bc38bd.css"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Heebo/Heebo-Medium.woff2"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/closeIcon.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/logo-big-as-v3.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1797490759355.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/LP_UpperCrestLogo.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/logo-big-vh-ac-new.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/PE_logo_cart_login.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/sc_login-cart_logo.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/RBK_logo_blue_1.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/americanEagle_logo.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1797488213236.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1797499314845.png"
+  ],
+  [
+   "script",
+   200,
+   "https://accounts.google.com/gsi/client"
+  ],
+  [
+   "fetch",
+   200,
+   "https://vanheusenindia.abfrl.in/"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://accounts.google.com/gsi/style"
+  ],
+  [
+   "xhr",
+   200,
+   "https://accounts.google.com/gsi/status"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/31838.283afd2d384213be.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/e11e16b173d94e3f.css"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforhimher_1797755811059.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforhimher_1797755878367.png"
+  ],
+  [
+   "document",
+   200,
+   "https://accounts.google.com/gsi/button"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "other",
+   200,
+   "https://accounts.google.com/gsi/fedcm/config/passive.json"
+  ],
+  [
+   "font",
+   200,
+   "https://fonts.gstatic.com/s/googlesans/v62/4UaRrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iq2vgCIhM907w.woff2"
+  ],
+  [
+   "other",
+   200,
+   "https://google.com/.well-known/web-identity"
+  ],
+  [
+   "script",
+   200,
+   "https://in1.clevertap-prod.com/a"
+  ],
+  [
+   "script",
+   200,
+   "https://in1.clevertap-prod.com/a"
+  ],
+  [
+   "other",
+   200,
+   "https://accounts.google.com/gsi/fedcm/listaccounts"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/68310.a8dc73f0ac6badfd.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/3714.1101c3eec947e4e1.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/78098.7714b87620d83330.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/4c1190e299dfcf67.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/143.908b81efb0f2557d.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/82476.3a1e3d618528a297.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/8c9b208f6ff65daf.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/e2193235e944a9a2.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/34143.41adf1b128ba4d20.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/4880cb98aa646191.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/6d5aca8eb0253b73.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/79026.be18732ee10323c7.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/34359.2a911b3ecd33869d.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/69261.0c010f4b67d3469c.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/aa3e1812e752d15f.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/10260.c5ccd9901f068368.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/11849.88d614cbad1ec964.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/7e452def431a45de.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/95639563c4529ff6.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/ef07f1d414d7ee97.css"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_heroBanner_1796803804161.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforeveryone_1797757354901.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforeveryone_1797757681803.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforeveryone_1797757485911.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_giftforeveryone_1797757739615.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/home_left_right_suitstyleguide_1795429597984.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/wishlist_icon_black.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/product/4/40626821-33267813.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/product/4/40626823-33267885.jpg"
+  ]
+ ],
+ "errors": [
+  "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+ ],
+ "styleKeys": [
+  "b917ebdf0bee5e83",
+  "30369551e62e202e",
+  "d4d412b57e25fd03",
+  "0893477e43b14e62",
+  "9102c4beff99d0b6",
+  "ca061ba1cd161f1d",
+  "c8ce90b2bd52b864",
+  "e8e49a19edf378c6",
+  "3b3d01c6e8a1b852",
+  "70e3845afbb4b775",
+  "d00ce3ea604a744c",
+  "16ad1c1e3972a3f3",
+  "39a2ee4969ff98bb",
+  "1537e1db39d648fd",
+  "3f6e3e004d022af8",
+  "b2688aef341eabbc",
+  "da875e45575902a2",
+  "7271c3c33568d513",
+  "ea5e48cd0013e0a2",
+  "73841c6e4e7c23e9",
+  "9e5df05ea5ac141f",
+  "8a1e4ce0de5f4a6b",
+  "07a9fe74dd7b808d",
+  "5346f809c6205642",
+  "f772db58955722d8",
+  "1f537163fa309157",
+  "2151724606e01219",
+  "ad6e788938a88834",
+  "4f07915fa9ea545c",
+  "966b5e982724b436",
+  "f77a38e9b8b4a45f",
+  "0f7bd2276b7f1c90",
+  "ba1246b2d12e210f",
+  "7b4321001197d5cb",
+  "ed4578e154a78312",
+  "f22aa51def9de8cf",
+  "697ae1d6d8c0eec4",
+  "e04d49551553a7bf",
+  "b7d1126178bb8f99",
+  "33cf5256fecbcd23",
+  "2e719b96ae525f15",
+  "7cf9b74de1bb1f23",
+  "bff69ab2ae0e5720",
+  "8336377f91d0fc66",
+  "dcc558bd94aabd61",
+  "50bff51bb0bb5d5a",
+  "fc8bf23c3c047e1f",
+  "76a9d4536cc9c32c",
+  "76a9d4536cc9c32c",
+  "b3cc5ea87e951883"
+ ],
+ "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen",
+ "url": "https://vanheusenindia.abfrl.in/",
+ "widgets": [
+  {
+   "class": "swiper swiper-initialized swiper-horizontal Carousel_bannerWrapper__8LvCb Carousel_hero-banner__yw7zj Carousel_VH__bAmiR Carousel_homePageHeroCarousel__Zi5iE swiper-backface-hidden",
+   "length": 6,
+   "config": {
+    "speed": 2000,
+    "slidesPerView": 1,
+    "slidesPerGroup": 1,
+    "spaceBetween": 0,
+    "effect": "slide",
+    "loop": true,
+    "autoplay": {
+     "enabled": false,
+     "delay": 7000,
+     "waitForTransition": true,
+     "disableOnInteraction": true,
+     "stopOnLastSlide": false,
+     "reverseDirection": false,
+     "pauseOnMouseEnter": false
+    },
+    "centeredSlides": false,
+    "rewind": false,
+    "direction": "horizontal",
+    "autoHeight": false
+   }
+  },
+  {
+   "class": "swiper swiper-initialized swiper-horizontal swiper-watch-progress exploreCollectionSlide swiper-backface-hidden",
+   "length": 5,
+   "config": {
+    "speed": 500,
+    "slidesPerView": 1.15,
+    "slidesPerGroup": 1,
+    "spaceBetween": 0,
+    "effect": "slide",
+    "loop": false,
+    "breakpoints": {
+     "320": {
+      "slidesPerView": 1.15
+     },
+     "640": {
+      "slidesPerView": 2.5
+     },
+     "1024": {
+      "slidesPerView": 3.2
+     }
+    },
+    "centeredSlides": false,
+    "rewind": false,
+    "direction": "horizontal",
+    "autoHeight": false
+   }
+  },
+  {
+   "class": "swiper swiper-initialized swiper-horizontal ProductCarousel_productCarousel__1us0d ProductCarousel_VH__MeW9R undefined false null swiper-backface-hidden",
+   "length": 10,
+   "config": {
+    "speed": 300,
+    "slidesPerView": "1.5",
+    "slidesPerGroup": 1,
+    "spaceBetween": 0,
+    "effect": "slide",
+    "loop": false,
+    "breakpoints": {
+     "360": {
+      "slidesPerView": "1.5"
+     },
+     "550": {
+      "slidesPerView": "2"
+     },
+     "740": {
+      "slidesPerView": "3.5"
+     },
+     "1200": {
+      "slidesPerView": "3.5"
+     }
+    },
+    "centeredSlides": false,
+    "rewind": false,
+    "direction": "horizontal",
+    "autoHeight": false
+   }
+  }
+ ],
+ "nodes": {
+  "main.application-wrapper.vanhuesen": {
+   "rect": [
+    0,
+    185,
+    375,
+    8641.390625
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "8641.39px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.homepage-container.VH": {
+   "rect": [
+    0,
+    185,
+    375,
+    8641.390625
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "8641.39px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.": {
+   "rect": [
+    0,
+    185,
+    375,
+    646.875
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "646.875px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper.swiper-initialized.swiper-horizontal.Carousel_bannerWrapper__8LvCb.Carousel_hero-banner__yw7zj.Carousel_VH__bAmiR.Carousel_homePageHeroCarousel__Zi5iE.swiper-backface-hidden": {
+   "rect": [
+    0,
+    185,
+    375,
+    646.875
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "1",
+   "width": "375px",
+   "height": "646.875px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-wrapper": {
+   "rect": [
+    -375,
+    185,
+    375,
+    646.875
+   ],
+   "display": "flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "1",
+   "width": "375px",
+   "height": "646.875px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, -375, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.swiper-slide.swiper-slide-prev.Carousel_bannerWrapper_item__K1YSD": {
+   "rect": [
+    -375,
+    185,
+    375,
+    646.875
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "646.875px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.Carousel_bannerWrapper_item_link__HXqA_": {
+   "rect": [
+    -375,
+    185,
+    375,
+    646.875
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "646.875px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.Carousel_link__QvRbZ": {
+   "rect": [
+    -375,
+    185,
+    375,
+    646.875
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "646.875px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.loadingAnimation.Carousel_VH__bAmiR.Carousel_imgAspectContainer__ZNkVy.Carousel_hero-banner__yw7zj": {
+   "rect": [
+    -375,
+    185,
+    375,
+    646.875
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "646.875px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 0px 646.875px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(234, 234, 234)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "img.Carousel_bannerWrapper_image__m3Eij": {
+   "rect": [
+    -375,
+    185,
+    375,
+    646.84375
+   ],
+   "display": "block",
+   "position": "absolute",
+   "top": "0px",
+   "zIndex": "1",
+   "width": "375px",
+   "height": "646.844px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto 469 / 809",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-slide.swiper-slide-active.Carousel_bannerWrapper_item__K1YSD": {
+   "rect": [
+    0,
+    185,
+    375,
+    646.875
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "646.875px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.swiper-slide.swiper-slide-next.Carousel_bannerWrapper_item__K1YSD": {
+   "rect": [
+    375,
+    185,
+    375,
+    646.875
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "646.875px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.swiper-slide.Carousel_bannerWrapper_item__K1YSD": {
+   "rect": [
+    750,
+    185,
+    375,
+    646.875
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "646.875px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.swiper-button-prev": {
+   "rect": [
+    37.5,
+    486.4375,
+    44,
+    44
+   ],
+   "display": "flex",
+   "position": "absolute",
+   "top": "323.438px",
+   "zIndex": "10",
+   "width": "44px",
+   "height": "44px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "-22px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "svg.swiper-navigation-icon": {
+   "rect": [
+    49.5,
+    498.4375,
+    20,
+    20
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "20px",
+   "height": "20px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "contain",
+   "transform": "matrix(-1, 0, 0, -1, 0, 0)",
+   "transition": "all",
+   "animation": "none"
+  },
+  "path.": {
+   "rect": [
+    54.264549255371094,
+    498.15789794921875,
+    10.555870056152344,
+    20
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-button-next": {
+   "rect": [
+    293.5,
+    486.4375,
+    44,
+    44
+   ],
+   "display": "flex",
+   "position": "absolute",
+   "top": "323.438px",
+   "zIndex": "10",
+   "width": "44px",
+   "height": "44px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "-22px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-pagination.swiper-pagination-clickable.swiper-pagination-bullets.swiper-pagination-horizontal": {
+   "rect": [
+    145.5,
+    784.875,
+    84,
+    16
+   ],
+   "display": "block",
+   "position": "absolute",
+   "top": "599.875px",
+   "zIndex": "10",
+   "width": "84px",
+   "height": "16px",
+   "maxWidth": "max-content",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, -42, 0)",
+   "transition": "opacity 0.3s",
+   "animation": "none"
+  },
+  "span.swiper-pagination-bullet": {
+   "rect": [
+    149.5,
+    792.875,
+    6,
+    6
+   ],
+   "display": "inline-block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "6px",
+   "height": "6px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 4px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(188, 188, 188)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "50%",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.swiper-pagination-bullet.swiper-pagination-bullet-active": {
+   "rect": [
+    163.5,
+    792.875,
+    6,
+    6
+   ],
+   "display": "inline-block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "6px",
+   "height": "6px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 4px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "50%",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "section.": {
+   "rect": [
+    0,
+    881.875,
+    375,
+    402.234375
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "402.234px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.DiscoverNewCollection_DiscoverNewCollection_container__aILA4.max-container.top-bottom-spacing.DiscoverNewCollection_VH___Xgs2.undefined": {
+   "rect": [
+    20,
+    881.875,
+    355,
+    402.234375
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "355px",
+   "height": "402.234px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "50px 0px 50px 20px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.DiscoverNewCollection_header_Container__dZ_Fh": {
+   "rect": [
+    20,
+    881.875,
+    355,
+    41.25
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "355px",
+   "height": "41.25px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.DiscoverNewCollection_heading_container__fpxFF.max-container-right": {
+   "rect": [
+    20,
+    881.875,
+    335,
+    41.25
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "41.25px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 20px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(14, 48, 81)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(14, 48, 81)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "h4.MuiTypography-root.MuiTypography-h4.DiscoverNewCollection_title__JsIDA.null.mui-10jb4y4": {
+   "rect": [
+    20,
+    881.875,
+    335,
+    26.25
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "26.25px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 15px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Oswald",
+   "fontSize": "21px",
+   "fontWeight": "400",
+   "lineHeight": "26.25px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper.swiper-initialized.swiper-horizontal.swiper-watch-progress.exploreCollectionSlide.swiper-backface-hidden": {
+   "rect": [
+    0,
+    923.125,
+    375,
+    360.984375
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "1",
+   "width": "375px",
+   "height": "360.984px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 0px -20px",
+   "padding": "0px 20px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-slide.swiper-slide-visible.swiper-slide-fully-visible.swiper-slide-active": {
+   "rect": [
+    20,
+    923.125,
+    291.296875,
+    360.984375
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "291.297px",
+   "height": "360.984px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "a.": {
+   "rect": [
+    20,
+    923.125,
+    291.296875,
+    360.984375
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.DiscoverNewCollection_card_container__KtLz8.exploreCardContainer": {
+   "rect": [
+    20,
+    923.125,
+    291.296875,
+    360.984375
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "291.297px",
+   "height": "360.984px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 10px 0px 0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "8px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "img.fullWidthImage": {
+   "rect": [
+    20,
+    923.125,
+    281.296875,
+    358.984375
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "281.297px",
+   "height": "358.984px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto 420 / 536",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-slide.swiper-slide-visible.swiper-slide-next": {
+   "rect": [
+    311.296875,
+    923.125,
+    291.296875,
+    360.984375
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "291.297px",
+   "height": "360.984px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.swiper-slide": {
+   "rect": [
+    602.59375,
+    923.125,
+    291.296875,
+    360.984375
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "291.297px",
+   "height": "360.984px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.max-container.top-bottom-spacing.CardsCollection_shoppingFor__A4bKX.undefined": {
+   "rect": [
+    20,
+    1314.109375,
+    335,
+    547
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "547px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "30px 20px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "h5.MuiTypography-root.MuiTypography-h5.CardsCollection_heading__Uq_DI.mui-v96n99": {
+   "rect": [
+    20,
+    1314.109375,
+    335,
+    0
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "0px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 7px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Cabin",
+   "fontSize": "16px",
+   "fontWeight": "700",
+   "lineHeight": "38.08px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-container.CardsCollection_gridContainer__7A_dC.mui-1d3bbye": {
+   "rect": [
+    0,
+    1314.109375,
+    355,
+    547
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "355px",
+   "height": "547px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "-20px 0px 0px -20px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-item.CardsCollection_gridItem___9nlW.CardsCollection_gridItem-2__1lNik.mui-1wxaqej": {
+   "rect": [
+    0,
+    1314.109375,
+    355,
+    274
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "355px",
+   "height": "274px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "20px 0px 0px 20px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ShopByOccasionCard_boxContainer__Sjory.undefined.ShopByOccasionCard_shoppingFor__v_4me": {
+   "rect": [
+    20,
+    1334.109375,
+    335,
+    254
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "254px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ShopByOccasionCard_imageContainer__HAbxI": {
+   "rect": [
+    20,
+    1334.109375,
+    335,
+    254
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "254px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "img.ShopByOccasionCard_shopByOccasionImageStyle__OzQDj.fullWidthImage": {
+   "rect": [
+    20,
+    1334.109375,
+    335,
+    252
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "-1",
+   "width": "335px",
+   "height": "252px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto 335 / 252",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ShopByOccasionCard_titleStyles__RszBM.null.undefined.shopByOccasionCardTitle": {
+   "rect": [
+    197.5,
+    1576.109375,
+    0,
+    2
+   ],
+   "display": "block",
+   "position": "absolute",
+   "top": "242px",
+   "zIndex": "20",
+   "width": "0px",
+   "height": "2px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 0px 167.5px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "\"Open Sans\"",
+   "fontSize": "12px",
+   "fontWeight": "700",
+   "lineHeight": "22.32px",
+   "letterSpacing": "normal",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FlashDealBanner_flashDealContainer__K5LOm.FlashDealBanner_homepage__7qRYL.FlashDealBanner_VH__UceYi.FlashDealBanner_ios__wWErJ.top-bottom-spacing.max-container.cardContainer.flashDealMainContainer.MuiBox-root.mui-0": {
+   "rect": [
+    20,
+    1911.109375,
+    355,
+    269.25
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "355px",
+   "height": "269.25px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "50px 0px 50px 20px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FlashDealBanner_titleWrapper__P3hOG.MuiBox-root.mui-1qm1lh": {
+   "rect": [
+    20,
+    1911.109375,
+    355,
+    41
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "355px",
+   "height": "41px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 16px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "h4.MuiTypography-root.MuiTypography-h4.mui-10jb4y4": {
+   "rect": [
+    20,
+    1911.109375,
+    355,
+    41
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "355px",
+   "height": "41px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "28px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FlashDealBanner_dealsCardContainer__6CxM_": {
+   "rect": [
+    20,
+    1968.109375,
+    355,
+    212.25
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "355px",
+   "height": "212.25px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 20px",
+   "padding": "0px 20px 0px 0px",
+   "gap": "normal",
+   "justifyContent": "space-between",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FlashDealBanner_dealsCard__nCLh2": {
+   "rect": [
+    20,
+    1968.109375,
+    280,
+    212.25
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "280px",
+   "height": "212.25px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 9px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "4px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MediaAndDescription_LP_VH__0rZut.max-container.top-bottom-spacing.MediaAndDescription_LP_brand_story_content__t7Vy_.MediaAndDescription_LP_vertically_centered__dmbcJ.undefined.null": {
+   "rect": [
+    0,
+    2230.359375,
+    375,
+    532.890625
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "532.891px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "25px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.containerGrid": {
+   "rect": [
+    0,
+    2230.359375,
+    375,
+    532.890625
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "532.891px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.undefined.null.col-sm-6.col-12": {
+   "rect": [
+    0,
+    2230.359375,
+    375,
+    300.953125
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "300.953px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 100%",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MediaAndDescription_LP_brand_story_left_section__BAaZE.MediaAndDescription_LP_relative__kErQw": {
+   "rect": [
+    0,
+    2230.359375,
+    375,
+    300.953125
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "300.953px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "img.MediaAndDescription_LP_imageMediaDesc__crcfW.fullWidthImage": {
+   "rect": [
+    0,
+    2230.359375,
+    375,
+    298.953125
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "298.953px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto 503 / 671",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MediaAndDescription_LP_desktop_visible__XgZZQ.col-sm-6.null": {
+   "rect": [
+    0,
+    2531.3125,
+    375,
+    231.9375
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "231.938px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MediaAndDescription_LP_vertically_centered__dmbcJ": {
+   "rect": [
+    0,
+    2531.3125,
+    375,
+    231.9375
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "231.938px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MediaAndDescription_LP_right_section_moreAbout__zmXhl": {
+   "rect": [
+    25,
+    2556.3125,
+    325,
+    206.9375
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "325px",
+   "height": "206.938px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "25px 25px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "h5.MuiTypography-root.MuiTypography-h5.MediaAndDescription_LP_headerMoreAbout__F3oaq.MediaAndDescription_LP_VH__0rZut.mui-v96n99": {
+   "rect": [
+    25,
+    2571.3125,
+    325,
+    26
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "325px",
+   "height": "26px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "15px 0px 5px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Oswald",
+   "fontSize": "18px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgb(40, 40, 40)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(40, 40, 40)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "p.MuiTypography-root.MuiTypography-body2.MediaAndDescription_LP_subtitleMoreAbutDesc__Uf2Qq.mui-1uj3bfm": {
+   "rect": [
+    25,
+    2612.3125,
+    325,
+    66.9375
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "325px",
+   "height": "66.9375px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "15px 0px 29px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "inter",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "22.32px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.": {
+   "rect": [
+    45.375,
+    2615.3125,
+    284.25,
+    59.625
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "inter",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "22.32px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "button.MuiButtonBase-root.MuiButton-root.MuiButton-outlined.MuiButton-outlinedSecondaryblack.MuiButton-sizeMedium.MuiButton-outlinedSizeMedium.MuiButton-colorSecondaryblack.MediaAndDescription_LP_secondryBtnMoreAbout__iv4Fd.MediaAndDescription_LP_VH__0rZut.mui-i5cnbh": {
+   "rect": [
+    25,
+    2723.25,
+    325,
+    40
+   ],
+   "display": "inline-flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "325px",
+   "height": "40px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "15px 0px 0px",
+   "padding": "7px 20px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "500",
+   "lineHeight": "21px",
+   "letterSpacing": "0.43px",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(255, 255, 255)",
+   "border": "1px solid rgb(22, 22, 24)",
+   "borderRadius": "4px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.25s cubic-bezier(0.4, 0, 0.2, 1)",
+   "animation": "none"
+  },
+  "div.NewArrivals_newarrivalsContainer__DLeR_.max-container-left.top-bottom-spacing": {
+   "rect": [
+    0,
+    2813.25,
+    375,
+    671.140625
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "671.141px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "50px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCategories_productCategories__INhDc.undefined.null.ProductCategories_VH__0lPFb": {
+   "rect": [
+    47.5,
+    2813.25,
+    280,
+    76
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "280px",
+   "height": "76px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 15px 33px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCategories_heading__1I9xY": {
+   "rect": [
+    137.90625,
+    2813.25,
+    99.1875,
+    26
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "99.1875px",
+   "height": "26px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 15px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Oswald",
+   "fontSize": "18px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCategories_buttonContainer__eXAaT": {
+   "rect": [
+    47.5,
+    2854.25,
+    280,
+    35
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "280px",
+   "height": "35px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCategories_activeButton__AX6QT": {
+   "rect": [
+    47.5,
+    2854.25,
+    140,
+    35
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "140px",
+   "height": "35px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "button.MuiButtonBase-root.MuiButton-root.MuiButton-contained.MuiButton-containedPrimaryblack.MuiButton-sizeMedium.MuiButton-containedSizeMedium.MuiButton-colorPrimaryblack.ProductCategories_button__UrgY7.mui-fhfd18": {
+   "rect": [
+    47.5,
+    2854.25,
+    140,
+    35
+   ],
+   "display": "inline-flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "140px",
+   "height": "35px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "7px 20px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "500",
+   "lineHeight": "21px",
+   "letterSpacing": "0.43px",
+   "color": "rgb(197, 154, 55)",
+   "backgroundColor": "rgb(0, 0, 0)",
+   "border": "0px none rgb(197, 154, 55)",
+   "borderRadius": "4px 0px 0px 4px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.25s cubic-bezier(0.4, 0, 0.2, 1)",
+   "animation": "none"
+  },
+  "button.MuiButtonBase-root.MuiButton-root.MuiButton-outlined.MuiButton-outlinedSecondaryblack.MuiButton-sizeMedium.MuiButton-outlinedSizeMedium.MuiButton-colorSecondaryblack.ProductCategories_button__UrgY7.mui-i5cnbh": {
+   "rect": [
+    187.5,
+    2854.25,
+    140,
+    35
+   ],
+   "display": "inline-flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "140px",
+   "height": "35px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "7px 20px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "500",
+   "lineHeight": "21px",
+   "letterSpacing": "0.43px",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(255, 255, 255)",
+   "border": "1px solid rgb(22, 22, 24)",
+   "borderRadius": "0px 4px 4px 0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.25s cubic-bezier(0.4, 0, 0.2, 1)",
+   "animation": "none"
+  },
+  "div.swiper.swiper-initialized.swiper-horizontal.ProductCarousel_productCarousel__1us0d.ProductCarousel_VH__MeW9R.undefined.false.null.swiper-backface-hidden": {
+   "rect": [
+    0,
+    2922.25,
+    375,
+    539.140625
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "1",
+   "width": "375px",
+   "height": "539.141px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 15px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-slide.swiper-slide-active": {
+   "rect": [
+    15,
+    2922.25,
+    230,
+    539.140625
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "230px",
+   "height": "539.141px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.ProductCard_productCardWrapper__Bi_1m.ProductCard_VH__sfnyf.undefined.null": {
+   "rect": [
+    15,
+    2922.25,
+    230,
+    499.140625
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "230px",
+   "height": "499.141px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productCard__yB6kN.productCard.ProductCard_VH__sfnyf.undefined": {
+   "rect": [
+    15,
+    2922.25,
+    230,
+    499.140625
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "230px",
+   "height": "499.141px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 5px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_imageContainer__tTmN6": {
+   "rect": [
+    20,
+    2922.25,
+    220,
+    330
+   ],
+   "display": "flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "220px",
+   "height": "330px",
+   "maxWidth": "none",
+   "aspectRatio": "2 / 3",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(255, 255, 255)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_tag__R_Idz": {
+   "rect": [
+    20,
+    2932.25,
+    40.546875,
+    20
+   ],
+   "display": "flex",
+   "position": "absolute",
+   "top": "10px",
+   "zIndex": "2",
+   "width": "40.5469px",
+   "height": "20px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 7px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Oswald",
+   "fontSize": "8px",
+   "fontWeight": "500",
+   "lineHeight": "normal",
+   "letterSpacing": "0.5px",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(255, 255, 255)",
+   "borderRadius": "0px 2px 2px 0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_wishlistContainer__qvRm0": {
+   "rect": [
+    200,
+    2922.25,
+    40,
+    40
+   ],
+   "display": "block",
+   "position": "absolute",
+   "top": "0px",
+   "zIndex": "2",
+   "width": "40px",
+   "height": "40px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "img.": {
+   "rect": [
+    200,
+    2922.25,
+    40,
+    40
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "40px",
+   "height": "40px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto 40 / 40",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_imageCarouselContainer__WFydw": {
+   "rect": [
+    20,
+    2922.25,
+    220,
+    330
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "220px",
+   "height": "330px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_imageWrapper__l_1dP.ProductCard_VH__sfnyf": {
+   "rect": [
+    20,
+    2922.25,
+    220,
+    330
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "220px",
+   "height": "330px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_imgAspectContainer__CzUZd.ProductCard_VH__sfnyf": {
+   "rect": [
+    20,
+    2922.25,
+    220,
+    330
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "220px",
+   "height": "330px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 0px 330px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "img.ProductCard_productImage__9eAey": {
+   "rect": [
+    20,
+    2922.25,
+    223,
+    334.71875
+   ],
+   "display": "block",
+   "position": "absolute",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "223px",
+   "height": "334.719px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto 487 / 731",
+   "margin": "0px -3px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productInfo__b7bHJ.productInfo": {
+   "rect": [
+    20,
+    3252.25,
+    220,
+    169.140625
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "220px",
+   "height": "169.141px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 40px",
+   "padding": "10px 0px 20px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_title__1OCu6.title": {
+   "rect": [
+    20,
+    3262.25,
+    220,
+    17
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "220px",
+   "height": "17px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "0.5px",
+   "color": "rgb(136, 136, 136)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(136, 136, 136)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_description__saIH8.description": {
+   "rect": [
+    20,
+    3282.25,
+    198,
+    36.09375
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "198px",
+   "height": "36.0938px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "3px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "14px",
+   "fontWeight": "400",
+   "lineHeight": "18.06px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productPrice__EobQm.productPrice": {
+   "rect": [
+    20,
+    3330.34375,
+    220,
+    18.046875
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "220px",
+   "height": "18.0469px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "12px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "baseline",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "14px",
+   "fontWeight": "600",
+   "lineHeight": "18.06px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.price": {
+   "rect": [
+    20,
+    3330.34375,
+    45.265625,
+    18.046875
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "45.2656px",
+   "height": "18.0469px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 5px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "14px",
+   "fontWeight": "700",
+   "lineHeight": "18.06px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "i.rupee_symbol": {
+   "rect": [
+    20,
+    3328.34375,
+    10.40625,
+    21
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "14px",
+   "fontWeight": "700",
+   "lineHeight": "18.06px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "i.": {
+   "rect": [
+    20,
+    3328.34375,
+    10.40625,
+    21
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "14px",
+   "fontWeight": "700",
+   "lineHeight": "18.06px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_colorWrapper___wmxz.colorWrapper": {
+   "rect": [
+    20,
+    3348.390625,
+    220,
+    53
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "220px",
+   "height": "53px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "space-between",
+   "alignItems": "baseline",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productColorInfo__r60lD.productColorInfo": {
+   "rect": [
+    20,
+    3363.390625,
+    29.03125,
+    38
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "29.0312px",
+   "height": "38px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "15px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "flow-start",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_colorOptions__V_cZp": {
+   "rect": [
+    20,
+    3363.390625,
+    29.03125,
+    15
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "29.0312px",
+   "height": "15px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "0px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_colorContainer__rOmmK.ProductCard_activeColor__6UxIi": {
+   "rect": [
+    20,
+    3363.390625,
+    15,
+    15
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "15px",
+   "height": "15px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 14px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "0px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "1px solid rgb(136, 136, 136)",
+   "borderRadius": "50%",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_colordiv__oO3Ly": {
+   "rect": [
+    21,
+    3364.390625,
+    13,
+    0
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "13px",
+   "height": "0px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "0px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.ProductCard_colorOption__rFvzQ.undefined": {
+   "rect": [
+    22,
+    3365.390625,
+    11,
+    11
+   ],
+   "display": "block",
+   "position": "absolute",
+   "top": "6.5px",
+   "zIndex": "auto",
+   "width": "11px",
+   "height": "11px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "0px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "50%",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, -5.5, -5.5)",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productColorText__Slosp": {
+   "rect": [
+    20,
+    3383.390625,
+    29.03125,
+    18
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "29.0312px",
+   "height": "18px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "5px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "18px",
+   "letterSpacing": "normal",
+   "color": "rgb(136, 136, 136)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(136, 136, 136)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-slide.swiper-slide-next": {
+   "rect": [
+    245,
+    2922.25,
+    230,
+    539.140625
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "230px",
+   "height": "539.141px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.swiper-scrollbar.swiper-scrollbar-horizontal": {
+   "rect": [
+    3.75,
+    3459.390625,
+    375,
+    2
+   ],
+   "display": "block",
+   "position": "absolute",
+   "top": "537.141px",
+   "zIndex": "50",
+   "width": "375px",
+   "height": "2px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(204, 204, 204)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "10px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-scrollbar-drag": {
+   "rect": [
+    3.75,
+    3459.390625,
+    56.25,
+    2
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "56.25px",
+   "height": "2px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "10px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "all",
+   "animation": "none"
+  },
+  "a.NewArrivals_cta__8QfG_": {
+   "rect": [
+    154.71875,
+    3461.390625,
+    65.546875,
+    23
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "65.5469px",
+   "height": "23px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 154.719px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "button.NewArrivals_buttonLinkMobile__HN0s0": {
+   "rect": [
+    154.71875,
+    3461.390625,
+    65.546875,
+    23
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "65.5469px",
+   "height": "23px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "1px 6px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Oswald",
+   "fontSize": "14px",
+   "fontWeight": "700",
+   "lineHeight": "21px",
+   "letterSpacing": "0.5px",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.skeletonWrapper.undefined": {
+   "rect": [
+    0,
+    3534.390625,
+    375,
+    313
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "313px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "5px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0.11)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  }
+ },
+ "nav": [
+  [
+   "",
+   "/c/all-black-edit?page=1&orderby=position&orderway=desc"
+  ],
+  [
+   "",
+   "/c/own-the-night?page=1&orderby=position&orderway=desc"
+  ],
+  [
+   "",
+   "/c/black-orchid-collection"
+  ],
+  [
+   "",
+   "/c/christmas-holiday-tee"
+  ],
+  [
+   "",
+   "/c/the-merry-edit?page=1&orderby=position&orderway=desc"
+  ],
+  [
+   "",
+   "/c/season-to-carry"
+  ],
+  [
+   "",
+   "/c/gift-him-warmth"
+  ],
+  [
+   "",
+   "/c/women-sweaters-cardigans"
+  ],
+  [
+   "",
+   "/c/men-sweaters"
+  ],
+  [
+   "",
+   "/c/men?page=1&orderby=popular&orderway=asc&fp[]=Category__fq%3AWallets%7CCategory__fq%3ACombo%20Boxes%7CCategory__fq%3AFormal%20Belts%7CCategory__fq%3ACufflinks"
+  ],
+  [
+   "",
+   "/c/men-sweatshirts"
+  ],
+  [
+   "",
+   "/sale/suit-style-guide"
+  ],
+  [
+   "View All",
+   "/c/new-arrivals?page=1&orderby=popular&orderway=asc&fp[]=Gender__fq%3AMen"
+  ],
+  [
+   "Just InFormal BlazersMen Black Checked Slim Fit Formal Blazer₹ 10999Black",
+   "https://vanheusenindia.abfrl.in/p/men-black-checked-slim-fit-formal-blazer-40626821.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/men-black-checked-slim-fit-formal-blazer-40626821.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "Just InFormal BlazersMen Maroon Solid Slim Fit Formal Blazer₹ 10999Maroon",
+   "https://vanheusenindia.abfrl.in/p/men-maroon-solid-slim-fit-formal-blazer-40626823.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/men-maroon-solid-slim-fit-formal-blazer-40626823.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "Just InFormal SuitsMen Black Solid Slim Fit Formal Two Piece Suit₹ 14999Black",
+   "https://vanheusenindia.abfrl.in/p/men-black-solid-slim-fit-formal-two-piece-suit-40626789.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/men-black-solid-slim-fit-formal-two-piece-suit-40626789.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "Just InFormal TrousersMen Dark Green Solid Ultra Slim Fit Trousers₹ 3299Dark Green",
+   "https://vanheusenindia.abfrl.in/p/men-dark-green-solid-ultra-slim-fit-trousers-40567464.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/men-dark-green-solid-ultra-slim-fit-trousers-40567464.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "Just InFormal BlazersMen Maroon Solid Slim Fit Formal Blazer₹ 8999Maroon",
+   "https://vanheusenindia.abfrl.in/p/men-maroon-solid-slim-fit-formal-blazer-40626796.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/men-maroon-solid-slim-fit-formal-blazer-40626796.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "Just InFormal TrousersMen Brown Solid Custom Fit Trousers₹ 2625Brown",
+   "https://vanheusenindia.abfrl.in/p/men-brown-solid-custom-fit-trousers-40565690.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/men-brown-solid-custom-fit-trousers-40565690.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "Just InFormal BlazersMen Beige Solid Slim Fit Formal Blazer₹ 8499Beige",
+   "https://vanheusenindia.abfrl.in/p/men-beige-solid-slim-fit-formal-blazer-40626797.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/men-beige-solid-slim-fit-formal-blazer-40626797.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "Just InFormal BlazersMen Blue Solid Slim Fit Formal Blazer₹ 9499Blue",
+   "https://vanheusenindia.abfrl.in/p/men-blue-solid-slim-fit-formal-blazer-40626795.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/men-blue-solid-slim-fit-formal-blazer-40626795.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "Just InWedding & Party Wear BlazersMen Navy Solid Slim Fit Party Bandhgala₹ 14999Navy",
+   "https://vanheusenindia.abfrl.in/p/men-navy-solid-slim-fit-party-bandhgala-40626794.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/men-navy-solid-slim-fit-party-bandhgala-40626794.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "Just InParty Wear SuitsMen Teal Solid Slim Fit Party Three Piece Suit₹ 19999Teal",
+   "https://vanheusenindia.abfrl.in/p/men-teal-solid-slim-fit-party-three-piece-suit-40628003.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/men-teal-solid-slim-fit-party-three-piece-suit-40628003.html?source=NEW-ARRIVALS"
+  ],
+  [
+   "View All",
+   "/c/new-arrivals?page=1&orderby=popular&orderway=asc&fp[]=Gender__fq%3AMen"
+  ]
+ ],
+ "intro": "THE AFTER HOURS COLLECTION\nTHE HOLIDAY GIFT GUIDE\n\nYour Guide to Getting Wedding-Ready\n\nFrom the perfect suit to the finishing touches, find inspiration to dress your best for every wedding celebration\n\nVIEW STYLE GUIDE\nNEW ARRIVALS\nMEN\nWOMEN\nJUST IN",
+ "images": 30,
+ "scrollHeight": 8641
+}

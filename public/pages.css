@@ -1,0 +1,41 @@
+@import url('/data/pages/common.css');
+.TermsConditions_leftRightmargin__kt_hg li :is(b,strong){font-weight:600}
+.FAQ_helpCategory__DeMz9 img[width="64"] { width:64px!important; height:64px!important; }
+main[data-section] [hidden] { display:none !important; }
+main[data-section] [class*=FAQ_faqSearch],
+main[data-section] [class*=CustomDropdown_customSelectContainer],
+main[data-section] [class*=StoreLocator_searchContainer] { position:relative; }
+.vh-help-options {
+  position:absolute; top:100%; left:0; right:0; z-index:15;
+  max-height:280px; overflow:auto; background:white; color:#111;
+  box-shadow:0 5px 16px rgba(0,0,0,.14); text-align:left;
+  font:400 14px/1.5 Heebo, sans-serif;
+}
+.vh-help-options button {
+  width:100%; padding:12px 16px; border:0; border-bottom:1px solid #eaeaea;
+  background:#fff; color:inherit; text-align:left; cursor:pointer; font:inherit;
+}
+.vh-help-options button:hover,.vh-help-options button:focus { background:#f6f6f6; }
+main[data-section] [data-link],
+main[data-section] [class*=FAQ_faqSearch] img { cursor:pointer; }
+main[data-section] .vh-wished img { filter:brightness(0) saturate(100%) invert(17%) sepia(96%) saturate(4013%) hue-rotate(341deg); }
+main[data-section] [data-look] > .swiper-wrapper { transform:none !important; }
+main[data-section] .MuiCollapse-root.MuiCollapse-entered { height:auto; visibility:visible; }
+main[data-section] .store-map { height:800px; width:100%; background:#e5e3df; }
+main[data-section] .store-map iframe { width:100%;height:100%;border:0; }
+main[data-section] .store-choice{ cursor:pointer; }
+main[data-section] .store-note{ padding:16px 0; font:400 14px/1.6 Heebo, sans-serif; }
+main[data-section] .store-note a{ text-decoration:underline; }
+main[data-section] [class*=StoreLocator_filters][aria-expanded=false] img { display:none; }
+main[data-section] [class*=StoreLocator_filters][aria-expanded=false]::after { content:'+'; margin-left:6px; }
+main[data-section=blog],main[data-section=blog] iframe {
+  position:fixed; inset:0; width:100%; height:100dvh; z-index:2147483600;
+  background:white; padding:0; margin:0; border:0;
+}
+body:has(main[data-section=blog]){overflow:hidden}
+
+.store-choice{display:block;padding:16px 0;border-bottom:1px solid #ddd;color:#333;font:14px/1.5 Inter}
+.store-choice strong{display:block;color:black;font:18px/1.6 Oswald;text-transform:uppercase}
+.store-choice:hover strong{color:#b0725d}
+.StoreLocator_storeLocatorContainer__4QQT4 .store-map iframe{display:block;width:100%;height:100%}
+

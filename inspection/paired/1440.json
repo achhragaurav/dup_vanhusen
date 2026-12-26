@@ -1,0 +1,304 @@
+{
+  "0": {
+    "path": "/",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.075
+  },
+  "4": {
+    "path": "/wishlist",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 1440,
+      "title": ""
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 1.023
+  },
+  "6": {
+    "path": "/c/men-formal-shirts",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 1440,
+      "title": "Buy Men's Formal Shirts Online - Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 1440,
+      "title": "Buy Men's Formal Shirts Online - Van Heusen"
+    },
+    "percent": 0.705
+  },
+  "7": {
+    "path": "/p/men-charcoal-slim-fit-solid-full-sleeves-formal-shirt-40586334.html",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]",
+        "￟ is not defined"
+      ],
+      "broken": [],
+      "width": 1440,
+      "title": "Buy Men Charcoal Slim Fit Solid Full Sleeves Formal Shirt Online - 40586334 | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 1440,
+      "title": "Men Charcoal Slim Fit Solid Full Sleeves Formal Shirt | Van Heusen"
+    },
+    "percent": 0.248
+  },
+  "8": {
+    "path": "/c/men-jeans",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 1440,
+      "title": "Buy Men's Jeans Online - Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 1440,
+      "title": "Buy Men's Jeans Online - Van Heusen"
+    },
+    "percent": 0.464
+  },
+  "9": {
+    "path": "/c/search?search_query=shirt",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]",
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.592
+  },
+  "19": {
+    "path": "/terms-and-conditions/refer-earn",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.037
+  },
+  "22": {
+    "path": "/cart",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 1440,
+      "title": ""
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 4.291
+  },
+  "23": {
+    "path": "/checkout",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 1440,
+      "title": ""
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.359
+  },
+  "24": {
+    "path": "/privacy-policy",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 1440,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "26": {
+    "path": "/p/women-black-heels-39689459.html",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]",
+        "￟ is not defined"
+      ],
+      "broken": [
+        "https://imagescdn.vanheusenindia.com/img/app/product/3/39689459-https://imagescdn.abfrl.in.undefined"
+      ],
+      "width": 1440,
+      "title": "Buy Women Black Heels Online - 39689459 | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [
+        "http://127.0.0.1:3000/p/women-black-heels-39689459.html"
+      ],
+      "width": 1440,
+      "title": "women black heels | Van Heusen"
+    },
+    "percent": 7.11
+  },
+  "27": {
+    "path": "/p/women-peach-heels-39689455.html",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]",
+        "￟ is not defined"
+      ],
+      "broken": [
+        "https://imagescdn.vanheusenindia.com/img/app/product/3/39689455-https://imagescdn.abfrl.in.undefined"
+      ],
+      "width": 1440,
+      "title": "Buy Women Peach Heels Online - 39689455 | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [
+        "http://127.0.0.1:3000/p/women-peach-heels-39689455.html"
+      ],
+      "width": 1440,
+      "title": "women peach heels | Van Heusen"
+    },
+    "percent": 7.105
+  },
+  "28": {
+    "path": "/p/women-grey-heels-39689458.html",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]",
+        "￟ is not defined"
+      ],
+      "broken": [
+        "https://imagescdn.vanheusenindia.com/img/app/product/3/39689458-https://imagescdn.abfrl.in.undefined"
+      ],
+      "width": 1440,
+      "title": "Buy Women Grey Heels Online - 39689458 | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [
+        "http://127.0.0.1:3000/p/women-grey-heels-39689458.html"
+      ],
+      "width": 1440,
+      "title": "women grey heels | Van Heusen"
+    },
+    "percent": 7.095
+  },
+  "29": {
+    "path": "/p/women-brown-heels-39689457.html",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]",
+        "￟ is not defined"
+      ],
+      "broken": [
+        "https://imagescdn.vanheusenindia.com/img/app/product/3/39689457-https://imagescdn.abfrl.in.undefined"
+      ],
+      "width": 1440,
+      "title": "Buy Women Brown Heels Online - 39689457 | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [
+        "http://127.0.0.1:3000/p/women-brown-heels-39689457.html"
+      ],
+      "width": 1440,
+      "title": "women brown heels | Van Heusen"
+    },
+    "percent": 6.834
+  }
+}

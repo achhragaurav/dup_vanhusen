@@ -1,0 +1,2596 @@
+{
+ "path": "/faq",
+ "status": 200,
+ "events": {
+  "window": [
+   [
+    "load",
+    true,
+    false
+   ],
+   [
+    "mousedown",
+    true,
+    false
+   ],
+   [
+    "pagehide",
+    false,
+    false
+   ],
+   [
+    "pageshow",
+    false,
+    false
+   ],
+   [
+    "pageshow",
+    false,
+    false
+   ],
+   [
+    "pageshow",
+    false,
+    false
+   ],
+   [
+    "message",
+    false,
+    false
+   ],
+   [
+    "message",
+    false,
+    false
+   ],
+   [
+    "scroll",
+    false,
+    false
+   ],
+   [
+    "scroll",
+    false,
+    false
+   ],
+   [
+    "scroll",
+    false,
+    false
+   ],
+   [
+    "scroll",
+    false,
+    false
+   ],
+   [
+    "error",
+    false,
+    false
+   ],
+   [
+    "unhandledrejection",
+    false,
+    false
+   ],
+   [
+    "popstate",
+    false,
+    false
+   ],
+   [
+    "popstate",
+    false,
+    false
+   ],
+   [
+    "load",
+    false,
+    false
+   ],
+   [
+    "hashchange",
+    false,
+    false
+   ],
+   [
+    "hashchange",
+    false,
+    false
+   ],
+   [
+    "online",
+    false,
+    false
+   ],
+   [
+    "offline",
+    false,
+    false
+   ]
+  ],
+  "document": [
+   [
+    "DOMContentLoaded",
+    true,
+    false
+   ],
+   [
+    "abort",
+    true,
+    false
+   ],
+   [
+    "auxclick",
+    true,
+    false
+   ],
+   [
+    "beforetoggle",
+    true,
+    false
+   ],
+   [
+    "cancel",
+    true,
+    false
+   ],
+   [
+    "canplay",
+    true,
+    false
+   ],
+   [
+    "canplaythrough",
+    true,
+    false
+   ],
+   [
+    "click",
+    true,
+    false
+   ],
+   [
+    "close",
+    true,
+    false
+   ],
+   [
+    "contextmenu",
+    true,
+    false
+   ],
+   [
+    "copy",
+    true,
+    false
+   ],
+   [
+    "cut",
+    true,
+    false
+   ],
+   [
+    "drag",
+    true,
+    false
+   ],
+   [
+    "dragend",
+    true,
+    false
+   ],
+   [
+    "dragenter",
+    true,
+    false
+   ],
+   [
+    "dragexit",
+    true,
+    false
+   ],
+   [
+    "dragleave",
+    true,
+    false
+   ],
+   [
+    "dragover",
+    true,
+    false
+   ],
+   [
+    "dragstart",
+    true,
+    false
+   ],
+   [
+    "drop",
+    true,
+    false
+   ],
+   [
+    "durationchange",
+    true,
+    false
+   ],
+   [
+    "emptied",
+    true,
+    false
+   ],
+   [
+    "encrypted",
+    true,
+    false
+   ],
+   [
+    "ended",
+    true,
+    false
+   ],
+   [
+    "error",
+    true,
+    false
+   ],
+   [
+    "gotpointercapture",
+    true,
+    false
+   ],
+   [
+    "input",
+    true,
+    false
+   ],
+   [
+    "invalid",
+    true,
+    false
+   ],
+   [
+    "keydown",
+    true,
+    false
+   ],
+   [
+    "keypress",
+    true,
+    false
+   ],
+   [
+    "keyup",
+    true,
+    false
+   ],
+   [
+    "load",
+    true,
+    false
+   ],
+   [
+    "loadeddata",
+    true,
+    false
+   ],
+   [
+    "loadedmetadata",
+    true,
+    false
+   ],
+   [
+    "loadstart",
+    true,
+    false
+   ],
+   [
+    "lostpointercapture",
+    true,
+    false
+   ],
+   [
+    "mousedown",
+    true,
+    false
+   ],
+   [
+    "mousemove",
+    true,
+    false
+   ],
+   [
+    "mouseout",
+    true,
+    false
+   ],
+   [
+    "mouseover",
+    true,
+    false
+   ],
+   [
+    "mouseup",
+    true,
+    false
+   ],
+   [
+    "paste",
+    true,
+    false
+   ],
+   [
+    "pause",
+    true,
+    false
+   ],
+   [
+    "play",
+    true,
+    false
+   ],
+   [
+    "playing",
+    true,
+    false
+   ],
+   [
+    "pointercancel",
+    true,
+    false
+   ],
+   [
+    "pointerdown",
+    true,
+    false
+   ],
+   [
+    "pointermove",
+    true,
+    false
+   ],
+   [
+    "pointerout",
+    true,
+    false
+   ],
+   [
+    "pointerover",
+    true,
+    false
+   ],
+   [
+    "pointerup",
+    true,
+    false
+   ],
+   [
+    "progress",
+    true,
+    false
+   ],
+   [
+    "ratechange",
+    true,
+    false
+   ],
+   [
+    "reset",
+    true,
+    false
+   ],
+   [
+    "resize",
+    true,
+    false
+   ],
+   [
+    "seeked",
+    true,
+    false
+   ],
+   [
+    "seeking",
+    true,
+    false
+   ],
+   [
+    "stalled",
+    true,
+    false
+   ],
+   [
+    "submit",
+    true,
+    false
+   ],
+   [
+    "suspend",
+    true,
+    false
+   ],
+   [
+    "timeupdate",
+    true,
+    false
+   ],
+   [
+    "touchcancel",
+    true,
+    false
+   ],
+   [
+    "touchend",
+    true,
+    false
+   ],
+   [
+    "touchstart",
+    true,
+    true
+   ],
+   [
+    "volumechange",
+    true,
+    false
+   ],
+   [
+    "scroll",
+    true,
+    false
+   ],
+   [
+    "toggle",
+    true,
+    false
+   ],
+   [
+    "touchmove",
+    true,
+    true
+   ],
+   [
+    "waiting",
+    true,
+    false
+   ],
+   [
+    "wheel",
+    true,
+    true
+   ],
+   [
+    "scrollend",
+    true,
+    false
+   ],
+   [
+    "animationend",
+    true,
+    false
+   ],
+   [
+    "animationiteration",
+    true,
+    false
+   ],
+   [
+    "animationstart",
+    true,
+    false
+   ],
+   [
+    "dblclick",
+    true,
+    false
+   ],
+   [
+    "focusin",
+    true,
+    false
+   ],
+   [
+    "focusout",
+    true,
+    false
+   ],
+   [
+    "transitionrun",
+    true,
+    false
+   ],
+   [
+    "transitionstart",
+    true,
+    false
+   ],
+   [
+    "transitioncancel",
+    true,
+    false
+   ],
+   [
+    "transitionend",
+    true,
+    false
+   ],
+   [
+    "change",
+    true,
+    false
+   ],
+   [
+    "compositionend",
+    true,
+    false
+   ],
+   [
+    "textInput",
+    true,
+    false
+   ],
+   [
+    "compositionstart",
+    true,
+    false
+   ],
+   [
+    "compositionupdate",
+    true,
+    false
+   ],
+   [
+    "DOMContentLoaded",
+    false,
+    false
+   ],
+   [
+    "auxclick",
+    false,
+    false
+   ],
+   [
+    "click",
+    false,
+    false
+   ],
+   [
+    "click",
+    false,
+    false
+   ],
+   [
+    "click",
+    false,
+    false
+   ],
+   [
+    "contextmenu",
+    false,
+    false
+   ],
+   [
+    "contextmenu",
+    false,
+    false
+   ],
+   [
+    "copy",
+    false,
+    false
+   ],
+   [
+    "cut",
+    false,
+    false
+   ],
+   [
+    "drag",
+    false,
+    false
+   ],
+   [
+    "dragend",
+    false,
+    false
+   ],
+   [
+    "dragenter",
+    false,
+    false
+   ],
+   [
+    "dragexit",
+    false,
+    false
+   ],
+   [
+    "dragleave",
+    false,
+    false
+   ],
+   [
+    "dragover",
+    false,
+    false
+   ],
+   [
+    "dragstart",
+    false,
+    false
+   ],
+   [
+    "drop",
+    false,
+    false
+   ],
+   [
+    "gotpointercapture",
+    false,
+    false
+   ],
+   [
+    "input",
+    false,
+    false
+   ],
+   [
+    "keydown",
+    false,
+    false
+   ],
+   [
+    "keypress",
+    false,
+    false
+   ],
+   [
+    "keyup",
+    false,
+    false
+   ],
+   [
+    "lostpointercapture",
+    false,
+    false
+   ],
+   [
+    "mousedown",
+    false,
+    false
+   ],
+   [
+    "mousemove",
+    false,
+    false
+   ],
+   [
+    "mouseout",
+    false,
+    false
+   ],
+   [
+    "mouseover",
+    false,
+    false
+   ],
+   [
+    "mouseup",
+    false,
+    false
+   ],
+   [
+    "paste",
+    false,
+    false
+   ],
+   [
+    "pointercancel",
+    false,
+    false
+   ],
+   [
+    "pointerdown",
+    false,
+    false
+   ],
+   [
+    "pointermove",
+    false,
+    false
+   ],
+   [
+    "pointerout",
+    false,
+    false
+   ],
+   [
+    "pointerover",
+    false,
+    false
+   ],
+   [
+    "pointerup",
+    false,
+    false
+   ],
+   [
+    "reset",
+    false,
+    false
+   ],
+   [
+    "submit",
+    false,
+    false
+   ],
+   [
+    "touchcancel",
+    false,
+    false
+   ],
+   [
+    "touchend",
+    false,
+    false
+   ],
+   [
+    "touchstart",
+    false,
+    true
+   ],
+   [
+    "touchmove",
+    false,
+    true
+   ],
+   [
+    "wheel",
+    false,
+    true
+   ],
+   [
+    "animationend",
+    false,
+    false
+   ],
+   [
+    "animationiteration",
+    false,
+    false
+   ],
+   [
+    "animationstart",
+    false,
+    false
+   ],
+   [
+    "dblclick",
+    false,
+    false
+   ],
+   [
+    "focusin",
+    false,
+    false
+   ],
+   [
+    "focusout",
+    false,
+    false
+   ],
+   [
+    "transitionrun",
+    false,
+    false
+   ],
+   [
+    "transitionstart",
+    false,
+    false
+   ],
+   [
+    "transitioncancel",
+    false,
+    false
+   ],
+   [
+    "transitionend",
+    false,
+    false
+   ],
+   [
+    "change",
+    false,
+    false
+   ],
+   [
+    "compositionend",
+    false,
+    false
+   ],
+   [
+    "textInput",
+    false,
+    false
+   ],
+   [
+    "compositionstart",
+    false,
+    false
+   ],
+   [
+    "compositionupdate",
+    false,
+    false
+   ],
+   [
+    "growthbookpersist",
+    false,
+    false
+   ],
+   [
+    "growthbookrefresh",
+    false,
+    false
+   ],
+   [
+    "visibilitychange",
+    false,
+    false
+   ],
+   [
+    "growthbookdata",
+    false,
+    false
+   ]
+  ],
+  "document.querySelector(\"main\")": [],
+  "document.querySelector(\"main input\")": [
+   [
+    "invalid",
+    false,
+    false
+   ]
+  ],
+  "document.querySelector(\"main a\")": []
+ },
+ "assets": {
+  "https://vanheusenindia.abfrl.in/_next/static/css/f05eda750a152760.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "07fbc0b58b66b971",
+   "text/css",
+   76085
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/626c5b835ca17bed.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "51233258bd485a1f",
+   "text/css",
+   19865
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/b1aca0b87bad88b9.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "b9dadf30da9ee003",
+   "text/css",
+   91172
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/2ef6f53bef3624cd.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "dab800f96dc7602d",
+   "text/css",
+   46916
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/196f67c76e1413d8.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "4de943f15277c0b1",
+   "text/css",
+   7983
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/fd07ba22fa7040a5.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "a0b480262a4f3dfb",
+   "text/css",
+   23429
+  ],
+  "https://imagescdn.abfrl.in/uploads/micrositmedia/production/faqlanding_headingBanner_17736654226030.jpg": [
+   "a356a32e0f2d5b4c",
+   "image/avif",
+   124053
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/f231189abe9bc8ee.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "bca77854bfb5c4c5",
+   "text/css",
+   62276
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/header_brand_logo_VH.png?auto=format": [
+   "45a396d052bfff18",
+   "image/webp",
+   1268
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Regular.woff2": [
+   "cdfade595a4e7f24",
+   "binary/octet-stream",
+   17908
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/fa7f0116891ba63e.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "8c3b99c8f671854e",
+   "text/css",
+   6105
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/icon_sprite.png": [
+   "00c96fa5a743cab1",
+   "image/webp",
+   15024
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Heebo/Heebo-Regular.woff2": [
+   "ab91985808d9b015",
+   "application/font-woff2",
+   40160
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Inter/Inter_Regular.woff2": [
+   "9ef8aee392f214b6",
+   "binary/octet-stream",
+   37716
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Heebo/Heebo-Medium.woff2": [
+   "51799bd1b585cf42",
+   "application/font-woff2",
+   33856
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Medium.woff2": [
+   "7a5b8a5b0df33b0f",
+   "binary/octet-stream",
+   17908
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/ABFRL_logo_image.svg": [
+   "dc297cfca4db1959",
+   "image/svg+xml",
+   9387
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/chevron_arrow_right_grey.svg": [
+   "43237a44a6723b7e",
+   "image/svg+xml",
+   990
+  ],
+  "https://imagescdn.abfrl.in/img/app/brands/superapp/Icons/chevron_arrow_right.svg": [
+   "05e20a13565ac7f5",
+   "image/svg+xml",
+   990
+  ],
+  "https://imagescdn.abfrl.in/uploads/micrositmedia/production/faq_AccordionContent_1774615365979.jpg?w=64&h=64&auto=format": [
+   "a20cf92223c6509d",
+   "image/webp",
+   272
+  ],
+  "https://imagescdn.abfrl.in/img/app/brands/superapp/Icons/search_icon_VH.svg": [
+   "a0c6f5e4f63481cd",
+   "image/svg+xml",
+   740
+  ],
+  "https://imagescdn.abfrl.in/uploads/micrositmedia/production/faq_AccordionContent_17736550670090.svg?w=64&h=64&auto=format": [
+   "74cf012755bc7785",
+   "image/svg+xml",
+   2281
+  ],
+  "https://imagescdn.abfrl.in/uploads/micrositmedia/production/faq_AccordionContent_17736551348630.svg?w=64&h=64&auto=format": [
+   "fdbccee1f6b27031",
+   "image/svg+xml",
+   1794
+  ],
+  "https://imagescdn.abfrl.in/uploads/micrositmedia/production/faq_AccordionContent_17736551874400.svg?w=64&h=64&auto=format": [
+   "5c89581c024f86ce",
+   "image/svg+xml",
+   1553
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/8193a3dbf0798901.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "ff9efef029abd934",
+   "text/css",
+   9135
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/location-pin-v11.png?auto=format": [
+   "431e68f848ded139",
+   "image/png",
+   470
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/9f2f7588fef0570a.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "842a492355b6b0be",
+   "text/css",
+   56188
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Inter/Inter_Medium.woff2": [
+   "d5895a254e4d0638",
+   "binary/octet-stream",
+   37716
+  ],
+  "https://imagescdn.abfrl.in/img/app/categorymedia/production/1/135-437-21211.jpg?auto=format&w=310": [
+   "bd2d112d77eba02e",
+   "image/avif",
+   16857
+  ],
+  "https://imagescdn.abfrl.in/img/app/categorymedia/production/1/135-437-20593.jpg?auto=format&w=310": [
+   "5c21ff095befe463",
+   "image/avif",
+   13529
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/381d197f43a614dc.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "a5fd3e6d3572b5c2",
+   "text/css",
+   37340
+  ],
+  "https://imagescdn.abfrl.in/img/app/brands/superapp/Icons/social_media_logo.svg": [
+   "0cc2dbc05ada75bf",
+   "image/svg+xml",
+   6581
+  ],
+  "https://vanheusenindia.abfrl.in/wifiIcon/wifiProblemIcon.svg": [
+   "44d32b7786f1b58f",
+   "image/svg+xml",
+   535
+  ]
+ },
+ "net": [
+  [
+   "document",
+   200,
+   "https://vanheusenindia.abfrl.in/faq"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/f05eda750a152760.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/626c5b835ca17bed.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/b1aca0b87bad88b9.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/2ef6f53bef3624cd.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/196f67c76e1413d8.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/main-app-59ed80d20ea8aa03.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/layout-8be7b3d822c6e08d.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/87702-8cd9344122c3a6a3.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/4bd1b696-bad92808725a934a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/76849d38-7194b9227e1d1e4b.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/81356-339f6f3f393dbac1.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/fd07ba22fa7040a5.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/62636-27020df000016a68.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/36933-9d171c264ec8df9e.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/957-73b538fd08cbd85a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/webpack-aabdaf7046a005be.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/error-4de030d19e4bd00c.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/8312-fc115144e7ceb78c.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/49050.4f99e8a8c105bafd.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/41379.8dc773ce716422e7.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/3147.c7afd4e59a91a96b.js"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/uploads/micrositmedia/production/faqlanding_headingBanner_17736654226030.jpg"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/67705.0b818695da21a081.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/33077-76b86abac16cba4d.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/59751.2430e1fddd30f9d2.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/64822-02c6edd95440d58a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/46888.c8de9cc1e9139b85.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/74558.90c8e3d14059233f.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/12495-6916cb040ffe3735.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/12865.2e3497d44ccf12f6.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/not-found-3724fc6bebbd5932.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/15724-52ed6aed84f2de4e.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/79728.53e6cce885d29f3a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/41125.6bd5034a0a444f46.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/81551-041b488f15fc3798.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/42116.adb040bb42213a02.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/96920-5f0a2823d2ead64b.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/31255-06110bad3a240d7d.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/f231189abe9bc8ee.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/36767-e3e537cd640bacd7.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/faq/page-fa45ed0daca2e296.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/95740.59f9bed4b67814c1.js"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/header_brand_logo_VH.png"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Regular.woff2"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/fa7f0116891ba63e.css"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/icon_sprite.png"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Heebo/Heebo-Regular.woff2"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Inter/Inter_Regular.woff2"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Heebo/Heebo-Medium.woff2"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Medium.woff2"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/ABFRL_logo_image.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/chevron_arrow_right_grey.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/img/app/brands/superapp/Icons/chevron_arrow_right.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/uploads/micrositmedia/production/faq_AccordionContent_1774615365979.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/img/app/brands/superapp/Icons/search_icon_VH.svg"
+  ],
+  [
+   "other",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/favicon/favicon_vh.ico"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/uploads/micrositmedia/production/faq_AccordionContent_17736550670090.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/uploads/micrositmedia/production/faq_AccordionContent_17736551348630.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/uploads/micrositmedia/production/faq_AccordionContent_17736551874400.svg"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/89473.61baa017df6ab721.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/8193a3dbf0798901.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/31867.4e0edf9dcd738e95.js"
+  ],
+  [
+   "other",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/favicon/favicon_vh.ico"
+  ],
+  [
+   "fetch",
+   200,
+   "https://vanheusenindia.abfrl.in/faq"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/location-pin-v11.png"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "script",
+   200,
+   "https://cdn.jsdelivr.net/npm/@growthbook/growthbook/dist/bundles/auto.min.js"
+  ],
+  [
+   "script",
+   200,
+   "https://script.crazyegg.com/pages/scripts/0107/1874.js"
+  ],
+  [
+   "fetch",
+   200,
+   "https://cdn.growthbook.io/api/features/sdk-H5uL0yqvS3SinmMn"
+  ],
+  [
+   "xhr",
+   200,
+   "https://script.crazyegg.com/pages/data-scripts/0107/1874/site/vanheusenindia.abfrl.in.json"
+  ],
+  [
+   "script",
+   200,
+   "https://script.crazyegg.com/pages/versioned/common-scripts/326541ce96b3560921b6ba9e39c733fd.js"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/73850.6e08d274fb5e4d2c.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/9f2f7588fef0570a.css"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Inter/Inter_Medium.woff2"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/img/app/categorymedia/production/1/135-437-21211.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/img/app/categorymedia/production/1/135-437-20593.jpg"
+  ],
+  [
+   "xhr",
+   200,
+   "https://script.crazyegg.com/pages/data-scripts/0107/1874/sampling/vanheusenindia.abfrl.in.json"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/36519-c28f7fab4b7586a6.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/16634.d9493fdfcbf33aed.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/30463.6f962ac44f6a0044.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/381d197f43a614dc.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/64484.051187b8d41b8c63.js"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/img/app/brands/superapp/Icons/social_media_logo.svg"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "image",
+   200,
+   "https://vanheusenindia.abfrl.in/wifiIcon/wifiProblemIcon.svg"
+  ]
+ ],
+ "errors": [
+  "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+ ],
+ "styleKeys": [
+  "b917ebdf0bee5e83",
+  "adf1918681b05c6b",
+  "0893477e43b14e62",
+  "1b2bd776b04ed421",
+  "8d56c29f1a287dc1",
+  "8b42155629cd70e3",
+  "69353aaefe5bcfee",
+  "8a1e4ce0de5f4a6b",
+  "07a9fe74dd7b808d",
+  "8abb4ff5387aae04",
+  "dad23ce45c185190",
+  "bff69ab2ae0e5720",
+  "697ae1d6d8c0eec4",
+  "e04d49551553a7bf",
+  "317a7242aec26827",
+  "2e719b96ae525f15",
+  "7cf9b74de1bb1f23",
+  "5c691fead95cfbcb",
+  "76a9d4536cc9c32c",
+  "76a9d4536cc9c32c"
+ ],
+ "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen",
+ "url": "https://vanheusenindia.abfrl.in/faq",
+ "widgets": [],
+ "nodes": {
+  "main.application-wrapper.vanhuesen": {
+   "rect": [
+    0,
+    144,
+    1440,
+    1229.78125
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "1440px",
+   "height": "1229.78px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.content-page-wrapper": {
+   "rect": [
+    0,
+    144,
+    1440,
+    1229.78125
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "1440px",
+   "height": "1229.78px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FAQ_breadCrumbContainer__iWp_V": {
+   "rect": [
+    0,
+    144,
+    1440,
+    0
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "1440px",
+   "height": "0px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FAQ_faq_breadCrumb__F_D0m.max-container": {
+   "rect": [
+    100,
+    144,
+    87.125,
+    37
+   ],
+   "display": "flex",
+   "position": "absolute",
+   "top": "0px",
+   "zIndex": "1",
+   "width": "87.125px",
+   "height": "37px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 100px",
+   "padding": "10px 0px 0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "a.": {
+   "rect": [
+    100,
+    161.5,
+    32.296875,
+    12
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "32.2969px",
+   "height": "12px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Heebo",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "12px",
+   "letterSpacing": "normal",
+   "color": "rgb(136, 136, 136)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(136, 136, 136)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "img.": {
+   "rect": [
+    132.296875,
+    154,
+    27,
+    27
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "27px",
+   "height": "27px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto 27 / 27",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.FAQ_breadCrumb_text__GbCT2": {
+   "rect": [
+    159.296875,
+    161.5,
+    27.828125,
+    12
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "27.8281px",
+   "height": "12px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Heebo",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "12px",
+   "letterSpacing": "normal",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.": {
+   "rect": [
+    0,
+    144,
+    1440,
+    1229.78125
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "1440px",
+   "height": "1229.78px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FAQ_backImage__HlYDj": {
+   "rect": [
+    0,
+    144,
+    1440,
+    400
+   ],
+   "display": "flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "1440px",
+   "height": "400px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FAQ_content__6i2OF": {
+   "rect": [
+    400,
+    274,
+    640,
+    140
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "640px",
+   "height": "140px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "p.MuiTypography-root.MuiTypography-body1.FAQ_title__0w7IE.mui-1hovvkq": {
+   "rect": [
+    400,
+    274,
+    640,
+    42
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "640px",
+   "height": "42px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Heebo",
+   "fontSize": "35px",
+   "fontWeight": "400",
+   "lineHeight": "42px",
+   "letterSpacing": "normal",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FAQ_faqSearch__0IcXf": {
+   "rect": [
+    400,
+    316,
+    640,
+    98
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "640px",
+   "height": "98px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "28px 0px 20px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "input.": {
+   "rect": [
+    400,
+    344,
+    590,
+    50
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "590px",
+   "height": "50px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "1px 2px 1px 13px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "1 1 0%",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Arial",
+   "fontSize": "13.3333px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(245, 245, 245)",
+   "border": "2px inset rgb(118, 118, 118)",
+   "borderRadius": "4px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "p.MuiTypography-root.MuiTypography-body1.FAQ_desc__X_0rL.mui-1hovvkq": {
+   "rect": [
+    400,
+    414,
+    640,
+    0
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "640px",
+   "height": "0px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Heebo",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "26.08px",
+   "letterSpacing": "normal",
+   "color": "rgb(255, 255, 255)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.max-container": {
+   "rect": [
+    100,
+    608,
+    1240,
+    765.78125
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "1240px",
+   "height": "765.781px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 100px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FAQ_commonlyQuestionContainer__fSHrM": {
+   "rect": [
+    100,
+    608,
+    1240,
+    181
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "1240px",
+   "height": "181px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "64px 0px 60px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "p.MuiTypography-root.MuiTypography-body1.FAQ_commonlyQuestionTitle__98csB.mui-1hovvkq": {
+   "rect": [
+    100,
+    608,
+    1240,
+    31
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "1240px",
+   "height": "31px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 20px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Heebo",
+   "fontSize": "21px",
+   "fontWeight": "500",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-container.MuiGrid-spacing-xs-2.5.mui-1jrd21b": {
+   "rect": [
+    80,
+    639,
+    1260,
+    150
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "1260px",
+   "height": "150px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "-20px 0px 0px -20px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.MuiGrid-grid-md-4.mui-19egsyp": {
+   "rect": [
+    80,
+    639,
+    420,
+    75
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "420px",
+   "height": "75px",
+   "maxWidth": "33.3333%",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "20px 0px 0px 20px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 33.3333%",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "a.FAQ_commonlyQuestion__CVP77": {
+   "rect": [
+    100,
+    659,
+    400,
+    55
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "400px",
+   "height": "55px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 0px 0px 19px",
+   "gap": "normal",
+   "justifyContent": "space-between",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(248, 246, 244)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "4px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "p.MuiTypography-root.MuiTypography-body1.FAQ_question__UR2Zx.mui-1hovvkq": {
+   "rect": [
+    119,
+    673.453125,
+    197.34375,
+    26.078125
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "197.344px",
+   "height": "26.0781px",
+   "maxWidth": "350px",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Heebo",
+   "fontSize": "16px",
+   "fontWeight": "500",
+   "lineHeight": "26.08px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.MuiGrid-grid-md-3.mui-1ha4th6": {
+   "rect": [
+    80,
+    884,
+    315,
+    489.78125
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "315px",
+   "height": "489.781px",
+   "maxWidth": "25%",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "20px 0px 0px 20px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 25%",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FAQ_faqContainer__1Ju6t": {
+   "rect": [
+    100,
+    904,
+    295,
+    469.78125
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "295px",
+   "height": "469.781px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "space-between",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(248, 246, 244)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "4px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FAQ_helpCategory__DeMz9": {
+   "rect": [
+    100,
+    904,
+    295,
+    64
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "295px",
+   "height": "64px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(255, 255, 255)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "p.MuiTypography-root.MuiTypography-body1.mui-1hovvkq": {
+   "rect": [
+    164,
+    924,
+    162.328125,
+    24
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "162.328px",
+   "height": "24px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Heebo",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgb(40, 40, 40)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(40, 40, 40)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.FAQ_questioncontainer__aO9l0": {
+   "rect": [
+    100,
+    968,
+    295,
+    297.46875
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "295px",
+   "height": "297.469px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 17px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "4px 4px 0px 0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "a.FAQ_categoryQuestion__S_gX0": {
+   "rect": [
+    117,
+    968,
+    261,
+    83.15625
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "261px",
+   "height": "83.1562px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "20px 0px 10px",
+   "gap": "normal",
+   "justifyContent": "space-between",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "-apple-system, BlinkMacSystemFont, Inter, \"Open Sans\", \"Bebas Neue\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", serif, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "16px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "p.MuiTypography-root.MuiTypography-body1.FAQ_seemore__45ped.mui-1hovvkq": {
+   "rect": [
+    100,
+    1332.78125,
+    104.40625,
+    21
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "104.406px",
+   "height": "21px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 10px",
+   "padding": "0px 17px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Heebo",
+   "fontSize": "14px",
+   "fontWeight": "500",
+   "lineHeight": "21px",
+   "letterSpacing": "0.5px",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  }
+ },
+ "nav": [
+  [
+   "Home",
+   "/"
+  ]
+ ],
+ "intro": "Home\nFAQs\n\nHOW CAN WE HELP YOU?\n\nFIND ANSWER TO COMMONLY ASKED QUESTIONS\n\nHow can I cancel my order?\n\nWhen will I get my refund?\n\nWhat is the estimated delivery time?\n\nCan I return the product at a nearby store?\n\nWhat should I do if I miss my deliver",
+ "images": 28,
+ "scrollHeight": 1230
+}

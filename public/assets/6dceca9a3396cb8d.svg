@@ -1,0 +1,21 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="100%" y1="58.563%" x2="0%" y2="58.563%" id="63hdz0kcec">
+            <stop stop-color="#C7833D" offset="0%"/>
+            <stop stop-color="#C59A37" offset="100%"/>
+        </linearGradient>
+        <path d="m3.837.752 3.895 11.332-.644 1.744.003.01-.116.294-.014.042-.001-.001v.001L6.565 15.2 1.246.752h2.59zm6.506 4.243-2.049 5.562-.579-1.684v.003L7.09 7.052l.748-2.057h2.504zM11.898.752 10.693 4.02H8.199L9.404.752h2.494zM0 0l.31.752H4.56L4.351 0H0zm8.734 0-.211.752h4.261L13.086 0H8.734z" id="lkuw2m99za"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <path d="M31.767 50C25.426 41.016 16 34.472 16 25.767S23.062 10 31.767 10c8.706 0 15.758 7.062 15.758 15.767 0 8.705-9.425 15.249-15.758 24.233z" fill="#000"/>
+        <g transform="translate(25.6 20.4)">
+            <mask id="27lo817atb" fill="#fff">
+                <use xlink:href="#lkuw2m99za"/>
+            </mask>
+            <use fill="#FFF" xlink:href="#lkuw2m99za"/>
+            <g mask="url(#27lo817atb)" fill="url(#63hdz0kcec)">
+                <path d="M-3.6-2.4h20v20h-20z"/>
+            </g>
+        </g>
+    </g>
+</svg>

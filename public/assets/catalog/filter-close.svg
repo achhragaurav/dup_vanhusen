@@ -1,0 +1,14 @@
+<svg width="21" height="21" viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <path d="m5.96 0 .318.348-2.796 2.62L6.278 5.59l-.317.348L3.139 3.29.317 5.938 0 5.59l2.795-2.622L0 .348.317 0 3.14 2.646 5.961 0z" id="cidoggvbga"/>
+    </defs>
+    <g transform="translate(7.028 7.725)" fill="none" fill-rule="evenodd">
+        <mask id="mw3g864nkb" fill="#fff">
+            <use xlink:href="#cidoggvbga"/>
+        </mask>
+        <use fill="#000" fill-rule="nonzero" xlink:href="#cidoggvbga"/>
+        <g mask="url(#mw3g864nkb)" fill="#B0725D">
+            <path d="M-6.564-7.125h20.09v20h-20.09z"/>
+        </g>
+    </g>
+</svg>

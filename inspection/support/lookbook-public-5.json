@@ -1,0 +1,4488 @@
+{
+ "success": true,
+ "results": {
+  "products": [
+   {
+    "strategyMessage": "Similar Items",
+    "strategyName": "SimilarProducts",
+    "placement": "item_page.listing_similar_items_recs_5_desktop",
+    "shopId": 6,
+    "sequence": 0,
+    "componentName": "defaultStaticComponentType",
+    "componentSelection": "recommend-you",
+    "alogoProdids": "40006255,39989819,40052706,39989818,39989854,40017401,39989856,39989852,40001967,40228994",
+    "storeCode": "",
+    "expressDeliveryEans": [],
+    "expressDeliveryProductIds": [],
+    "GSTApplicableProdIds": [],
+    "hits": [
+     {
+      "_index": "flyte_production_products_v2",
+      "_id": "40006255",
+      "_score": 5,
+      "_ignored": [
+       "CustomerCareDetails.keyword",
+       "Sizes.StoreIds.keyword",
+       "StoreIds.keyword"
+      ],
+      "_source": {
+       "ProductViews": 0,
+       "OrdersCount": 81,
+       "StoreIds": "21597,25624,25781,25898,27561,27778,28054,28111,28137,28153,28165,28170,28267,28338,28633,29106,W501_3106,WBMFL03,WBMFL04,25859,25971,26822,26980,26981,27932,27933,28088,28126,28143,28150,28152,28154,28162,28174,28270,28300,28324,28388,29638,29674,29749,W512_3106,22259,26128,26620,27256,27931,28096,28140,28163,28167,28393,29317,25622,25917,26869,27206,27672,27873,27990,28138,28317,28333,28356,29074,29084,28090",
+       "ProductID": 40006255,
+       "StyleCode": "VWTPFRGFR38729",
+       "DollarPrice": "0.00",
+       "Price": "2999.000000",
+       "PublishedDate": "2025-08-01 12:37:45",
+       "FirstInStock": "2025-08-01 12:37:45",
+       "IsReturnable": 1,
+       "Name": "Women Brown Solid Casual Trousers",
+       "ShortDescription": "Women Brown Solid Casual Trousers",
+       "LinkRewrite": "women-brown-solid-casual-genericfit-trousers",
+       "DefaultCategoryID": 8776,
+       "CategoryGroupID": null,
+       "DefaultCategoryName": "Casual Trousers",
+       "DefaultCategoryLinkRewrite": "women-casual-trousers",
+       "Active": 1,
+       "ShopID": 6,
+       "ShopIDs": [
+        1,
+        6,
+        10
+       ],
+       "GenderID": 24,
+       "Gender": "Women",
+       "GenderLinkRewrite": "women",
+       "ProductHierarchy": [
+        {
+         "FullLink": "c/women",
+         "LinkRewrite": "women",
+         "Sequence": 1,
+         "ID": 24,
+         "Name": "WOMEN"
+        },
+        {
+         "FullLink": "shop/women-trousers-and-leggings",
+         "LinkRewrite": "women-trousers-and-leggings",
+         "Sequence": 2,
+         "ID": 174,
+         "Name": "Trousers"
+        },
+        {
+         "FullLink": "c/women-casual-trousers",
+         "LinkRewrite": "women-casual-trousers",
+         "Sequence": 3,
+         "ID": 8776,
+         "Name": "Casual Trousers"
+        }
+       ],
+       "Features": {
+        "Brand": "Van Heusen",
+        "Color": "Brown",
+        "Fit": "Regular Fit",
+        "Material": "100% Polyester",
+        "Occasion": "Casual",
+        "Pattern": "Solid",
+        "Subbrand": "Van Heusen Woman",
+        "TrouserFront": "Pleated",
+        "BrandFit": "Regular Fit",
+        "ColorHex": "#6A3E2F",
+        "ProductType": "Trousers",
+        "Collection": "VW Casual",
+        "WaistbandType": "Elastic"
+       },
+       "FOEnabledFeatures": [
+        {
+         "Position": 1,
+         "DisplayName": "ColorHex",
+         "FeatureName": "ColorHex",
+         "FeatureValueName": "#6A3E2F"
+        },
+        {
+         "Position": 2,
+         "DisplayName": "Brand",
+         "FeatureName": "Brand",
+         "FeatureValueName": "Van Heusen"
+        },
+        {
+         "Position": 3,
+         "DisplayName": "Subbrand",
+         "FeatureName": "Subbrand",
+         "FeatureValueName": "Van Heusen Woman"
+        },
+        {
+         "Position": 4,
+         "DisplayName": "Fit",
+         "FeatureName": "Fit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 6,
+         "DisplayName": "Pattern",
+         "FeatureName": "Pattern",
+         "FeatureValueName": "Solid"
+        },
+        {
+         "Position": 7,
+         "DisplayName": "Occasion",
+         "FeatureName": "Occasion",
+         "FeatureValueName": "Casual"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "Color",
+         "FeatureName": "Color",
+         "FeatureValueName": "Brown"
+        },
+        {
+         "Position": 9,
+         "DisplayName": "Material",
+         "FeatureName": "Material",
+         "FeatureValueName": "100% Polyester"
+        },
+        {
+         "Position": 31,
+         "DisplayName": "TrouserFront",
+         "FeatureName": "TrouserFront",
+         "FeatureValueName": "Pleated"
+        },
+        {
+         "Position": 36,
+         "DisplayName": "WaistbandType",
+         "FeatureName": "WaistbandType",
+         "FeatureValueName": "Elastic"
+        },
+        {
+         "Position": 52,
+         "DisplayName": "ProductType",
+         "FeatureName": "ProductType",
+         "FeatureValueName": "Trousers"
+        },
+        {
+         "Position": 82,
+         "DisplayName": "BrandFit",
+         "FeatureName": "BrandFit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 105,
+         "DisplayName": "RetekDepartment",
+         "FeatureName": "RetekDepartment",
+         "FeatureValueName": "VW Casual"
+        }
+       ],
+       "Discount": {
+        "Type": "percentage",
+        "Amount": 51,
+        "StartDate": "2026-12-17 18:30:00",
+        "EndDate": "2027-03-31 23:30:00"
+       },
+       "SellingPrice": "1469.00",
+       "DollarDiscount": null,
+       "DollarSellingPrice": "0.00",
+       "SimilarProducts": "",
+       "Media": {
+        "Images": [
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 1,
+          "ID": 20544613,
+          "SFO": 1,
+          "Name": "40006255-20544613"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 2,
+          "ID": 20544614,
+          "SFO": 1,
+          "Name": "40006255-20544614"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 3,
+          "ID": 20544615,
+          "SFO": 1,
+          "Name": "40006255-20544615"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 4,
+          "ID": 20544616,
+          "SFO": 1,
+          "Name": "40006255-20544616"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 5,
+          "ID": 20544617,
+          "SFO": 1,
+          "Name": "40006255-20544617"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 6,
+          "ID": 20544618,
+          "SFO": 1,
+          "Name": "40006255-20544618"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 7,
+          "ID": 20544619,
+          "SFO": 1,
+          "Name": "40006255-20544619"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 11,
+          "ID": 20544621,
+          "SFO": 0,
+          "Name": "40006255-20544621"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 12,
+          "ID": 20544622,
+          "SFO": 0,
+          "Name": "40006255-20544622"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 13,
+          "ID": 20544623,
+          "SFO": 0,
+          "Name": "40006255-20544623"
+         }
+        ],
+        "Swatch": "40006255-20544620",
+        "SwatchExtension": "jpg",
+        "Videos": []
+       },
+       "Sizes": [
+        {
+         "IsDefault": 1,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21597,25624,25781,25898,27561,27778,28054,28111,28137,28153,28165,28170,28267,28338,28633,29106,W501_3106,WBMFL03,WBMFL04",
+         "Reference": "VWTPFRGFR38729_VWTPFRGFR38729_26",
+         "Quantity": 20,
+         "Sequence": 91,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "26",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943577",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7205742,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "25859,25971,26822,26980,26981,27778,27932,27933,28088,28111,28126,28143,28150,28152,28154,28162,28174,28270,28300,28324,28338,28388,29638,29674,29749,W501_3106,W512_3106,WBMFL03,WBMFL04",
+         "Reference": "VWTPFRGFR38729_VWTPFRGFR38729_28",
+         "Quantity": 48,
+         "Sequence": 93,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "28",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943584",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7205743,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22259,25859,25898,26128,26620,26981,27256,27778,27931,27932,27933,28054,28096,28111,28126,28140,28150,28153,28154,28162,28163,28167,28170,28174,28270,28300,28324,28393,29106,29317,29638,29749,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGFR38729_VWTPFRGFR38729_30",
+         "Quantity": 98,
+         "Sequence": 95,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "30",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943591",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7205744,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "25622,25859,25917,26128,26822,26869,27206,27256,27561,27672,27778,27873,27931,27932,27933,27990,28054,28088,28126,28137,28138,28140,28150,28153,28154,28162,28163,28170,28270,28300,28317,28324,28333,28356,28388,28393,29074,29084,29106,29317,29638,29749,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGFR38729_VWTPFRGFR38729_32",
+         "Quantity": 93,
+         "Sequence": 97,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "32",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943607",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7205745,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "25622,25859,25917,25971,26128,26869,26981,27256,27561,27778,27931,28054,28090,28111,28126,28137,28140,28150,28152,28154,28174,28270,28300,28317,28333,28356,29084,29317,29638,29674,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGFR38729_VWTPFRGFR38729_34",
+         "Quantity": 67,
+         "Sequence": 99,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "34",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943614",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7205746,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "27561,28111,29317,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGFR38729_VWTPFRGFR38729_36",
+         "Quantity": 9,
+         "Sequence": 101,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "36",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943621",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7205747,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "",
+         "Reference": "VWTPFRGFR38729_VWTPFRGFR38729_38",
+         "Quantity": 0,
+         "Sequence": 103,
+         "DollarDiscount": {},
+         "SellerIds": "",
+         "Name": "38",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396289308",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7205748,
+         "DollarPrice": "0.00"
+        }
+       ],
+       "Quantity": 335,
+       "ColorAwayProducts": [],
+       "CustomerRatings": 0,
+       "ColorHex": "#6A3E2F",
+       "Color": "Brown",
+       "IsWishlisted": false
+      },
+      "_type": "product"
+     },
+     {
+      "_index": "flyte_production_products_v2",
+      "_id": "39989819",
+      "_score": 5,
+      "_ignored": [
+       "CustomerCareDetails.keyword",
+       "Sizes.StoreIds.keyword",
+       "StoreIds.keyword"
+      ],
+      "_source": {
+       "ProductViews": 0,
+       "OrdersCount": 94,
+       "StoreIds": "21563,21770,22252,25622,25805,25816,25973,27117,27779,27931,28097,28138,28164,28244,28324,28356,28388,29107,W501_3106,WBMFL03,25517,25521,25532,25623,25747,25781,25842,25898,25907,26620,26869,27003,27029,27089,27208,27534,27932,27933,28088,28110,28149,28152,28153,28167,28170,28174,28175,28300,28317,28338,29084,29106,22259,26495,26502,27561,27940,28111,28134,28143,28361",
+       "ProductID": 39989819,
+       "StyleCode": "VWTPFRGF952684",
+       "DollarPrice": "0.00",
+       "Price": "3897.000000",
+       "PublishedDate": "2025-07-11 12:31:02",
+       "FirstInStock": "2025-07-11 12:31:02",
+       "IsReturnable": 1,
+       "Name": "Women Black Solid Casual Trousers",
+       "ShortDescription": "Women Black Solid Casual Trousers",
+       "LinkRewrite": "women-black-solid-casual-genericfit-trousers",
+       "DefaultCategoryID": 8776,
+       "CategoryGroupID": null,
+       "DefaultCategoryName": "Casual Trousers",
+       "DefaultCategoryLinkRewrite": "women-casual-trousers",
+       "Active": 1,
+       "ShopID": 6,
+       "ShopIDs": [
+        1,
+        6,
+        10
+       ],
+       "GenderID": 24,
+       "Gender": "Women",
+       "GenderLinkRewrite": "women",
+       "ProductHierarchy": [
+        {
+         "FullLink": "c/women",
+         "LinkRewrite": "women",
+         "Sequence": 1,
+         "ID": 24,
+         "Name": "WOMEN"
+        },
+        {
+         "FullLink": "shop/women-trousers-and-leggings",
+         "LinkRewrite": "women-trousers-and-leggings",
+         "Sequence": 2,
+         "ID": 174,
+         "Name": "Trousers"
+        },
+        {
+         "FullLink": "c/women-casual-trousers",
+         "LinkRewrite": "women-casual-trousers",
+         "Sequence": 3,
+         "ID": 8776,
+         "Name": "Casual Trousers"
+        }
+       ],
+       "Features": {
+        "Brand": "Van Heusen",
+        "Color": "Black",
+        "Fit": "Regular Fit",
+        "Material": "100% Polyester",
+        "Occasion": "Casual",
+        "Pattern": "Solid",
+        "Subbrand": "Van Heusen Woman",
+        "TrouserFront": "Pleated",
+        "BrandFit": "Regular Fit",
+        "ColorHex": "#000000",
+        "PackOf": "1",
+        "ProductType": "Trousers",
+        "Collection": "VW Casual"
+       },
+       "FOEnabledFeatures": [
+        {
+         "Position": 1,
+         "DisplayName": "ColorHex",
+         "FeatureName": "ColorHex",
+         "FeatureValueName": "#000000"
+        },
+        {
+         "Position": 2,
+         "DisplayName": "Brand",
+         "FeatureName": "Brand",
+         "FeatureValueName": "Van Heusen"
+        },
+        {
+         "Position": 3,
+         "DisplayName": "Subbrand",
+         "FeatureName": "Subbrand",
+         "FeatureValueName": "Van Heusen Woman"
+        },
+        {
+         "Position": 4,
+         "DisplayName": "Fit",
+         "FeatureName": "Fit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 6,
+         "DisplayName": "Pattern",
+         "FeatureName": "Pattern",
+         "FeatureValueName": "Solid"
+        },
+        {
+         "Position": 7,
+         "DisplayName": "Occasion",
+         "FeatureName": "Occasion",
+         "FeatureValueName": "Casual"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "Color",
+         "FeatureName": "Color",
+         "FeatureValueName": "Black"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "PackContents",
+         "FeatureName": "PackContents",
+         "FeatureValueName": "1 Trouser"
+        },
+        {
+         "Position": 9,
+         "DisplayName": "Material",
+         "FeatureName": "Material",
+         "FeatureValueName": "100% Polyester"
+        },
+        {
+         "Position": 11,
+         "DisplayName": "Packof",
+         "FeatureName": "Packof",
+         "FeatureValueName": "1"
+        },
+        {
+         "Position": 31,
+         "DisplayName": "TrouserFront",
+         "FeatureName": "TrouserFront",
+         "FeatureValueName": "Pleated"
+        },
+        {
+         "Position": 52,
+         "DisplayName": "ProductType",
+         "FeatureName": "ProductType",
+         "FeatureValueName": "Trousers"
+        },
+        {
+         "Position": 82,
+         "DisplayName": "BrandFit",
+         "FeatureName": "BrandFit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 105,
+         "DisplayName": "RetekDepartment",
+         "FeatureName": "RetekDepartment",
+         "FeatureValueName": "VW Casual"
+        }
+       ],
+       "Discount": {
+        "Type": "percentage",
+        "Amount": 51,
+        "StartDate": "2026-12-17 18:30:00",
+        "EndDate": "2027-03-31 23:30:00"
+       },
+       "SellingPrice": "1909.00",
+       "DollarDiscount": null,
+       "DollarSellingPrice": "0.00",
+       "SimilarProducts": "",
+       "Media": {
+        "Images": [
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 1,
+          "ID": 20788026,
+          "SFO": 1,
+          "Name": "39989819-20788026"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 2,
+          "ID": 20788027,
+          "SFO": 1,
+          "Name": "39989819-20788027"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 3,
+          "ID": 20788028,
+          "SFO": 1,
+          "Name": "39989819-20788028"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 4,
+          "ID": 20788029,
+          "SFO": 1,
+          "Name": "39989819-20788029"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 5,
+          "ID": 20788030,
+          "SFO": 1,
+          "Name": "39989819-20788030"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 6,
+          "ID": 20788031,
+          "SFO": 1,
+          "Name": "39989819-20788031"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 7,
+          "ID": 20788032,
+          "SFO": 1,
+          "Name": "39989819-20788032"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 9,
+          "ID": 20788034,
+          "SFO": 0,
+          "Name": "39989819-20788034"
+         }
+        ],
+        "Swatch": "39989819-20788033",
+        "SwatchExtension": "jpg",
+        "Videos": []
+       },
+       "Sizes": [
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106,WBMFL03",
+         "Reference": "VWTPFRGF952684_VWTPFRGF952684_26",
+         "Quantity": 1,
+         "Sequence": 91,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "26",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943201",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159455,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106",
+         "Reference": "VWTPFRGF952684_VWTPFRGF952684_28",
+         "Quantity": 3,
+         "Sequence": 93,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "28",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943218",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159456,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 1,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21563,21770,22252,25622,25805,25816,25973,27117,27779,27931,28097,28138,28164,28244,28324,28356,28388,29107,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGF952684_VWTPFRGF952684_30",
+         "Quantity": 51,
+         "Sequence": 95,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "30",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203822858",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159454,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21563,22252,25517,25521,25532,25622,25623,25747,25781,25805,25816,25842,25898,25907,25973,26620,26869,27003,27029,27089,27117,27208,27534,27779,27931,27932,27933,28088,28097,28110,28138,28149,28152,28153,28164,28167,28170,28174,28175,28244,28300,28317,28324,28338,28356,28388,29084,29106,29107,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGF952684_VWTPFRGF952684_32",
+         "Quantity": 107,
+         "Sequence": 97,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "32",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943225",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159457,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21563,21770,22252,22259,25521,25622,25623,25781,25805,25816,25898,26495,26502,26620,26869,27029,27089,27117,27561,27931,27940,28097,28111,28134,28143,28149,28152,28167,28170,28174,28244,28356,28361,28388,29084,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGF952684_VWTPFRGF952684_34",
+         "Quantity": 67,
+         "Sequence": 99,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "34",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943232",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159458,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22252,26495,WBMFL03",
+         "Reference": "VWTPFRGF952684_VWTPFRGF952684_36",
+         "Quantity": 10,
+         "Sequence": 101,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "36",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943249",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159459,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "",
+         "Reference": "VWTPFRGF952684_VWTPFRGF952684_38",
+         "Quantity": 0,
+         "Sequence": 103,
+         "DollarDiscount": {},
+         "SellerIds": "",
+         "Name": "38",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396289247",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159460,
+         "DollarPrice": "0.00"
+        }
+       ],
+       "Quantity": 239,
+       "ColorAwayProducts": [],
+       "CustomerRatings": 0,
+       "ColorHex": "#000000",
+       "Color": "Black",
+       "IsWishlisted": false
+      },
+      "_type": "product"
+     },
+     {
+      "_index": "flyte_production_products_v2",
+      "_id": "40052706",
+      "_score": 5,
+      "_ignored": [
+       "CustomerCareDetails.keyword",
+       "Sizes.StoreIds.keyword",
+       "StoreIds.keyword"
+      ],
+      "_source": {
+       "ProductViews": 0,
+       "OrdersCount": 30,
+       "StoreIds": "28324,28338,28388,29392,W501_3106,WBMFL03,WBMFL04,22266,25622,25623,25816,25898,25971,25973,26620,26869,26980,27089,27206,27256,27534,27570,27672,27776,27779,27931,27933,27940,28134,28143,28153,28167,28266,28333,28361,29084,29106,21597,22252,25470,25517,25624,25747,27029,27208,27214,27561,28135,28149,28175,28283,28300,29107,22259,25561,27990,28174,27757,28233,28314,29082,W501_3007",
+       "ProductID": 40052706,
+       "StyleCode": "VWTPFTRFP75949",
+       "DollarPrice": "0.00",
+       "Price": "2999.000000",
+       "PublishedDate": "2025-09-10 15:39:40",
+       "FirstInStock": "2025-09-10 15:39:40",
+       "IsReturnable": 1,
+       "Name": "Women Beige Solid Casual Trousers",
+       "ShortDescription": "Women Beige Solid Casual Trousers",
+       "LinkRewrite": "women-beige-solid-casual-genericfit-trousers",
+       "DefaultCategoryID": 8776,
+       "CategoryGroupID": null,
+       "DefaultCategoryName": "Casual Trousers",
+       "DefaultCategoryLinkRewrite": "women-casual-trousers",
+       "Active": 1,
+       "ShopID": 6,
+       "ShopIDs": [
+        1,
+        6,
+        10
+       ],
+       "GenderID": 24,
+       "Gender": "Women",
+       "GenderLinkRewrite": "women",
+       "ProductHierarchy": [
+        {
+         "FullLink": "c/women",
+         "LinkRewrite": "women",
+         "Sequence": 1,
+         "ID": 24,
+         "Name": "WOMEN"
+        },
+        {
+         "FullLink": "shop/women-trousers-and-leggings",
+         "LinkRewrite": "women-trousers-and-leggings",
+         "Sequence": 2,
+         "ID": 174,
+         "Name": "Trousers"
+        },
+        {
+         "FullLink": "c/women-casual-trousers",
+         "LinkRewrite": "women-casual-trousers",
+         "Sequence": 3,
+         "ID": 8776,
+         "Name": "Casual Trousers"
+        }
+       ],
+       "Features": {
+        "Brand": "Van Heusen",
+        "Color": "Beige",
+        "Fit": "Slim Fit",
+        "Material": "96% Cotton and 4% Spandex",
+        "Occasion": "Casual",
+        "Pattern": "Solid",
+        "Subbrand": "Van Heusen Woman",
+        "TrouserFront": "Pleated",
+        "BrandFit": "Slim Fit",
+        "ColorHex": "#DFBF8E",
+        "PackOf": "1",
+        "ProductType": "Trousers",
+        "Collection": "VW Casual"
+       },
+       "FOEnabledFeatures": [
+        {
+         "Position": 1,
+         "DisplayName": "ColorHex",
+         "FeatureName": "ColorHex",
+         "FeatureValueName": "#DFBF8E"
+        },
+        {
+         "Position": 2,
+         "DisplayName": "Brand",
+         "FeatureName": "Brand",
+         "FeatureValueName": "Van Heusen"
+        },
+        {
+         "Position": 3,
+         "DisplayName": "Subbrand",
+         "FeatureName": "Subbrand",
+         "FeatureValueName": "Van Heusen Woman"
+        },
+        {
+         "Position": 4,
+         "DisplayName": "Fit",
+         "FeatureName": "Fit",
+         "FeatureValueName": "Slim Fit"
+        },
+        {
+         "Position": 6,
+         "DisplayName": "Pattern",
+         "FeatureName": "Pattern",
+         "FeatureValueName": "Solid"
+        },
+        {
+         "Position": 7,
+         "DisplayName": "Occasion",
+         "FeatureName": "Occasion",
+         "FeatureValueName": "Casual"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "Color",
+         "FeatureName": "Color",
+         "FeatureValueName": "Beige"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "PackContents",
+         "FeatureName": "PackContents",
+         "FeatureValueName": "1 Trouser"
+        },
+        {
+         "Position": 9,
+         "DisplayName": "Material",
+         "FeatureName": "Material",
+         "FeatureValueName": "96% Cotton and 4% Spandex"
+        },
+        {
+         "Position": 11,
+         "DisplayName": "Packof",
+         "FeatureName": "Packof",
+         "FeatureValueName": "1"
+        },
+        {
+         "Position": 31,
+         "DisplayName": "TrouserFront",
+         "FeatureName": "TrouserFront",
+         "FeatureValueName": "Pleated"
+        },
+        {
+         "Position": 52,
+         "DisplayName": "ProductType",
+         "FeatureName": "ProductType",
+         "FeatureValueName": "Trousers"
+        },
+        {
+         "Position": 82,
+         "DisplayName": "BrandFit",
+         "FeatureName": "BrandFit",
+         "FeatureValueName": "Slim Fit"
+        },
+        {
+         "Position": 105,
+         "DisplayName": "RetekDepartment",
+         "FeatureName": "RetekDepartment",
+         "FeatureValueName": "VW Casual"
+        }
+       ],
+       "Discount": {
+        "Type": "percentage",
+        "Amount": 51,
+        "StartDate": "2026-12-17 18:30:00",
+        "EndDate": "2027-03-31 23:30:00"
+       },
+       "SellingPrice": "1469.00",
+       "DollarDiscount": null,
+       "DollarSellingPrice": "0.00",
+       "SimilarProducts": "",
+       "Media": {
+        "Images": [
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 1,
+          "ID": 21316996,
+          "SFO": 1,
+          "Name": "40052706-21316996"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 2,
+          "ID": 21316997,
+          "SFO": 1,
+          "Name": "40052706-21316997"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 3,
+          "ID": 21316998,
+          "SFO": 1,
+          "Name": "40052706-21316998"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 4,
+          "ID": 21316999,
+          "SFO": 1,
+          "Name": "40052706-21316999"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 5,
+          "ID": 21317000,
+          "SFO": 1,
+          "Name": "40052706-21317000"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 6,
+          "ID": 21317001,
+          "SFO": 1,
+          "Name": "40052706-21317001"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 11,
+          "ID": 21317003,
+          "SFO": 0,
+          "Name": "40052706-21317003"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 12,
+          "ID": 21317004,
+          "SFO": 0,
+          "Name": "40052706-21317004"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 13,
+          "ID": 21317005,
+          "SFO": 0,
+          "Name": "40052706-21317005"
+         }
+        ],
+        "Swatch": "40052706-21317002",
+        "SwatchExtension": "jpg",
+        "Videos": []
+       },
+       "Sizes": [
+        {
+         "IsDefault": 1,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "28324,28338,28388,29392,W501_3106,WBMFL03,WBMFL04",
+         "Reference": "VWTPFTRFP75949_VWTPFTRFP75949_26",
+         "Quantity": 7,
+         "Sequence": 91,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "26",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396375063",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7297359,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22266,25622,25623,25816,25898,25971,25973,26620,26869,26980,27089,27206,27256,27534,27570,27672,27776,27779,27931,27933,27940,28134,28143,28153,28167,28266,28324,28333,28338,28361,29084,29106,29392,W501_3106,WBMFL03",
+         "Reference": "VWTPFTRFP75949_VWTPFTRFP75949_28",
+         "Quantity": 49,
+         "Sequence": 93,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "28",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396375070",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7297360,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21597,22252,25470,25517,25622,25623,25624,25747,25816,25898,25971,25973,26620,26869,26980,27029,27089,27206,27208,27214,27256,27534,27561,27570,27776,27779,27931,27933,28134,28135,28149,28153,28167,28175,28283,28300,28324,28333,28338,28361,28388,29084,29106,29107,29392,W501_3106,WBMFL03",
+         "Reference": "VWTPFTRFP75949_VWTPFTRFP75949_30",
+         "Quantity": 87,
+         "Sequence": 95,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "30",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396375087",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7297361,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21597,22252,22259,25517,25561,25622,25623,25624,25816,25898,25973,26620,26869,26980,27029,27089,27206,27214,27256,27534,27561,27570,27672,27779,27931,27933,27940,27990,28134,28149,28174,28175,28283,28300,28324,28333,28361,29084,29106,29392,W501_3106,WBMFL03",
+         "Reference": "VWTPFTRFP75949_VWTPFTRFP75949_32",
+         "Quantity": 78,
+         "Sequence": 97,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "32",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396375094",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7297362,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22252,25470,25517,25561,25622,25623,25624,25816,25898,25971,25973,27089,27206,27208,27214,27561,27757,27933,27990,28134,28143,28149,28153,28174,28233,28266,28314,28333,29082,W501_3007,W501_3106,WBMFL03,WBMFL04",
+         "Reference": "VWTPFTRFP75949_VWTPFTRFP75949_34",
+         "Quantity": 47,
+         "Sequence": 99,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "34",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396375100",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7297363,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "29392,WBMFL03,WBMFL04",
+         "Reference": "VWTPFTRFP75949_VWTPFTRFP75949_36",
+         "Quantity": 3,
+         "Sequence": 101,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "36",
+         "SellingPrice": "1469.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396375117",
+         "Price": "2999.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7297364,
+         "DollarPrice": "0.00"
+        }
+       ],
+       "Quantity": 271,
+       "ColorAwayProducts": [],
+       "CustomerRatings": 0,
+       "ColorHex": "#DFBF8E",
+       "Color": "Beige",
+       "IsWishlisted": false
+      },
+      "_type": "product"
+     },
+     {
+      "_index": "flyte_production_products_v2",
+      "_id": "39989818",
+      "_score": 5,
+      "_ignored": [
+       "CustomerCareDetails.keyword",
+       "Sizes.StoreIds.keyword",
+       "StoreIds.keyword"
+      ],
+      "_source": {
+       "ProductViews": 0,
+       "OrdersCount": 126,
+       "StoreIds": "25532,25623,25781,25907,25971,25973,26495,26502,27089,27561,27779,27931,27933,27940,27978,28111,28134,28167,28170,28174,28244,28298,28317,28324,28333,28361,28388,29106,29505,29552,29958,W501_3007,W501_3106,WBMFL03,26869,22252,25622,25842,27117,27534,28152,21770,22259,25517,25521,25561,25805,25898,27206,27208,27214,27272,27672,27873,28088,28126,28138,28143,28149,28153,28163,28233,28266,28276,28283,28314,28338,28347,28356,29107,26620,27003,27256,28135,28137,28175,25859,27778,29082",
+       "ProductID": 39989818,
+       "StyleCode": "VWTPFRGFG82442",
+       "DollarPrice": "0.00",
+       "Price": "3897.000000",
+       "PublishedDate": "2025-07-11 10:41:56",
+       "FirstInStock": "2025-07-11 10:41:56",
+       "IsReturnable": 1,
+       "Name": "Women Beige Solid Casual Trousers",
+       "ShortDescription": "Women Beige Solid Casual Trousers",
+       "LinkRewrite": "women-beige-solid-casual-genericfit-trousers",
+       "DefaultCategoryID": 8776,
+       "CategoryGroupID": null,
+       "DefaultCategoryName": "Casual Trousers",
+       "DefaultCategoryLinkRewrite": "women-casual-trousers",
+       "Active": 1,
+       "ShopID": 6,
+       "ShopIDs": [
+        1,
+        6,
+        10
+       ],
+       "GenderID": 24,
+       "Gender": "Women",
+       "GenderLinkRewrite": "women",
+       "ProductHierarchy": [
+        {
+         "FullLink": "c/women",
+         "LinkRewrite": "women",
+         "Sequence": 1,
+         "ID": 24,
+         "Name": "WOMEN"
+        },
+        {
+         "FullLink": "shop/women-trousers-and-leggings",
+         "LinkRewrite": "women-trousers-and-leggings",
+         "Sequence": 2,
+         "ID": 174,
+         "Name": "Trousers"
+        },
+        {
+         "FullLink": "c/women-casual-trousers",
+         "LinkRewrite": "women-casual-trousers",
+         "Sequence": 3,
+         "ID": 8776,
+         "Name": "Casual Trousers"
+        }
+       ],
+       "Features": {
+        "Brand": "Van Heusen",
+        "Color": "Beige",
+        "Fit": "Regular Fit",
+        "Material": "100% Polyester",
+        "Occasion": "Casual",
+        "Pattern": "Solid",
+        "Subbrand": "Van Heusen Woman",
+        "TrouserFront": "Pleated",
+        "BrandFit": "Regular Fit",
+        "ColorHex": "#DFBF8E",
+        "PackOf": "1",
+        "ProductType": "Trousers",
+        "Collection": "VW Casual"
+       },
+       "FOEnabledFeatures": [
+        {
+         "Position": 1,
+         "DisplayName": "ColorHex",
+         "FeatureName": "ColorHex",
+         "FeatureValueName": "#DFBF8E"
+        },
+        {
+         "Position": 2,
+         "DisplayName": "Brand",
+         "FeatureName": "Brand",
+         "FeatureValueName": "Van Heusen"
+        },
+        {
+         "Position": 3,
+         "DisplayName": "Subbrand",
+         "FeatureName": "Subbrand",
+         "FeatureValueName": "Van Heusen Woman"
+        },
+        {
+         "Position": 4,
+         "DisplayName": "Fit",
+         "FeatureName": "Fit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 6,
+         "DisplayName": "Pattern",
+         "FeatureName": "Pattern",
+         "FeatureValueName": "Solid"
+        },
+        {
+         "Position": 7,
+         "DisplayName": "Occasion",
+         "FeatureName": "Occasion",
+         "FeatureValueName": "Casual"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "Color",
+         "FeatureName": "Color",
+         "FeatureValueName": "Beige"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "PackContents",
+         "FeatureName": "PackContents",
+         "FeatureValueName": "1 Trouser"
+        },
+        {
+         "Position": 9,
+         "DisplayName": "Material",
+         "FeatureName": "Material",
+         "FeatureValueName": "100% Polyester"
+        },
+        {
+         "Position": 11,
+         "DisplayName": "Packof",
+         "FeatureName": "Packof",
+         "FeatureValueName": "1"
+        },
+        {
+         "Position": 31,
+         "DisplayName": "TrouserFront",
+         "FeatureName": "TrouserFront",
+         "FeatureValueName": "Pleated"
+        },
+        {
+         "Position": 52,
+         "DisplayName": "ProductType",
+         "FeatureName": "ProductType",
+         "FeatureValueName": "Trousers"
+        },
+        {
+         "Position": 82,
+         "DisplayName": "BrandFit",
+         "FeatureName": "BrandFit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 105,
+         "DisplayName": "RetekDepartment",
+         "FeatureName": "RetekDepartment",
+         "FeatureValueName": "VW Casual"
+        }
+       ],
+       "Discount": {
+        "Type": "percentage",
+        "Amount": 51,
+        "StartDate": "2026-12-17 18:30:00",
+        "EndDate": "2027-03-31 23:30:00"
+       },
+       "SellingPrice": "1909.00",
+       "DollarDiscount": null,
+       "DollarSellingPrice": "0.00",
+       "SimilarProducts": "",
+       "Media": {
+        "Images": [
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 1,
+          "ID": 20788035,
+          "SFO": 1,
+          "Name": "39989818-20788035"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 2,
+          "ID": 20788036,
+          "SFO": 1,
+          "Name": "39989818-20788036"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 3,
+          "ID": 20788037,
+          "SFO": 1,
+          "Name": "39989818-20788037"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 4,
+          "ID": 20788038,
+          "SFO": 1,
+          "Name": "39989818-20788038"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 5,
+          "ID": 20788039,
+          "SFO": 1,
+          "Name": "39989818-20788039"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 6,
+          "ID": 20788040,
+          "SFO": 1,
+          "Name": "39989818-20788040"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 7,
+          "ID": 20788041,
+          "SFO": 1,
+          "Name": "39989818-20788041"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 9,
+          "ID": 20788043,
+          "SFO": 0,
+          "Name": "39989818-20788043"
+         }
+        ],
+        "Swatch": "39989818-20788042",
+        "SwatchExtension": "jpg",
+        "Videos": []
+       },
+       "Sizes": [
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "26869,W501_3007,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGFG82442_VWTPFRGFG82442_26",
+         "Quantity": 5,
+         "Sequence": 91,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "26",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943461",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159398,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22252,25622,25623,25781,25842,25973,26869,27089,27117,27534,27779,28152,28170,28324,29552,29958,W501_3007",
+         "Reference": "VWTPFRGFG82442_VWTPFRGFG82442_28",
+         "Quantity": 16,
+         "Sequence": 93,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "28",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943478",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159399,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 1,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "25532,25623,25781,25907,25971,25973,26495,26502,27089,27561,27779,27931,27933,27940,27978,28111,28134,28167,28170,28174,28244,28298,28317,28324,28333,28361,28388,29106,29505,29552,29958,W501_3007,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGFG82442_VWTPFRGFG82442_30",
+         "Quantity": 66,
+         "Sequence": 95,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "30",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203822940",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159397,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21770,22252,22259,25517,25521,25532,25561,25622,25623,25805,25842,25898,25907,25973,26495,26869,27089,27117,27206,27208,27214,27272,27534,27561,27672,27779,27873,27931,27933,27978,28088,28111,28126,28134,28138,28143,28149,28152,28153,28163,28167,28170,28233,28266,28276,28283,28314,28333,28338,28347,28356,29106,29107,29505,29552,29958,W501_3007,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGFG82442_VWTPFRGFG82442_32",
+         "Quantity": 104,
+         "Sequence": 97,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "32",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943485",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159400,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21770,22252,22259,25517,25532,25622,25623,25781,25842,25898,25907,25971,25973,26495,26620,26869,27003,27117,27206,27214,27256,27272,27561,27672,27779,27931,27933,27940,27978,28134,28135,28137,28143,28149,28152,28167,28175,28244,28266,28283,28317,28333,28338,28347,28356,28361,28388,29107,29505,29958,W501_3007,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGFG82442_VWTPFRGFG82442_34",
+         "Quantity": 72,
+         "Sequence": 99,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "34",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943492",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159401,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22252,25521,25623,25859,26495,27117,27778,27940,28134,28167,28283,28338,28388,29082,29958,W501_3106,WBMFL03",
+         "Reference": "VWTPFRGFG82442_VWTPFRGFG82442_36",
+         "Quantity": 17,
+         "Sequence": 101,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "36",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203943508",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159402,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "",
+         "Reference": "VWTPFRGFG82442_VWTPFRGFG82442_38",
+         "Quantity": 0,
+         "Sequence": 103,
+         "DollarDiscount": {},
+         "SellerIds": "",
+         "Name": "38",
+         "SellingPrice": "1909.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396289285",
+         "Price": "3897.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159403,
+         "DollarPrice": "0.00"
+        }
+       ],
+       "Quantity": 280,
+       "ColorAwayProducts": [],
+       "CustomerRatings": 0,
+       "ColorHex": "#DFBF8E",
+       "Color": "Beige",
+       "IsWishlisted": false
+      },
+      "_type": "product"
+     },
+     {
+      "_index": "flyte_production_products_v2",
+      "_id": "39989854",
+      "_score": 5,
+      "_ignored": [
+       "CustomerCareDetails.keyword"
+      ],
+      "_source": {
+       "ProductViews": 0,
+       "OrdersCount": 9,
+       "StoreIds": "W501_3106,WBMFL03,WBMFL04,21770",
+       "ProductID": 39989854,
+       "StyleCode": "VWTPURGFP43754",
+       "DollarPrice": "0.00",
+       "Price": "2699.000000",
+       "PublishedDate": "2025-07-11 12:33:19",
+       "FirstInStock": "2025-07-11 12:33:19",
+       "LastInStockOut": "2026-09-30 12:42:43",
+       "IsReturnable": 1,
+       "Name": "Women Black Solid Casual Trousers",
+       "ShortDescription": "Women Black Solid Casual Trousers",
+       "LinkRewrite": "women-black-solid-casual-genericfit-trousers",
+       "DefaultCategoryID": 8776,
+       "CategoryGroupID": null,
+       "DefaultCategoryName": "Casual Trousers",
+       "DefaultCategoryLinkRewrite": "women-casual-trousers",
+       "Active": 1,
+       "ShopID": 6,
+       "ShopIDs": [
+        1,
+        6,
+        10
+       ],
+       "GenderID": 24,
+       "Gender": "Women",
+       "GenderLinkRewrite": "women",
+       "ProductHierarchy": [
+        {
+         "FullLink": "c/women",
+         "LinkRewrite": "women",
+         "Sequence": 1,
+         "ID": 24,
+         "Name": "WOMEN"
+        },
+        {
+         "FullLink": "shop/women-trousers-and-leggings",
+         "LinkRewrite": "women-trousers-and-leggings",
+         "Sequence": 2,
+         "ID": 174,
+         "Name": "Trousers"
+        },
+        {
+         "FullLink": "c/women-casual-trousers",
+         "LinkRewrite": "women-casual-trousers",
+         "Sequence": 3,
+         "ID": 8776,
+         "Name": "Casual Trousers"
+        }
+       ],
+       "Features": {
+        "Brand": "Van Heusen",
+        "Color": "Black",
+        "Fit": "Regular Fit",
+        "Material": "100% Polyester",
+        "Occasion": "Casual",
+        "Pattern": "Solid",
+        "Subbrand": "Van Heusen Woman",
+        "TrouserFront": "Pleated",
+        "BrandFit": "Regular Fit",
+        "ColorHex": "#000000",
+        "PackOf": "1",
+        "ProductType": "Trousers",
+        "Collection": "VW Casual",
+        "WaistbandType": "Elastic"
+       },
+       "FOEnabledFeatures": [
+        {
+         "Position": 1,
+         "DisplayName": "ColorHex",
+         "FeatureName": "ColorHex",
+         "FeatureValueName": "#000000"
+        },
+        {
+         "Position": 2,
+         "DisplayName": "Brand",
+         "FeatureName": "Brand",
+         "FeatureValueName": "Van Heusen"
+        },
+        {
+         "Position": 3,
+         "DisplayName": "Subbrand",
+         "FeatureName": "Subbrand",
+         "FeatureValueName": "Van Heusen Woman"
+        },
+        {
+         "Position": 4,
+         "DisplayName": "Fit",
+         "FeatureName": "Fit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 6,
+         "DisplayName": "Pattern",
+         "FeatureName": "Pattern",
+         "FeatureValueName": "Solid"
+        },
+        {
+         "Position": 7,
+         "DisplayName": "Occasion",
+         "FeatureName": "Occasion",
+         "FeatureValueName": "Casual"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "Color",
+         "FeatureName": "Color",
+         "FeatureValueName": "Black"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "PackContents",
+         "FeatureName": "PackContents",
+         "FeatureValueName": "1 Trouser"
+        },
+        {
+         "Position": 9,
+         "DisplayName": "Material",
+         "FeatureName": "Material",
+         "FeatureValueName": "100% Polyester"
+        },
+        {
+         "Position": 11,
+         "DisplayName": "Packof",
+         "FeatureName": "Packof",
+         "FeatureValueName": "1"
+        },
+        {
+         "Position": 31,
+         "DisplayName": "TrouserFront",
+         "FeatureName": "TrouserFront",
+         "FeatureValueName": "Pleated"
+        },
+        {
+         "Position": 36,
+         "DisplayName": "WaistbandType",
+         "FeatureName": "WaistbandType",
+         "FeatureValueName": "Elastic"
+        },
+        {
+         "Position": 52,
+         "DisplayName": "ProductType",
+         "FeatureName": "ProductType",
+         "FeatureValueName": "Trousers"
+        },
+        {
+         "Position": 82,
+         "DisplayName": "BrandFit",
+         "FeatureName": "BrandFit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 105,
+         "DisplayName": "RetekDepartment",
+         "FeatureName": "RetekDepartment",
+         "FeatureValueName": "VW Casual"
+        }
+       ],
+       "Discount": {
+        "Type": "percentage",
+        "Amount": 51,
+        "StartDate": "2026-12-17 18:30:00",
+        "EndDate": "2027-03-31 23:30:00"
+       },
+       "SellingPrice": "1322.00",
+       "DollarDiscount": null,
+       "DollarSellingPrice": "0.00",
+       "SimilarProducts": "",
+       "Media": {
+        "Images": [
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 1,
+          "ID": 20142192,
+          "SFO": 1,
+          "Name": "39989854-20142192"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 2,
+          "ID": 20142193,
+          "SFO": 1,
+          "Name": "39989854-20142193"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 3,
+          "ID": 20142194,
+          "SFO": 1,
+          "Name": "39989854-20142194"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 4,
+          "ID": 20142195,
+          "SFO": 1,
+          "Name": "39989854-20142195"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 5,
+          "ID": 20142196,
+          "SFO": 1,
+          "Name": "39989854-20142196"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 6,
+          "ID": 20142197,
+          "SFO": 1,
+          "Name": "39989854-20142197"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 7,
+          "ID": 20142198,
+          "SFO": 1,
+          "Name": "39989854-20142198"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 11,
+          "ID": 20142200,
+          "SFO": 0,
+          "Name": "39989854-20142200"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 12,
+          "ID": 20142201,
+          "SFO": 0,
+          "Name": "39989854-20142201"
+         }
+        ],
+        "Swatch": "39989854-20142199",
+        "SwatchExtension": "jpg",
+        "Videos": []
+       },
+       "Sizes": [
+        {
+         "IsDefault": 1,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106,WBMFL03,WBMFL04",
+         "Reference": "VWTPURGFP43754_VWTPURGFP43754_26",
+         "Quantity": 41,
+         "Sequence": 91,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "26",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388576",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159140,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21770,W501_3106,WBMFL03",
+         "Reference": "VWTPURGFP43754_VWTPURGFP43754_28",
+         "Quantity": 57,
+         "Sequence": 93,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "28",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388583",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159141,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106,WBMFL03",
+         "Reference": "VWTPURGFP43754_VWTPURGFP43754_30",
+         "Quantity": 41,
+         "Sequence": 95,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "30",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388590",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159142,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106",
+         "Reference": "VWTPURGFP43754_VWTPURGFP43754_32",
+         "Quantity": 98,
+         "Sequence": 97,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "32",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388606",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159143,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106,WBMFL03",
+         "Reference": "VWTPURGFP43754_VWTPURGFP43754_34",
+         "Quantity": 24,
+         "Sequence": 99,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "34",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388613",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159144,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "WBMFL04",
+         "Reference": "VWTPURGFP43754_VWTPURGFP43754_36",
+         "Quantity": 0,
+         "Sequence": 101,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "36",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388620",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159145,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "",
+         "Reference": "VWTPURGFP43754_VWTPURGFP43754_38",
+         "Quantity": 0,
+         "Sequence": 103,
+         "DollarDiscount": {},
+         "SellerIds": "",
+         "Name": "38",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203437281",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159146,
+         "DollarPrice": "0.00"
+        }
+       ],
+       "Quantity": 261,
+       "ColorAwayProducts": [],
+       "CustomerRatings": 0,
+       "ColorHex": "#000000",
+       "Color": "Black",
+       "IsWishlisted": false
+      },
+      "_type": "product"
+     },
+     {
+      "_index": "flyte_production_products_v2",
+      "_id": "40017401",
+      "_score": 5,
+      "_ignored": [
+       "CustomerCareDetails.keyword",
+       "StoreIds.keyword"
+      ],
+      "_source": {
+       "ProductViews": 0,
+       "OrdersCount": 66,
+       "StoreIds": "27990,29106,WBMFL03,WBMFL04,21770,22252,27534,28324,28419,29107,W501_3106,25517,25747,25805,25973,26495,26620,26869,26875,26979,27026,27089,27117,27561,27779,27940,28150,28170,28174,28270,28333,28347,28356,28388,25622,25623,25624,25781,27206,27256,27672,27931,27933,28149,28167,28283,29749,22259,25561,25859,26502,28096,28153,28162,29674,W501_3007",
+       "ProductID": 40017401,
+       "StyleCode": "VWTPFTRFX23114",
+       "DollarPrice": "0.00",
+       "Price": "4213.000000",
+       "PublishedDate": "2025-08-19 12:01:54",
+       "FirstInStock": "2025-08-19 12:01:54",
+       "IsReturnable": 1,
+       "Name": "Women Black Solid Casual Trousers",
+       "ShortDescription": "Women Black Solid Casual Trousers",
+       "LinkRewrite": "women-black-solid-casual-genericfit-trousers",
+       "DefaultCategoryID": 8776,
+       "CategoryGroupID": null,
+       "DefaultCategoryName": "Casual Trousers",
+       "DefaultCategoryLinkRewrite": "women-casual-trousers",
+       "Active": 1,
+       "ShopID": 6,
+       "ShopIDs": [
+        1,
+        6,
+        10
+       ],
+       "GenderID": 24,
+       "Gender": "Women",
+       "GenderLinkRewrite": "women",
+       "ProductHierarchy": [
+        {
+         "FullLink": "c/women",
+         "LinkRewrite": "women",
+         "Sequence": 1,
+         "ID": 24,
+         "Name": "WOMEN"
+        },
+        {
+         "FullLink": "shop/women-trousers-and-leggings",
+         "LinkRewrite": "women-trousers-and-leggings",
+         "Sequence": 2,
+         "ID": 174,
+         "Name": "Trousers"
+        },
+        {
+         "FullLink": "c/women-casual-trousers",
+         "LinkRewrite": "women-casual-trousers",
+         "Sequence": 3,
+         "ID": 8776,
+         "Name": "Casual Trousers"
+        }
+       ],
+       "Features": {
+        "Brand": "Van Heusen",
+        "Color": "Black",
+        "Fit": "Slim Fit",
+        "Material": "92% Polyester and 8% Spandex",
+        "Occasion": "Casual",
+        "Pattern": "Solid",
+        "Subbrand": "Van Heusen Woman",
+        "TrouserFront": "Pleated",
+        "BrandFit": "Slim Fit",
+        "ColorHex": "#000000",
+        "PackOf": "1",
+        "ProductType": "Trousers",
+        "Collection": "VW Casual"
+       },
+       "FOEnabledFeatures": [
+        {
+         "Position": 1,
+         "DisplayName": "ColorHex",
+         "FeatureName": "ColorHex",
+         "FeatureValueName": "#000000"
+        },
+        {
+         "Position": 2,
+         "DisplayName": "Brand",
+         "FeatureName": "Brand",
+         "FeatureValueName": "Van Heusen"
+        },
+        {
+         "Position": 3,
+         "DisplayName": "Subbrand",
+         "FeatureName": "Subbrand",
+         "FeatureValueName": "Van Heusen Woman"
+        },
+        {
+         "Position": 4,
+         "DisplayName": "Fit",
+         "FeatureName": "Fit",
+         "FeatureValueName": "Slim Fit"
+        },
+        {
+         "Position": 6,
+         "DisplayName": "Pattern",
+         "FeatureName": "Pattern",
+         "FeatureValueName": "Solid"
+        },
+        {
+         "Position": 7,
+         "DisplayName": "Occasion",
+         "FeatureName": "Occasion",
+         "FeatureValueName": "Casual"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "Color",
+         "FeatureName": "Color",
+         "FeatureValueName": "Black"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "PackContents",
+         "FeatureName": "PackContents",
+         "FeatureValueName": "1 Trouser"
+        },
+        {
+         "Position": 9,
+         "DisplayName": "Material",
+         "FeatureName": "Material",
+         "FeatureValueName": "92% Polyester and 8% Spandex"
+        },
+        {
+         "Position": 11,
+         "DisplayName": "Packof",
+         "FeatureName": "Packof",
+         "FeatureValueName": "1"
+        },
+        {
+         "Position": 31,
+         "DisplayName": "TrouserFront",
+         "FeatureName": "TrouserFront",
+         "FeatureValueName": "Pleated"
+        },
+        {
+         "Position": 52,
+         "DisplayName": "ProductType",
+         "FeatureName": "ProductType",
+         "FeatureValueName": "Trousers"
+        },
+        {
+         "Position": 82,
+         "DisplayName": "BrandFit",
+         "FeatureName": "BrandFit",
+         "FeatureValueName": "Slim Fit"
+        },
+        {
+         "Position": 105,
+         "DisplayName": "RetekDepartment",
+         "FeatureName": "RetekDepartment",
+         "FeatureValueName": "VW Casual"
+        }
+       ],
+       "Discount": {
+        "Type": "percentage",
+        "Amount": 51,
+        "StartDate": "2026-12-17 18:30:00",
+        "EndDate": "2027-03-31 23:30:00"
+       },
+       "SellingPrice": "2064.00",
+       "DollarDiscount": null,
+       "DollarSellingPrice": "0.00",
+       "SimilarProducts": "",
+       "Media": {
+        "Images": [
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 1,
+          "ID": 20801159,
+          "SFO": 1,
+          "Name": "40017401-20801159"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 2,
+          "ID": 20801160,
+          "SFO": 1,
+          "Name": "40017401-20801160"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 3,
+          "ID": 20801161,
+          "SFO": 1,
+          "Name": "40017401-20801161"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 4,
+          "ID": 20801162,
+          "SFO": 1,
+          "Name": "40017401-20801162"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 5,
+          "ID": 20801163,
+          "SFO": 1,
+          "Name": "40017401-20801163"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 6,
+          "ID": 20801164,
+          "SFO": 1,
+          "Name": "40017401-20801164"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 7,
+          "ID": 20801165,
+          "SFO": 1,
+          "Name": "40017401-20801165"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 8,
+          "ID": 20801166,
+          "SFO": 1,
+          "Name": "40017401-20801166"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 11,
+          "ID": 20801168,
+          "SFO": 0,
+          "Name": "40017401-20801168"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 12,
+          "ID": 20801169,
+          "SFO": 0,
+          "Name": "40017401-20801169"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 13,
+          "ID": 20801170,
+          "SFO": 0,
+          "Name": "40017401-20801170"
+         }
+        ],
+        "Swatch": "40017401-20801167",
+        "SwatchExtension": "jpg",
+        "Videos": []
+       },
+       "Sizes": [
+        {
+         "IsDefault": 1,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "27990,29106,WBMFL03,WBMFL04",
+         "Reference": "VWTPFTRFX23114_VWTPFTRFX23114_26",
+         "Quantity": 6,
+         "Sequence": 91,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "26",
+         "SellingPrice": "2064.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396052438",
+         "Price": "4213.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7245326,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21770,22252,27534,28324,28419,29106,29107,W501_3106,WBMFL03",
+         "Reference": "VWTPFTRFX23114_VWTPFTRFX23114_28",
+         "Quantity": 31,
+         "Sequence": 93,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "28",
+         "SellingPrice": "2064.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396052445",
+         "Price": "4213.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7245327,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21770,22252,25517,25747,25805,25973,26495,26620,26869,26875,26979,27026,27089,27117,27534,27561,27779,27940,28150,28170,28174,28270,28333,28347,28356,28388,29106,29107,W501_3106,WBMFL03",
+         "Reference": "VWTPFTRFX23114_VWTPFTRFX23114_30",
+         "Quantity": 86,
+         "Sequence": 95,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "30",
+         "SellingPrice": "2064.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396052452",
+         "Price": "4213.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7245328,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21770,22252,25517,25622,25623,25624,25781,25973,26495,26869,26875,26979,27026,27089,27117,27206,27256,27534,27672,27779,27931,27933,28149,28150,28167,28170,28174,28270,28283,28324,28333,28388,29106,29107,29749,W501_3106,WBMFL03",
+         "Reference": "VWTPFTRFX23114_VWTPFTRFX23114_32",
+         "Quantity": 107,
+         "Sequence": 97,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "32",
+         "SellingPrice": "2064.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396052469",
+         "Price": "4213.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7245329,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21770,22259,25517,25561,25622,25781,25805,25859,25973,26502,26620,26979,27026,27117,27534,27561,27779,27931,28096,28150,28153,28162,28167,28270,28333,28356,28388,28419,29106,29107,29674,29749,W501_3106,WBMFL03,WBMFL04",
+         "Reference": "VWTPFTRFX23114_VWTPFTRFX23114_34",
+         "Quantity": 75,
+         "Sequence": 99,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "34",
+         "SellingPrice": "2064.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396052476",
+         "Price": "4213.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7245330,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22252,W501_3007,W501_3106,WBMFL03",
+         "Reference": "VWTPFTRFX23114_VWTPFTRFX23114_36",
+         "Quantity": 9,
+         "Sequence": 101,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "36",
+         "SellingPrice": "2064.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396052483",
+         "Price": "4213.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7245331,
+         "DollarPrice": "0.00"
+        }
+       ],
+       "Quantity": 314,
+       "ColorAwayProducts": [],
+       "CustomerRatings": 0,
+       "ColorHex": "#000000",
+       "Color": "Black",
+       "IsWishlisted": false
+      },
+      "_type": "product"
+     },
+     {
+      "_index": "flyte_production_products_v2",
+      "_id": "39989856",
+      "_score": 5,
+      "_ignored": [
+       "CustomerCareDetails.keyword"
+      ],
+      "_source": {
+       "ProductViews": 0,
+       "OrdersCount": 12,
+       "StoreIds": "W501_3106,WBMFL03,27561,28111,28149,22252,27990",
+       "ProductID": 39989856,
+       "StyleCode": "VWTPURGFK70204",
+       "DollarPrice": "0.00",
+       "Price": "2699.000000",
+       "PublishedDate": "2025-07-11 12:32:46",
+       "FirstInStock": "2025-07-11 12:32:46",
+       "IsReturnable": 1,
+       "Name": "Women Olive Solid Casual Trousers",
+       "ShortDescription": "Women Olive Solid Casual Trousers",
+       "LinkRewrite": "women-olive-solid-casual-genericfit-trousers",
+       "DefaultCategoryID": 8776,
+       "CategoryGroupID": null,
+       "DefaultCategoryName": "Casual Trousers",
+       "DefaultCategoryLinkRewrite": "women-casual-trousers",
+       "Active": 1,
+       "ShopID": 6,
+       "ShopIDs": [
+        1,
+        6,
+        10
+       ],
+       "GenderID": 24,
+       "Gender": "Women",
+       "GenderLinkRewrite": "women",
+       "ProductHierarchy": [
+        {
+         "FullLink": "c/women",
+         "LinkRewrite": "women",
+         "Sequence": 1,
+         "ID": 24,
+         "Name": "WOMEN"
+        },
+        {
+         "FullLink": "shop/women-trousers-and-leggings",
+         "LinkRewrite": "women-trousers-and-leggings",
+         "Sequence": 2,
+         "ID": 174,
+         "Name": "Trousers"
+        },
+        {
+         "FullLink": "c/women-casual-trousers",
+         "LinkRewrite": "women-casual-trousers",
+         "Sequence": 3,
+         "ID": 8776,
+         "Name": "Casual Trousers"
+        }
+       ],
+       "Features": {
+        "Brand": "Van Heusen",
+        "Color": "Olive",
+        "Fit": "Regular Fit",
+        "Material": "100% Polyester",
+        "Occasion": "Casual",
+        "Pattern": "Solid",
+        "Subbrand": "Van Heusen Woman",
+        "TrouserFront": "Pleated",
+        "BrandFit": "Regular Fit",
+        "ColorHex": "#6B6B3F",
+        "PackOf": "1",
+        "ProductType": "Trousers",
+        "Collection": "VW Casual",
+        "WaistbandType": "Elastic"
+       },
+       "FOEnabledFeatures": [
+        {
+         "Position": 1,
+         "DisplayName": "ColorHex",
+         "FeatureName": "ColorHex",
+         "FeatureValueName": "#6B6B3F"
+        },
+        {
+         "Position": 2,
+         "DisplayName": "Brand",
+         "FeatureName": "Brand",
+         "FeatureValueName": "Van Heusen"
+        },
+        {
+         "Position": 3,
+         "DisplayName": "Subbrand",
+         "FeatureName": "Subbrand",
+         "FeatureValueName": "Van Heusen Woman"
+        },
+        {
+         "Position": 4,
+         "DisplayName": "Fit",
+         "FeatureName": "Fit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 6,
+         "DisplayName": "Pattern",
+         "FeatureName": "Pattern",
+         "FeatureValueName": "Solid"
+        },
+        {
+         "Position": 7,
+         "DisplayName": "Occasion",
+         "FeatureName": "Occasion",
+         "FeatureValueName": "Casual"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "Color",
+         "FeatureName": "Color",
+         "FeatureValueName": "Olive"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "PackContents",
+         "FeatureName": "PackContents",
+         "FeatureValueName": "1 Trouser"
+        },
+        {
+         "Position": 9,
+         "DisplayName": "Material",
+         "FeatureName": "Material",
+         "FeatureValueName": "100% Polyester"
+        },
+        {
+         "Position": 11,
+         "DisplayName": "Packof",
+         "FeatureName": "Packof",
+         "FeatureValueName": "1"
+        },
+        {
+         "Position": 31,
+         "DisplayName": "TrouserFront",
+         "FeatureName": "TrouserFront",
+         "FeatureValueName": "Pleated"
+        },
+        {
+         "Position": 36,
+         "DisplayName": "WaistbandType",
+         "FeatureName": "WaistbandType",
+         "FeatureValueName": "Elastic"
+        },
+        {
+         "Position": 52,
+         "DisplayName": "ProductType",
+         "FeatureName": "ProductType",
+         "FeatureValueName": "Trousers"
+        },
+        {
+         "Position": 82,
+         "DisplayName": "BrandFit",
+         "FeatureName": "BrandFit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 105,
+         "DisplayName": "RetekDepartment",
+         "FeatureName": "RetekDepartment",
+         "FeatureValueName": "VW Casual"
+        }
+       ],
+       "Discount": {
+        "Type": "percentage",
+        "Amount": 51,
+        "StartDate": "2026-12-17 18:30:00",
+        "EndDate": "2027-03-31 23:30:00"
+       },
+       "SellingPrice": "1322.00",
+       "DollarDiscount": null,
+       "DollarSellingPrice": "0.00",
+       "SimilarProducts": "",
+       "Media": {
+        "Images": [
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 1,
+          "ID": 20142244,
+          "SFO": 1,
+          "Name": "39989856-20142244"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 2,
+          "ID": 20142245,
+          "SFO": 1,
+          "Name": "39989856-20142245"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 3,
+          "ID": 20142246,
+          "SFO": 1,
+          "Name": "39989856-20142246"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 4,
+          "ID": 20142247,
+          "SFO": 1,
+          "Name": "39989856-20142247"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 5,
+          "ID": 20142248,
+          "SFO": 1,
+          "Name": "39989856-20142248"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 6,
+          "ID": 20142249,
+          "SFO": 1,
+          "Name": "39989856-20142249"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 11,
+          "ID": 20142251,
+          "SFO": 0,
+          "Name": "39989856-20142251"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 12,
+          "ID": 20142252,
+          "SFO": 0,
+          "Name": "39989856-20142252"
+         }
+        ],
+        "Swatch": "39989856-20142250",
+        "SwatchExtension": "jpg",
+        "Videos": []
+       },
+       "Sizes": [
+        {
+         "IsDefault": 1,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106,WBMFL03",
+         "Reference": "VWTPURGFK70204_VWTPURGFK70204_26",
+         "Quantity": 17,
+         "Sequence": 91,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "26",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203386039",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159054,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "27561,28111,28149,W501_3106",
+         "Reference": "VWTPURGFK70204_VWTPURGFK70204_28",
+         "Quantity": 62,
+         "Sequence": 93,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "28",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203386046",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159055,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 1,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22252,27561,W501_3106,WBMFL03",
+         "Reference": "VWTPURGFK70204_VWTPURGFK70204_30",
+         "Quantity": 81,
+         "Sequence": 95,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "30",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203386053",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159056,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106",
+         "Reference": "VWTPURGFK70204_VWTPURGFK70204_32",
+         "Quantity": 58,
+         "Sequence": 97,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "32",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203386060",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159057,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106,WBMFL03",
+         "Reference": "VWTPURGFK70204_VWTPURGFK70204_34",
+         "Quantity": 40,
+         "Sequence": 99,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "34",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203386077",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159058,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "27990,W501_3106,WBMFL03",
+         "Reference": "VWTPURGFK70204_VWTPURGFK70204_36",
+         "Quantity": 21,
+         "Sequence": 101,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "36",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203386084",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159059,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "",
+         "Reference": "VWTPURGFK70204_VWTPURGFK70204_38",
+         "Quantity": 0,
+         "Sequence": 103,
+         "DollarDiscount": {},
+         "SellerIds": "",
+         "Name": "38",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203437274",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159060,
+         "DollarPrice": "0.00"
+        }
+       ],
+       "Quantity": 279,
+       "ColorAwayProducts": [],
+       "CustomerRatings": 0,
+       "ColorHex": "#6B6B3F",
+       "Color": "Olive",
+       "IsWishlisted": false
+      },
+      "_type": "product"
+     },
+     {
+      "_index": "flyte_production_products_v2",
+      "_id": "39989852",
+      "_score": 5,
+      "_ignored": [
+       "CustomerCareDetails.keyword"
+      ],
+      "_source": {
+       "ProductViews": 0,
+       "OrdersCount": 23,
+       "StoreIds": "W501_3106,WBMFL03,26869,28165,W501_3007,26875",
+       "ProductID": 39989852,
+       "StyleCode": "VWTPURGPU16321",
+       "DollarPrice": "0.00",
+       "Price": "2699.000000",
+       "PublishedDate": "2025-07-11 12:33:44",
+       "FirstInStock": "2025-07-11 12:33:44",
+       "IsReturnable": 1,
+       "Name": "Women Beige Solid Casual Trousers",
+       "ShortDescription": "Women Beige Solid Casual Trousers",
+       "LinkRewrite": "women-beige-solid-casual-genericfit-trousers",
+       "DefaultCategoryID": 8776,
+       "CategoryGroupID": null,
+       "DefaultCategoryName": "Casual Trousers",
+       "DefaultCategoryLinkRewrite": "women-casual-trousers",
+       "Active": 1,
+       "ShopID": 6,
+       "ShopIDs": [
+        1,
+        6,
+        10
+       ],
+       "GenderID": 24,
+       "Gender": "Women",
+       "GenderLinkRewrite": "women",
+       "ProductHierarchy": [
+        {
+         "FullLink": "c/women",
+         "LinkRewrite": "women",
+         "Sequence": 1,
+         "ID": 24,
+         "Name": "WOMEN"
+        },
+        {
+         "FullLink": "shop/women-trousers-and-leggings",
+         "LinkRewrite": "women-trousers-and-leggings",
+         "Sequence": 2,
+         "ID": 174,
+         "Name": "Trousers"
+        },
+        {
+         "FullLink": "c/women-casual-trousers",
+         "LinkRewrite": "women-casual-trousers",
+         "Sequence": 3,
+         "ID": 8776,
+         "Name": "Casual Trousers"
+        }
+       ],
+       "Features": {
+        "Brand": "Van Heusen",
+        "Color": "Beige",
+        "Fit": "Regular Fit",
+        "Material": "100% Polyester",
+        "Occasion": "Casual",
+        "Pattern": "Solid",
+        "Subbrand": "Van Heusen Woman",
+        "TrouserFront": "Pleated",
+        "BrandFit": "Regular Fit",
+        "ColorHex": "#DFBF8E",
+        "PackOf": "1",
+        "ProductType": "Trousers",
+        "Collection": "VW Casual",
+        "WaistbandType": "Elastic"
+       },
+       "FOEnabledFeatures": [
+        {
+         "Position": 1,
+         "DisplayName": "ColorHex",
+         "FeatureName": "ColorHex",
+         "FeatureValueName": "#DFBF8E"
+        },
+        {
+         "Position": 2,
+         "DisplayName": "Brand",
+         "FeatureName": "Brand",
+         "FeatureValueName": "Van Heusen"
+        },
+        {
+         "Position": 3,
+         "DisplayName": "Subbrand",
+         "FeatureName": "Subbrand",
+         "FeatureValueName": "Van Heusen Woman"
+        },
+        {
+         "Position": 4,
+         "DisplayName": "Fit",
+         "FeatureName": "Fit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 6,
+         "DisplayName": "Pattern",
+         "FeatureName": "Pattern",
+         "FeatureValueName": "Solid"
+        },
+        {
+         "Position": 7,
+         "DisplayName": "Occasion",
+         "FeatureName": "Occasion",
+         "FeatureValueName": "Casual"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "Color",
+         "FeatureName": "Color",
+         "FeatureValueName": "Beige"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "PackContents",
+         "FeatureName": "PackContents",
+         "FeatureValueName": "1 Trouser"
+        },
+        {
+         "Position": 9,
+         "DisplayName": "Material",
+         "FeatureName": "Material",
+         "FeatureValueName": "100% Polyester"
+        },
+        {
+         "Position": 11,
+         "DisplayName": "Packof",
+         "FeatureName": "Packof",
+         "FeatureValueName": "1"
+        },
+        {
+         "Position": 31,
+         "DisplayName": "TrouserFront",
+         "FeatureName": "TrouserFront",
+         "FeatureValueName": "Pleated"
+        },
+        {
+         "Position": 36,
+         "DisplayName": "WaistbandType",
+         "FeatureName": "WaistbandType",
+         "FeatureValueName": "Elastic"
+        },
+        {
+         "Position": 52,
+         "DisplayName": "ProductType",
+         "FeatureName": "ProductType",
+         "FeatureValueName": "Trousers"
+        },
+        {
+         "Position": 82,
+         "DisplayName": "BrandFit",
+         "FeatureName": "BrandFit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 105,
+         "DisplayName": "RetekDepartment",
+         "FeatureName": "RetekDepartment",
+         "FeatureValueName": "VW Casual"
+        }
+       ],
+       "Discount": {
+        "Type": "percentage",
+        "Amount": 51,
+        "StartDate": "2026-12-17 18:30:00",
+        "EndDate": "2027-03-31 23:30:00"
+       },
+       "SellingPrice": "1322.00",
+       "DollarDiscount": null,
+       "DollarSellingPrice": "0.00",
+       "SimilarProducts": "",
+       "Media": {
+        "Images": [
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 1,
+          "ID": 20142139,
+          "SFO": 1,
+          "Name": "39989852-20142139"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 2,
+          "ID": 20142140,
+          "SFO": 1,
+          "Name": "39989852-20142140"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 3,
+          "ID": 20142141,
+          "SFO": 1,
+          "Name": "39989852-20142141"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 4,
+          "ID": 20142142,
+          "SFO": 1,
+          "Name": "39989852-20142142"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 5,
+          "ID": 20142143,
+          "SFO": 1,
+          "Name": "39989852-20142143"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 6,
+          "ID": 20142144,
+          "SFO": 1,
+          "Name": "39989852-20142144"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 7,
+          "ID": 20142145,
+          "SFO": 1,
+          "Name": "39989852-20142145"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 11,
+          "ID": 20142147,
+          "SFO": 0,
+          "Name": "39989852-20142147"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 12,
+          "ID": 20142148,
+          "SFO": 0,
+          "Name": "39989852-20142148"
+         }
+        ],
+        "Swatch": "39989852-20142146",
+        "SwatchExtension": "jpg",
+        "Videos": []
+       },
+       "Sizes": [
+        {
+         "IsDefault": 1,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106,WBMFL03",
+         "Reference": "VWTPURGPU16321_VWTPURGPU16321_26",
+         "Quantity": 39,
+         "Sequence": 91,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "26",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388637",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159309,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106,WBMFL03",
+         "Reference": "VWTPURGPU16321_VWTPURGPU16321_28",
+         "Quantity": 50,
+         "Sequence": 93,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "28",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388644",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159310,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "26869,W501_3106,WBMFL03",
+         "Reference": "VWTPURGPU16321_VWTPURGPU16321_30",
+         "Quantity": 20,
+         "Sequence": 95,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "30",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388651",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159311,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "28165,W501_3007,W501_3106,WBMFL03",
+         "Reference": "VWTPURGPU16321_VWTPURGPU16321_32",
+         "Quantity": 34,
+         "Sequence": 97,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "32",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388668",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159312,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "26875,W501_3106,WBMFL03",
+         "Reference": "VWTPURGPU16321_VWTPURGPU16321_34",
+         "Quantity": 15,
+         "Sequence": 99,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "34",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388675",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159313,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62031910",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106",
+         "Reference": "VWTPURGPU16321_VWTPURGPU16321_36",
+         "Quantity": 12,
+         "Sequence": 101,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "36",
+         "SellingPrice": "1322.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909203388682",
+         "Price": "2699.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7159314,
+         "DollarPrice": "0.00"
+        }
+       ],
+       "Quantity": 170,
+       "ColorAwayProducts": [],
+       "CustomerRatings": 0,
+       "ColorHex": "#DFBF8E",
+       "Color": "Beige",
+       "IsWishlisted": false
+      },
+      "_type": "product"
+     },
+     {
+      "_index": "flyte_production_products_v2",
+      "_id": "40001967",
+      "_score": 5,
+      "_ignored": [
+       "CustomerCareDetails.keyword",
+       "Sizes.StoreIds.keyword",
+       "StoreIds.keyword"
+      ],
+      "_source": {
+       "ProductViews": 0,
+       "OrdersCount": 28,
+       "StoreIds": "25917,W501_3106,25622,25624,25859,25898,25971,26115,26128,27089,27117,27757,27776,27933,27978,27990,28088,28111,28124,28138,28149,28150,28167,28266,28300,28314,28333,28393,28598,29106,29505,WBMFL03,22252,22259,25517,25521,25561,25907,25973,26620,27029,27208,27570,27672,27931,28096,28126,28140,28152,28163,28233,28270,28283,28633,29074,21563,25470,28134,28169",
+       "ProductID": 40001967,
+       "StyleCode": "VWTPERGF635927",
+       "DollarPrice": "0.00",
+       "Price": "3686.000000",
+       "PublishedDate": "2025-07-22 10:49:41",
+       "FirstInStock": "2025-07-22 10:49:41",
+       "IsReturnable": 1,
+       "Name": "Women Black Solid Party Trousers",
+       "ShortDescription": "Women Black Solid Party Trousers",
+       "LinkRewrite": "women-black-solid-party-genericfit-trousers",
+       "DefaultCategoryID": 8776,
+       "CategoryGroupID": null,
+       "DefaultCategoryName": "Casual Trousers",
+       "DefaultCategoryLinkRewrite": "women-casual-trousers",
+       "Active": 1,
+       "ShopID": 6,
+       "ShopIDs": [
+        1,
+        6,
+        10
+       ],
+       "GenderID": 24,
+       "Gender": "Women",
+       "GenderLinkRewrite": "women",
+       "ProductHierarchy": [
+        {
+         "FullLink": "c/women",
+         "LinkRewrite": "women",
+         "Sequence": 1,
+         "ID": 24,
+         "Name": "WOMEN"
+        },
+        {
+         "FullLink": "shop/women-trousers-and-leggings",
+         "LinkRewrite": "women-trousers-and-leggings",
+         "Sequence": 2,
+         "ID": 174,
+         "Name": "Trousers"
+        },
+        {
+         "FullLink": "c/women-casual-trousers",
+         "LinkRewrite": "women-casual-trousers",
+         "Sequence": 3,
+         "ID": 8776,
+         "Name": "Casual Trousers"
+        }
+       ],
+       "Features": {
+        "Brand": "Van Heusen",
+        "Color": "Black",
+        "Fit": "Regular Fit",
+        "Material": "96% Polyester and 4% Spandex",
+        "Occasion": "Party",
+        "Pattern": "Solid",
+        "Subbrand": "Van Heusen Woman",
+        "TrouserFront": "Pleated",
+        "BrandFit": "Regular Fit",
+        "ColorHex": "#000000",
+        "PackOf": "1",
+        "ProductType": "Trousers",
+        "Collection": "VW Evening"
+       },
+       "FOEnabledFeatures": [
+        {
+         "Position": 1,
+         "DisplayName": "ColorHex",
+         "FeatureName": "ColorHex",
+         "FeatureValueName": "#000000"
+        },
+        {
+         "Position": 2,
+         "DisplayName": "Brand",
+         "FeatureName": "Brand",
+         "FeatureValueName": "Van Heusen"
+        },
+        {
+         "Position": 3,
+         "DisplayName": "Subbrand",
+         "FeatureName": "Subbrand",
+         "FeatureValueName": "Van Heusen Woman"
+        },
+        {
+         "Position": 4,
+         "DisplayName": "Fit",
+         "FeatureName": "Fit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 6,
+         "DisplayName": "Pattern",
+         "FeatureName": "Pattern",
+         "FeatureValueName": "Solid"
+        },
+        {
+         "Position": 7,
+         "DisplayName": "Occasion",
+         "FeatureName": "Occasion",
+         "FeatureValueName": "Party"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "Color",
+         "FeatureName": "Color",
+         "FeatureValueName": "Black"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "PackContents",
+         "FeatureName": "PackContents",
+         "FeatureValueName": "1 Trouser"
+        },
+        {
+         "Position": 9,
+         "DisplayName": "Material",
+         "FeatureName": "Material",
+         "FeatureValueName": "96% Polyester and 4% Spandex"
+        },
+        {
+         "Position": 11,
+         "DisplayName": "Packof",
+         "FeatureName": "Packof",
+         "FeatureValueName": "1"
+        },
+        {
+         "Position": 31,
+         "DisplayName": "TrouserFront",
+         "FeatureName": "TrouserFront",
+         "FeatureValueName": "Pleated"
+        },
+        {
+         "Position": 52,
+         "DisplayName": "ProductType",
+         "FeatureName": "ProductType",
+         "FeatureValueName": "Trousers"
+        },
+        {
+         "Position": 82,
+         "DisplayName": "BrandFit",
+         "FeatureName": "BrandFit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 105,
+         "DisplayName": "RetekDepartment",
+         "FeatureName": "RetekDepartment",
+         "FeatureValueName": "VW Evening"
+        }
+       ],
+       "Discount": {
+        "Type": "percentage",
+        "Amount": 51,
+        "StartDate": "2026-12-17 18:30:00",
+        "EndDate": "2027-03-31 23:30:00"
+       },
+       "SellingPrice": "1806.00",
+       "DollarDiscount": null,
+       "DollarSellingPrice": "0.00",
+       "SimilarProducts": "",
+       "Media": {
+        "Images": [
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 1,
+          "ID": 20441428,
+          "SFO": 1,
+          "Name": "40001967-20441428"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 2,
+          "ID": 20441429,
+          "SFO": 1,
+          "Name": "40001967-20441429"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 3,
+          "ID": 20441430,
+          "SFO": 1,
+          "Name": "40001967-20441430"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 4,
+          "ID": 20441431,
+          "SFO": 1,
+          "Name": "40001967-20441431"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 5,
+          "ID": 20441432,
+          "SFO": 1,
+          "Name": "40001967-20441432"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 6,
+          "ID": 20441433,
+          "SFO": 1,
+          "Name": "40001967-20441433"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 11,
+          "ID": 20441435,
+          "SFO": 0,
+          "Name": "40001967-20441435"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 12,
+          "ID": 20441436,
+          "SFO": 0,
+          "Name": "40001967-20441436"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 13,
+          "ID": 20441437,
+          "SFO": 0,
+          "Name": "40001967-20441437"
+         }
+        ],
+        "Swatch": "40001967-20441434",
+        "SwatchExtension": "jpg",
+        "Videos": []
+       },
+       "Sizes": [
+        {
+         "IsDefault": 1,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "25917",
+         "Reference": "VWTPERGF635927_VWTPERGF635927_26",
+         "Quantity": 0,
+         "Sequence": 91,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "26",
+         "SellingPrice": "1806.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396075123",
+         "Price": "3686.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7178567,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106",
+         "Reference": "VWTPERGF635927_VWTPERGF635927_28",
+         "Quantity": 0,
+         "Sequence": 93,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "28",
+         "SellingPrice": "1806.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396075130",
+         "Price": "3686.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7178568,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "25622,25624,25859,25898,25971,26115,26128,27089,27117,27757,27776,27933,27978,27990,28088,28111,28124,28138,28149,28150,28167,28266,28300,28314,28333,28393,28598,29106,29505,W501_3106,WBMFL03",
+         "Reference": "VWTPERGF635927_VWTPERGF635927_30",
+         "Quantity": 50,
+         "Sequence": 95,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "30",
+         "SellingPrice": "1806.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396075147",
+         "Price": "3686.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7178569,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22252,22259,25517,25521,25561,25624,25859,25907,25971,25973,26115,26620,27029,27089,27208,27570,27672,27776,27931,27933,27990,28096,28111,28124,28126,28138,28140,28150,28152,28163,28167,28233,28266,28270,28283,28300,28333,28393,28598,28633,29074,29106,29505,W501_3106",
+         "Reference": "VWTPERGF635927_VWTPERGF635927_32",
+         "Quantity": 75,
+         "Sequence": 97,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "32",
+         "SellingPrice": "1806.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396075154",
+         "Price": "3686.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7178570,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21563,22252,22259,25470,25517,27029,28134,28138,28149,28167,29106,W501_3106,WBMFL03",
+         "Reference": "VWTPERGF635927_VWTPERGF635927_34",
+         "Quantity": 57,
+         "Sequence": 99,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "34",
+         "SellingPrice": "1806.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396075161",
+         "Price": "3686.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7178571,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "28169,W501_3106",
+         "Reference": "VWTPERGF635927_VWTPERGF635927_36",
+         "Quantity": 5,
+         "Sequence": 101,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "36",
+         "SellingPrice": "1806.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396075178",
+         "Price": "3686.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7178572,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046300",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "",
+         "Reference": "VWTPERGF635927_VWTPERGF635927_38",
+         "Quantity": 0,
+         "Sequence": 103,
+         "DollarDiscount": {},
+         "SellerIds": "",
+         "Name": "38",
+         "SellingPrice": "1806.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396289230",
+         "Price": "3686.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7178573,
+         "DollarPrice": "0.00"
+        }
+       ],
+       "Quantity": 187,
+       "ColorAwayProducts": [],
+       "CustomerRatings": 0,
+       "ColorHex": "#000000",
+       "Color": "Black",
+       "IsWishlisted": false
+      },
+      "_type": "product"
+     },
+     {
+      "_index": "flyte_production_products_v2",
+      "_id": "40228994",
+      "_score": 5,
+      "_ignored": [
+       "CustomerCareDetails.keyword",
+       "Sizes.StoreIds.keyword",
+       "StoreIds.keyword"
+      ],
+      "_source": {
+       "ProductViews": 0,
+       "OrdersCount": 197,
+       "StoreIds": "21770,22252,22259,25470,25521,25622,25623,25747,25781,25805,25816,25898,25971,25973,25997,26007,26115,26128,26315,26495,26502,26981,27003,27089,27117,27206,27272,27534,27561,27570,27778,27779,27873,27931,27933,27990,28090,28096,28097,28110,28111,28134,28135,28138,28140,28143,28149,28150,28152,28153,28154,28163,28167,28233,28266,28267,28361,29082,29392,29507,29512,29536,W501_3106,WBMFL03,WBMFL04,26620,26869,21597,22266,25517,25532,25561,25624,25859,25907,26937,26978,26980,27029,27084,27208,27214,27256,27672,27674,27757,27776,27932,27940,28054,28064,28088,28101,28126,28137,28162,28174,28283,28294,28298,28300,28314,28633,W501_3007",
+       "ProductID": 40228994,
+       "StyleCode": "VWTPUWLFG90563",
+       "DollarPrice": "0.00",
+       "Price": "3499.000000",
+       "PublishedDate": "2026-02-16 18:24:38",
+       "FirstInStock": "2026-02-16 18:24:38",
+       "IsReturnable": 1,
+       "Name": "Women Brown Solid Casual Fit Trousers",
+       "ShortDescription": "Women Brown Solid Casual Trousers",
+       "LinkRewrite": "women-brown-solid-casual-genericfit-trousers",
+       "DefaultCategoryID": 8776,
+       "CategoryGroupID": null,
+       "DefaultCategoryName": "Casual Trousers",
+       "DefaultCategoryLinkRewrite": "women-casual-trousers",
+       "Active": 1,
+       "ShopID": 6,
+       "ShopIDs": [
+        1,
+        6,
+        10
+       ],
+       "GenderID": 24,
+       "Gender": "Women",
+       "GenderLinkRewrite": "women",
+       "ProductHierarchy": [
+        {
+         "FullLink": "c/women",
+         "LinkRewrite": "women",
+         "Sequence": 1,
+         "ID": 24,
+         "Name": "WOMEN"
+        },
+        {
+         "FullLink": "shop/women-trousers-and-leggings",
+         "LinkRewrite": "women-trousers-and-leggings",
+         "Sequence": 2,
+         "ID": 174,
+         "Name": "Trousers"
+        },
+        {
+         "FullLink": "c/women-casual-trousers",
+         "LinkRewrite": "women-casual-trousers",
+         "Sequence": 3,
+         "ID": 8776,
+         "Name": "Casual Trousers"
+        }
+       ],
+       "Features": {
+        "Brand": "Van Heusen",
+        "Color": "Brown",
+        "Fit": "Wide Leg Fit",
+        "Material": "93% Rayon and 7% Polyester",
+        "Occasion": "Casual",
+        "Pattern": "Solid",
+        "Subbrand": "Van Heusen Woman",
+        "TrouserFront": "Pleated",
+        "BrandFit": "Regular Fit",
+        "ColorHex": "#6A3E2F",
+        "PackOf": "1",
+        "ProductType": "Trousers",
+        "Collection": "Espresso"
+       },
+       "FOEnabledFeatures": [
+        {
+         "Position": 1,
+         "DisplayName": "ColorHex",
+         "FeatureName": "ColorHex",
+         "FeatureValueName": "#6A3E2F"
+        },
+        {
+         "Position": 2,
+         "DisplayName": "Brand",
+         "FeatureName": "Brand",
+         "FeatureValueName": "Van Heusen"
+        },
+        {
+         "Position": 3,
+         "DisplayName": "Subbrand",
+         "FeatureName": "Subbrand",
+         "FeatureValueName": "Van Heusen Woman"
+        },
+        {
+         "Position": 4,
+         "DisplayName": "Fit",
+         "FeatureName": "Fit",
+         "FeatureValueName": "Wide Leg Fit"
+        },
+        {
+         "Position": 6,
+         "DisplayName": "Pattern",
+         "FeatureName": "Pattern",
+         "FeatureValueName": "Solid"
+        },
+        {
+         "Position": 7,
+         "DisplayName": "Occasion",
+         "FeatureName": "Occasion",
+         "FeatureValueName": "Casual"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "Color",
+         "FeatureName": "Color",
+         "FeatureValueName": "Brown"
+        },
+        {
+         "Position": 8,
+         "DisplayName": "PackContents",
+         "FeatureName": "PackContents",
+         "FeatureValueName": "1 Trouser"
+        },
+        {
+         "Position": 9,
+         "DisplayName": "Material",
+         "FeatureName": "Material",
+         "FeatureValueName": "93% Rayon and 7% Polyester"
+        },
+        {
+         "Position": 11,
+         "DisplayName": "Packof",
+         "FeatureName": "Packof",
+         "FeatureValueName": "1"
+        },
+        {
+         "Position": 31,
+         "DisplayName": "TrouserFront",
+         "FeatureName": "TrouserFront",
+         "FeatureValueName": "Pleated"
+        },
+        {
+         "Position": 52,
+         "DisplayName": "ProductType",
+         "FeatureName": "ProductType",
+         "FeatureValueName": "Trousers"
+        },
+        {
+         "Position": 82,
+         "DisplayName": "BrandFit",
+         "FeatureName": "BrandFit",
+         "FeatureValueName": "Regular Fit"
+        },
+        {
+         "Position": 105,
+         "DisplayName": "RetekDepartment",
+         "FeatureName": "RetekDepartment",
+         "FeatureValueName": "Espresso"
+        },
+        {
+         "Position": 169,
+         "DisplayName": "Tags",
+         "FeatureName": "Tags",
+         "FeatureValueName": "BEST SELLER"
+        }
+       ],
+       "Discount": {
+        "Type": "percentage",
+        "Amount": 51,
+        "StartDate": "2026-12-17 18:30:00",
+        "EndDate": "2027-03-31 23:30:00"
+       },
+       "SellingPrice": "1714.00",
+       "DollarDiscount": null,
+       "DollarSellingPrice": "0.00",
+       "SimilarProducts": "40198456",
+       "Media": {
+        "Images": [
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 1,
+          "ID": 31920173,
+          "SFO": 1,
+          "Name": "40228994-31920173"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 2,
+          "ID": 31920174,
+          "SFO": 1,
+          "Name": "40228994-31920174"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 3,
+          "ID": 31920175,
+          "SFO": 1,
+          "Name": "40228994-31920175"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 4,
+          "ID": 31920176,
+          "SFO": 1,
+          "Name": "40228994-31920176"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 5,
+          "ID": 31920177,
+          "SFO": 1,
+          "Name": "40228994-31920177"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 6,
+          "ID": 31920178,
+          "SFO": 1,
+          "Name": "40228994-31920178"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 7,
+          "ID": 31920179,
+          "SFO": 1,
+          "Name": "40228994-31920179"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 9,
+          "ID": 31920181,
+          "SFO": 0,
+          "Name": "40228994-31920181"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 10,
+          "ID": 31920182,
+          "SFO": 0,
+          "Name": "40228994-31920182"
+         },
+         {
+          "Extension": "jpg",
+          "360Image": 0,
+          "WaBFlag": 0,
+          "Position": 11,
+          "ID": 31920183,
+          "SFO": 0,
+          "Name": "40228994-31920183"
+         }
+        ],
+        "Swatch": "40228994-31920180",
+        "SwatchExtension": "jpg",
+        "Videos": []
+       },
+       "Sizes": [
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "25781,WBMFL03,WBMFL04",
+         "Reference": "VWTPUWLFG90563_VWTPUWLFG90563_26",
+         "Quantity": 4,
+         "Sequence": 91,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "26",
+         "SellingPrice": "1714.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909470756580",
+         "Price": "3499.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7753438,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22252,25470,25521,25973,26007,26502,26620,26869,27778,28110,28152,28154,29507,29512,W501_3106,WBMFL03",
+         "Reference": "VWTPUWLFG90563_VWTPUWLFG90563_28",
+         "Quantity": 23,
+         "Sequence": 93,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "28",
+         "SellingPrice": "1714.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909470756597",
+         "Price": "3499.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7753439,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 1,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21770,22252,22259,25470,25521,25622,25623,25747,25781,25805,25816,25898,25971,25973,25997,26007,26115,26128,26315,26495,26502,26981,27003,27089,27117,27206,27272,27534,27561,27570,27778,27779,27873,27931,27933,27990,28090,28096,28097,28110,28111,28134,28135,28138,28140,28143,28149,28150,28152,28153,28154,28163,28167,28233,28266,28267,28361,29082,29392,29507,29512,29536,W501_3106,WBMFL03,WBMFL04",
+         "Reference": "VWTPUWLFG90563_VWTPUWLFG90563_30",
+         "Quantity": 98,
+         "Sequence": 95,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "30",
+         "SellingPrice": "1714.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909396322098",
+         "Price": "3499.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7753437,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "21597,21770,22252,22259,22266,25470,25517,25521,25532,25561,25622,25623,25624,25747,25781,25805,25816,25859,25898,25907,25971,25973,25997,26007,26115,26128,26502,26620,26937,26978,26980,26981,27003,27029,27084,27089,27117,27206,27208,27214,27256,27272,27534,27561,27570,27672,27674,27757,27776,27778,27779,27873,27931,27932,27933,27940,27990,28054,28064,28088,28090,28097,28101,28110,28111,28126,28134,28135,28137,28138,28140,28143,28149,28150,28152,28153,28154,28162,28163,28167,28174,28233,28266,28267,28283,28294,28298,28300,28314,28361,28633,29082,29392,29507,29512,29536,W501_3007,W501_3106,WBMFL03",
+         "Reference": "VWTPUWLFG90563_VWTPUWLFG90563_32",
+         "Quantity": 155,
+         "Sequence": 97,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "32",
+         "SellingPrice": "1714.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909470756603",
+         "Price": "3499.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7753440,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "22252,25517,25561,25805,26007,26128,26937,27029,27084,27672,27779,27932,28064,28096,28138,28163,28300,29536,W501_3007,W501_3106,WBMFL03,WBMFL04",
+         "Reference": "VWTPUWLFG90563_VWTPUWLFG90563_34",
+         "Quantity": 128,
+         "Sequence": 99,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "34",
+         "SellingPrice": "1714.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909470756610",
+         "Price": "3499.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7753441,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "StoreIds": "W501_3106,WBMFL03,WBMFL04",
+         "Reference": "VWTPUWLFG90563_VWTPUWLFG90563_36",
+         "Quantity": 22,
+         "Sequence": 101,
+         "DollarDiscount": {},
+         "SellerIds": "ABFRL",
+         "Name": "36",
+         "SellingPrice": "1714.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909470756627",
+         "Price": "3499.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7753442,
+         "DollarPrice": "0.00"
+        },
+        {
+         "IsDefault": 0,
+         "HSN": "62046990",
+         "Discount": {
+          "StartDate": "2026-12-17 18:30:00",
+          "Type": "percentage",
+          "Amount": 51,
+          "EndDate": "2027-03-31 23:30:00"
+         },
+         "ArticleCode": "0",
+         "Reference": "VWTPUWLFG90563_VWTPUWLFG90563_38",
+         "Quantity": 0,
+         "Sequence": 103,
+         "DollarDiscount": {},
+         "Name": "38",
+         "SellingPrice": "1714.00",
+         "DollarSellingPrice": "0.00",
+         "EAN": "8909470906374",
+         "Price": "3499.00",
+         "TaxClassificationOnArt": 1,
+         "ID": 7753443,
+         "DollarPrice": "0.00"
+        }
+       ],
+       "Quantity": 430,
+       "ColorAwayProducts": [
+        {
+         "LinkRewrite": "women-brown-solid-casual-genericfit-trousers",
+         "ColorHex": "",
+         "SwatchImage": "40198456-32285532.jpg",
+         "ProductID": 40198456,
+         "ProductTitle": "Women Brown Solid Casual Fit Trousers",
+         "ColorName": "Brown"
+        }
+       ],
+       "CustomerRatings": 0,
+       "ColorHex": "#6A3E2F",
+       "Color": "Brown",
+       "IsWishlisted": false
+      },
+      "_type": "product"
+     }
+    ],
+    "productsClickAndLabelData": {
+     "39989818": {
+      "productLabel": "",
+      "clickURL": "https://recs.richrelevance.com/rrserver/apiclick?a=c1592f8f7b1c6388&cak=97fa0146056a9c8b&channelId=97fa0146056a9c8b&boostRules=92081%7C92115%7C92083%7C92131%7C90566%7C90569&ct=https%3A%2F%2Fvanheusenindia.com%2Fp%2Fwomen-beige-solid-casual-genericfit-trousers-39989818.html&vg=1adbe3eb-e58b-4833-9fb5-5568ab3f2810&stid=183&pti=1&pa=71823&pos=3&p=39989818&s=e465535af5cb9333a9a966abc0fe1b71&rid=UL&qsgs=38881%7C38887&lang=en&mvtId=77201&mvtTs=1798198793911",
+      "GSTApplicableLabel": false
+     },
+     "39989819": {
+      "productLabel": "",
+      "clickURL": "https://recs.richrelevance.com/rrserver/apiclick?a=c1592f8f7b1c6388&cak=97fa0146056a9c8b&channelId=97fa0146056a9c8b&boostRules=92081%7C92115%7C92083%7C92131%7C90566%7C90569&ct=https%3A%2F%2Fvanheusenindia.com%2Fp%2Fwomen-black-solid-casual-genericfit-trousers-39989819.html&vg=1adbe3eb-e58b-4833-9fb5-5568ab3f2810&stid=183&pti=1&pa=71823&pos=1&p=39989819&s=e465535af5cb9333a9a966abc0fe1b71&rid=UL&qsgs=38881%7C38887&lang=en&mvtId=77201&mvtTs=1798198793911",
+      "GSTApplicableLabel": false
+     },
+     "39989852": {
+      "productLabel": "",
+      "clickURL": "https://recs.richrelevance.com/rrserver/apiclick?a=c1592f8f7b1c6388&cak=97fa0146056a9c8b&channelId=97fa0146056a9c8b&boostRules=92081%7C92115%7C92083%7C92131%7C90566%7C90569&ct=https%3A%2F%2Fvanheusenindia.com%2Fp%2Fwomen-beige-solid-casual-genericfit-trousers-39989852.html&vg=1adbe3eb-e58b-4833-9fb5-5568ab3f2810&stid=183&pti=1&pa=71823&pos=7&p=39989852&s=e465535af5cb9333a9a966abc0fe1b71&rid=UL&qsgs=38881%7C38887&lang=en&mvtId=77201&mvtTs=1798198793911",
+      "GSTApplicableLabel": false
+     },
+     "39989854": {
+      "productLabel": "",
+      "clickURL": "https://recs.richrelevance.com/rrserver/apiclick?a=c1592f8f7b1c6388&cak=97fa0146056a9c8b&channelId=97fa0146056a9c8b&boostRules=92081%7C92115%7C92083%7C92131%7C90566%7C90569&ct=https%3A%2F%2Fvanheusenindia.com%2Fp%2Fwomen-black-solid-casual-genericfit-trousers-39989854.html&vg=1adbe3eb-e58b-4833-9fb5-5568ab3f2810&stid=183&pti=1&pa=71823&pos=4&p=39989854&s=e465535af5cb9333a9a966abc0fe1b71&rid=UL&qsgs=38881%7C38887&lang=en&mvtId=77201&mvtTs=1798198793911",
+      "GSTApplicableLabel": false
+     },
+     "39989856": {
+      "productLabel": "",
+      "clickURL": "https://recs.richrelevance.com/rrserver/apiclick?a=c1592f8f7b1c6388&cak=97fa0146056a9c8b&channelId=97fa0146056a9c8b&boostRules=92081%7C92115%7C92083%7C92131%7C90566%7C90569&ct=https%3A%2F%2Fvanheusenindia.com%2Fp%2Fwomen-olive-solid-casual-genericfit-trousers-39989856.html&vg=1adbe3eb-e58b-4833-9fb5-5568ab3f2810&stid=183&pti=1&pa=71823&pos=6&p=39989856&s=e465535af5cb9333a9a966abc0fe1b71&rid=UL&qsgs=38881%7C38887&lang=en&mvtId=77201&mvtTs=1798198793911",
+      "GSTApplicableLabel": false
+     },
+     "40001967": {
+      "productLabel": "",
+      "clickURL": "https://recs.richrelevance.com/rrserver/apiclick?a=c1592f8f7b1c6388&cak=97fa0146056a9c8b&channelId=97fa0146056a9c8b&boostRules=92081%7C92115%7C92083%7C92131%7C90566%7C90569&ct=https%3A%2F%2Fvanheusenindia.com%2Fp%2Fwomen-black-solid-party-genericfit-trousers-40001967.html&vg=1adbe3eb-e58b-4833-9fb5-5568ab3f2810&stid=183&pti=1&pa=71823&pos=8&p=40001967&s=e465535af5cb9333a9a966abc0fe1b71&rid=UL&qsgs=38881%7C38887&lang=en&mvtId=77201&mvtTs=1798198793911",
+      "GSTApplicableLabel": false
+     },
+     "40006255": {
+      "productLabel": "",
+      "clickURL": "https://recs.richrelevance.com/rrserver/apiclick?a=c1592f8f7b1c6388&cak=97fa0146056a9c8b&channelId=97fa0146056a9c8b&boostRules=92081%7C92115%7C92083%7C92131%7C90566%7C90569&ct=https%3A%2F%2Fvanheusenindia.com%2Fp%2Fwomen-brown-solid-casual-genericfit-trousers-40006255.html&vg=1adbe3eb-e58b-4833-9fb5-5568ab3f2810&stid=183&pti=1&pa=71823&pos=0&p=40006255&s=e465535af5cb9333a9a966abc0fe1b71&rid=UL&qsgs=38881%7C38887&lang=en&mvtId=77201&mvtTs=1798198793911",
+      "GSTApplicableLabel": false
+     },
+     "40017401": {
+      "productLabel": "",
+      "clickURL": "https://recs.richrelevance.com/rrserver/apiclick?a=c1592f8f7b1c6388&cak=97fa0146056a9c8b&channelId=97fa0146056a9c8b&boostRules=92081%7C92115%7C92083%7C92131%7C90566%7C90569&ct=https%3A%2F%2Fvanheusenindia.com%2Fp%2Fwomen-black-solid-casual-genericfit-trousers-40017401.html&vg=1adbe3eb-e58b-4833-9fb5-5568ab3f2810&stid=183&pti=1&pa=71823&pos=5&p=40017401&s=e465535af5cb9333a9a966abc0fe1b71&rid=UL&qsgs=38881%7C38887&lang=en&mvtId=77201&mvtTs=1798198793911",
+      "GSTApplicableLabel": false
+     },
+     "40052706": {
+      "productLabel": "",
+      "clickURL": "https://recs.richrelevance.com/rrserver/apiclick?a=c1592f8f7b1c6388&cak=97fa0146056a9c8b&channelId=97fa0146056a9c8b&boostRules=92081%7C92115%7C92083%7C92131%7C90566%7C90569&ct=https%3A%2F%2Fvanheusenindia.com%2Fp%2Fwomen-beige-solid-casual-genericfit-trousers-40052706.html&vg=1adbe3eb-e58b-4833-9fb5-5568ab3f2810&stid=183&pti=1&pa=71823&pos=2&p=40052706&s=e465535af5cb9333a9a966abc0fe1b71&rid=UL&qsgs=38881%7C38887&lang=en&mvtId=77201&mvtTs=1798198793911",
+      "GSTApplicableLabel": false
+     },
+     "40228994": {
+      "productLabel": "Best seller",
+      "clickURL": "https://recs.richrelevance.com/rrserver/apiclick?a=c1592f8f7b1c6388&cak=97fa0146056a9c8b&channelId=97fa0146056a9c8b&boostRules=92081%7C92115%7C92083%7C92131%7C90566%7C90569&ct=https%3A%2F%2Fvanheusenindia.com%2Fp%2Fwomen-brown-solid-casual-genericfit-trousers-40228994.html&vg=1adbe3eb-e58b-4833-9fb5-5568ab3f2810&stid=183&pti=1&pa=71823&pos=9&p=40228994&s=e465535af5cb9333a9a966abc0fe1b71&rid=UL&qsgs=38881%7C38887&lang=en&mvtId=77201&mvtTs=1798198793911",
+      "GSTApplicableLabel": false
+     }
+    }
+   }
+  ],
+  "RecURL": "https://recs.richrelevance.com/rrserver/api/rrPlatform/recsForPlacements?apiKey=c1592f8f7b1c6388&includeStrategyData=true&excludeItemAttributes=true&categoryData=true&excludeHtml=true&returnMinimalRecItemData=true&ssl=true&placements=item_page.listing_similar_items_recs_5_desktop&productId=40225603|40242644&apiClientKey=97fa0146056a9c8b&sessionId=e465535af5cb9333a9a966abc0fe1b71&cv=0&pref=https://vanheusenindia.abfrl.in/lookbook/view?uid=19023&rid=UL&rcs=",
+  "contextData": "",
+  "aggregations": [],
+  "discounts": ""
+ },
+ "msg": "",
+ "cache": 1,
+ "ttl": 30
+}

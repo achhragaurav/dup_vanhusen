@@ -1,0 +1,646 @@
+{
+ "success": true,
+ "msg": "",
+ "results": [
+  {
+   "message_code": "INVALID_CUSTOMER_ID",
+   "message": "Customer details not found"
+  },
+  {
+   "message_code": "INVALID_ORDER_NUMBER",
+   "message": "Oops.. This is an invalid order number"
+  },
+  {
+   "message_code": "EMPTY_CART",
+   "message": "Your order is already placed"
+  },
+  {
+   "message_code": "EMPTY_SHIPPING_ADDRESS",
+   "message": "Shipping address is mandatory"
+  },
+  {
+   "message_code": "PRODUCT_NOT_AVAILABLE",
+   "message": "Product is no more available"
+  },
+  {
+   "message_code": "PRODUCT_OUT_OF_STOCK",
+   "message": "Product is not available in the required quantity"
+  },
+  {
+   "message_code": "INVALID_SHIPPING_ADDRESS",
+   "message": "Shipping address is mandatory"
+  },
+  {
+   "message_code": "ERROR_WHILE_ORDER_CREATION",
+   "message": "Unable to process your order at this moment. Please try again later"
+  },
+  {
+   "message_code": "NOT_ENOUGH_CREDITS",
+   "message": "There are no enough {BRAND_NAME} credits to place this order"
+  },
+  {
+   "message_code": "ERROR_WHILE_EXECUSION",
+   "message": "Unable to process your request at this moment. Please try again later"
+  },
+  {
+   "message_code": "OUTOFSTOCK_PRODUCTS",
+   "message": "Some of the products in your cart are out of stock at this moment. Please remove them to proceed"
+  },
+  {
+   "message_code": "INVALID_ADDRESS",
+   "message": "Shipping address is mandatory"
+  },
+  {
+   "message_code": "ALREADY_ON_MAX_DISCOUNT",
+   "message": "Products in your cart are already on best discount"
+  },
+  {
+   "message_code": "INVALID_COUPON_PRODUCT_COUNT_AND_MIN_AMOUNT",
+   "message": "Your cart is not eligible for the coupon applied"
+  },
+  {
+   "message_code": "IMPACT_PRODUCT_IDS_NOT_AVAILABLE",
+   "message": "Product available in your cart is not eligible for the coupon applied"
+  },
+  {
+   "message_code": "CREDITS_NOT_APPLIED",
+   "message": "Unable to apply your {BRAND_NAME} credits at this moment, try again later"
+  },
+  {
+   "message_code": "INVALID_CREDITS",
+   "message": "There are no enough {BRAND_NAME} credits to place this order"
+  },
+  {
+   "message_code": "LOYALTY_POINTS_NOT_APPLIED",
+   "message": "Unable to apply your Power Club points at this moment, try again later"
+  },
+  {
+   "message_code": "INVALID_LOYALTY_POINTS",
+   "message": "INSUFFICIENT LOYALTY POINTS"
+  },
+  {
+   "message_code": "EGV_NOT_APPLIED",
+   "message": "Unable to apply your eGV at this moment, try again later"
+  },
+  {
+   "message_code": "INVALID_EGV",
+   "message": "Unable to apply your eGV at this moment, try again later"
+  },
+  {
+   "message_code": "INVALID_CUSTOMER_SESSION",
+   "message": "Unauthorised access"
+  },
+  {
+   "message_code": "CUSTOMER_NOT_FOUND",
+   "message": "Customer details not found"
+  },
+  {
+   "message_code": "INVALID_ADDRESS_ID",
+   "message": "Shipping address is mandatory"
+  },
+  {
+   "message_code": "ADDRESS_NOT_FOUND",
+   "message": "Address details not found"
+  },
+  {
+   "message_code": "ADDRESS1_MANDATORY",
+   "message": "Please fill the mandatory Address 1 field"
+  },
+  {
+   "message_code": "ADDRESS2_MANDATORY",
+   "message": "Please fill the mandatory Address 2 field"
+  },
+  {
+   "message_code": "INVALID_STATE_ID",
+   "message": "State field is mandatory"
+  },
+  {
+   "message_code": "INVALID_COUNTRY_ID",
+   "message": "Country is mandatory"
+  },
+  {
+   "message_code": "INVALID_CITY",
+   "message": "Oops.. Unable to find this city in our database. Please try with an alternative name"
+  },
+  {
+   "message_code": "ALIAS_MANDATORY",
+   "message": "Choose the address type to proceed"
+  },
+  {
+   "message_code": "POSTCODE_MANDATORY",
+   "message": "Please fill the mandatory pin code field"
+  },
+  {
+   "message_code": "NOT_VALID_MOBILE_NUMBER",
+   "message": "Please enter a valid mobile number"
+  },
+  {
+   "message_code": "FIRSTNAME_MANDATORY",
+   "message": "First name field is mandatory"
+  },
+  {
+   "message_code": "LASTNAME_MANDATORY",
+   "message": "Last name field is mandatory"
+  },
+  {
+   "message_code": "INVALID_CART",
+   "message": "No details found"
+  },
+  {
+   "message_code": "INVALID_CART_SESSION",
+   "message": "Invalid cart details"
+  },
+  {
+   "message_code": "INVALID_PRODUCT_ID",
+   "message": "Product details not found"
+  },
+  {
+   "message_code": "INVALID_WISHLIST_FLAG",
+   "message": "Unable to process your request at this moment. Please try again later"
+  },
+  {
+   "message_code": "LOGIN_TO_ADD_TO_WISHLIST",
+   "message": "Login to add products to wishlist"
+  },
+  {
+   "message_code": "INVALID_OLD_ATTRIBUTE_ID",
+   "message": "Error while execution"
+  },
+  {
+   "message_code": "INVALID_SIZE_INFO",
+   "message": "Size not found"
+  },
+  {
+   "message_code": "INVALID_QUANTITY",
+   "message": "Product is not available in the required quantity"
+  },
+  {
+   "message_code": "PRODUCT_NO_LONGER",
+   "message": "Product is no more available"
+  },
+  {
+   "message_code": "NOT_ENOUGH_STOCK",
+   "message": "Product is not available in the required quantity"
+  },
+  {
+   "message_code": "PRODUCT_SIZES_NOT_MATCHING",
+   "message": "Size not found"
+  },
+  {
+   "message_code": "INVALID_SIZES",
+   "message": "Size not found"
+  },
+  {
+   "message_code": "INVALID_PRODUCT_DATA",
+   "message": "Product not found"
+  },
+  {
+   "message_code": "INVALID_REQUEST",
+   "message": "Unable to process your request at this moment. Please try again later"
+  },
+  {
+   "message_code": "UNABLE_TO_DELETE_PRODUCT",
+   "message": "Oops.. We are unable to delete this product at this moment. Try again later"
+  },
+  {
+   "message_code": "INVALID_CATEGORY_ID",
+   "message": "Category details not found"
+  },
+  {
+   "message_code": "NOT_VALID_MOBILE_NUMBER_AND_EMAIL_ID",
+   "message": "Please enter a valid mobile number/email ID"
+  },
+  {
+   "message_code": "INVALID_EMAIL_ID",
+   "message": "Please enter a valid email ID"
+  },
+  {
+   "message_code": "DUPLICATE_REQUEST",
+   "message": "Error while execution"
+  },
+  {
+   "message_code": "OTP_LIMIT_EXCEEDED",
+   "message": "Sorry, Number of attempts exhausted, please try again after 1 hr"
+  },
+  {
+   "message_code": "INVALID_INPUTS",
+   "message": "Error while execution"
+  },
+  {
+   "message_code": "WRONG_PASSWORD",
+   "message": "enter valid password"
+  },
+  {
+   "message_code": "INVALID_FACEBOOK_ID",
+   "message": "This is an invalid Facebook ID. Please try again"
+  },
+  {
+   "message_code": "INVALID_GOOGLE_ID",
+   "message": "This is an invalid Google ID. Please try again"
+  },
+  {
+   "message_code": "INVALID_SOCIAL_LOGIN_DETAILS",
+   "message": "Error while execution"
+  },
+  {
+   "message_code": "INVALID_LOGIN_DETAILS",
+   "message": "Enter valid login details"
+  },
+  {
+   "message_code": "DEACTIVATED_CUSTOMER_ACCOUNT",
+   "message": "Customer details not found"
+  },
+  {
+   "message_code": "DELETED_CUSTOMER_ACCOUNT",
+   "message": "Customer details not found"
+  },
+  {
+   "message_code": "EMAIL_ACC_EXISTS",
+   "message": "Entered email Id already exists, please use unique email id"
+  },
+  {
+   "message_code": "MOBILE_ACC_EXISTS",
+   "message": "Mobile number already registered"
+  },
+  {
+   "message_code": "INVALID_GENDER",
+   "message": "Please enter valid gender details"
+  },
+  {
+   "message_code": "CUSTOMER_DETAILS_NOT_FOUND",
+   "message": "Customer details not found"
+  },
+  {
+   "message_code": "INVALID_SHIPMENT_ID",
+   "message": "Error while creating shipment. Please try after sometime"
+  },
+  {
+   "message_code": "INVALID_ADRESS_ID",
+   "message": "Shipping address is mandatory"
+  },
+  {
+   "message_code": "BANK_DETAILS_REQUIRED",
+   "message": "Please enter bank details"
+  },
+  {
+   "message_code": "INVALID_MODULE",
+   "message": "Error while placing your order"
+  },
+  {
+   "message_code": "INVALID_ROLE",
+   "message": "Error while placing your order"
+  },
+  {
+   "message_code": "INVALID_BANK",
+   "message": "Error while placing your order"
+  },
+  {
+   "message_code": "Complementary products are not available !",
+   "message": "No products available"
+  },
+  {
+   "message_code": "Outfitter products are not available !",
+   "message": "No products available"
+  },
+  {
+   "message_code": "SEARCH_WORD_MANDATORY",
+   "message": "Please enter a valid search keyword"
+  },
+  {
+   "message_code": "Similar products are not available !",
+   "message": "No products available"
+  },
+  {
+   "message_code": "PLEASE_ENTER_EMAIL_ID",
+   "message": "Please enter email ID details"
+  },
+  {
+   "message_code": "PLEASE_ENTER_VALID_EMAIL_ID",
+   "message": "Please enter valid email ID"
+  },
+  {
+   "message_code": "NOT_LOGGED_IN",
+   "message": "Please login to proceed"
+  },
+  {
+   "message_code": "VERIFY_LOYALTY_OTP",
+   "message": "Please enter your mobile number  to verify"
+  },
+  {
+   "message_code": "INVALID_ACTIVE_OPTION",
+   "message": "error while execution"
+  },
+  {
+   "message_code": "UN_AUTHORISED",
+   "message": "error while execution"
+  },
+  {
+   "message_code": "INVALID_COUPON_PRODUCT_COUNT",
+   "message": ""
+  },
+  {
+   "message_code": "ORDER_COOL_OF_PERIOD",
+   "message": "Please wait for 2 mins to place a new order."
+  },
+  {
+   "message_code": "NON_ESSENTIAL_DELIVARABLE_PINCODE",
+   "message": "Not accepting non-essential orders for this pincode due to Govt lockdown regulations till 30th April"
+  },
+  {
+   "message_code": "SUBSCRIPTION_SAVED",
+   "message": "Thanks for subscribing {BRAND_NAME}"
+  },
+  {
+   "message_code": "SUBSCRIBED_ALREADY",
+   "message": "You have already subscribed"
+  },
+  {
+   "message_code": "SUBSCRIPTION_DISABLED_ALREADY",
+   "message": "Your subscription disabled already"
+  },
+  {
+   "message_code": "MAXIMUM_SUBSCRIPTION_COUNT_REACHED",
+   "message": "Maximum subscription count reached already"
+  },
+  {
+   "message_code": "SUBSCRIPTION_DISABLED",
+   "message": "Subscription disabled successfully"
+  },
+  {
+   "message_code": "NON_ESSETIALS_NOT_DELIVERED",
+   "message": "Non essentials not delivered"
+  },
+  {
+   "message_code": "INVALID_CART_ID",
+   "message": "Cart ID is not valid"
+  },
+  {
+   "message_code": "INVALID_SESSION",
+   "message": "Session has been expired"
+  },
+  {
+   "message_code": "HYPERLOCAL_ORDER_NON_SERVICABLE_MSG",
+   "message": "The Hyperlocal Order is not serviceable"
+  },
+  {
+   "message_code": "HYPERLOCAL_ORDER_ESTIMATE_DELIVERY_MSG",
+   "message": ""
+  },
+  {
+   "message_code": "ADDRESS_UPDATED_TO_CART",
+   "message": "Address is updated to the cart"
+  },
+  {
+   "message_code": "NO_CART_FOUND",
+   "message": "Cart is not available"
+  },
+  {
+   "message_code": "CUSTOMER_ID_MANDATORY",
+   "message": "customer id mandatory"
+  },
+  {
+   "message_code": "SHOP_ID_MANDATORY",
+   "message": "shop id mandatory"
+  },
+  {
+   "message_code": "GIVEN_STATUS_NOT_AVAILABLE",
+   "message": "Given status id is not available"
+  },
+  {
+   "message_code": "PRODUCT_ID_MANDATORY",
+   "message": "product id mandatory"
+  },
+  {
+   "message_code": "RATE_BEFORE_SUBMITING_REVIEW",
+   "message": "Please rate the Product to Submit the Review"
+  },
+  {
+   "message_code": "UPLOAD_JPG_PNG_JPEG",
+   "message": "Please Upload jpg/jpeg/png"
+  },
+  {
+   "message_code": "TITLE_NOT_INCLUDE_SPECIAL_CHARACTER",
+   "message": "Title field should not include special characters"
+  },
+  {
+   "message_code": "TITLE_NOT_EXCEED_100_CHARACTER",
+   "message": "Title field cannot exceed 100 characters"
+  },
+  {
+   "message_code": "REVIEW_NOT_EXCEED_1000_CHARACTER",
+   "message": "Review field cannot exceed 1000 characters"
+  },
+  {
+   "message_code": "UNABLE_TO_UPLOAD_INTO_S3",
+   "message": "Unable to Upload Image/Video in S3"
+  },
+  {
+   "message_code": "REVIEW_INSERT_SUCCESS",
+   "message": "Review inserted successfully"
+  },
+  {
+   "message_code": "INVALID_ORDERDETAILS",
+   "message": "Invalid order details"
+  },
+  {
+   "message_code": "REVIEW_ID_MANDATORY",
+   "message": "Review id mandatory"
+  },
+  {
+   "message_code": "REVIEWS_FOUND",
+   "message": "Reviews found"
+  },
+  {
+   "message_code": "REVIEWS_NOT_FOUND",
+   "message": "No Reviews Found"
+  },
+  {
+   "message_code": "UPLOAD_VIDEO_LESS_THAN_10_MB",
+   "message": "Please Upload video less than 10 MB"
+  },
+  {
+   "message_code": "INVALID_CART_PRODUCT_ID",
+   "message": "ID_CART_PRODUCT is invalid"
+  },
+  {
+   "message_code": "INVALID_GIFT_SENDER_NAME_LENGTH",
+   "message": "Gift sender name is invalid"
+  },
+  {
+   "message_code": "INVALID_GIFT_RECIPIENT_NAME_LENGTH",
+   "message": "Gift recipient name is invalid"
+  },
+  {
+   "message_code": "INVALID_GIFT_MSG_MAX_LENGTH",
+   "message": "The length of gift message is greater than allowed value"
+  },
+  {
+   "message_code": "SPECIAL_CHAR_NOT_ALLOWED_IN_NAME",
+   "message": "Special characters are not allowed in Name"
+  },
+  {
+   "message_code": "GIFT_MSG_UPDATE_SUCCESS",
+   "message": "Gift message is updated successfully"
+  },
+  {
+   "message_code": "GIFT_MSG_UPDATE_FAILED",
+   "message": "The update operation of gift message is failed"
+  },
+  {
+   "message_code": "WRONG_PAGE_NO_INPUT",
+   "message": "Wrong page no details "
+  },
+  {
+   "message_code": "WRONG_FIT_INPUT",
+   "message": "Wrong fit details filter input"
+  },
+  {
+   "message_code": "WRONG_PRODUCT_RATING_INPUT",
+   "message": "Wrong product rating filter input"
+  },
+  {
+   "message_code": "INVALID_REVIEW_ID",
+   "message": "Revied id invalid"
+  },
+  {
+   "message_code": "WRONG_REACTION_DETAILS",
+   "message": "Wrong input in reaction key"
+  },
+  {
+   "message_code": "WRONG_TYPE_DETAILS",
+   "message": "Wrong input in reaction key"
+  },
+  {
+   "message_code": "REVIEW_DELETED_SUCCESSFULL",
+   "message": "Review deleted successfully"
+  },
+  {
+   "message_code": "CUSTOMER_RATING_ID_MANDATORY",
+   "message": "Customer rating id is mandatory"
+  },
+  {
+   "message_code": "REVIEW_DELETED_ALREADY",
+   "message": "Review detail already deleted"
+  },
+  {
+   "message_code": "RATING_OR_CUSTOMER_NOT_AVAILABLE",
+   "message": "Rating or customer details not available"
+  },
+  {
+   "message_code": "INVALID_OPERATION_TYPE",
+   "message": "Operation type value is invalid"
+  },
+  {
+   "message_code": "WRONG_OPERATION_TYPE_VALUE",
+   "message": "Operation type value is wrong"
+  },
+  {
+   "message_code": "INVALID_CATEGORY_VALUE_PREFERRED_CATEGORY",
+   "message": "Category value in preferred category is empty or invalid"
+  },
+  {
+   "message_code": "SAVED_SUCCESSFULLY",
+   "message": "Details saved successfully"
+  },
+  {
+   "message_code": "PREFERRED_CATEGORIES_FETCHED_SUCCESSFULLY",
+   "message": "Preferred categories fetched successfully"
+  },
+  {
+   "message_code": "NO_RECORDS_FOUND",
+   "message": "No Records found"
+  },
+  {
+   "message_code": "PROFILE_IMAGE_UPLOADED_SUCCESSFULLY",
+   "message": "Profile Image uploaded successfully"
+  },
+  {
+   "message_code": "TRY_AGAIN",
+   "message": "Try Again"
+  },
+  {
+   "message_code": "CUSTOMER_DOES_NOT_HAVE_ANY_PREFERENCE",
+   "message": "Customer does not have any preference"
+  },
+  {
+   "message_code": "INCORRECT_OTP",
+   "message": "Invalid OTP, please enter a valid OTP"
+  },
+  {
+   "message_code": "OTP_EXPIRED",
+   "message": "OTP entered is expired, please generate new OTP and try again"
+  },
+  {
+   "message_code": "CUSTOMER_OR_ORDERID_NOT_FOUND",
+   "message": "The order number is not placed by this mobile number. Please edit the mobile number or order id."
+  },
+  {
+   "message_code": "CARD_NOT_SUPPORTED",
+   "message": "This card is not supported, please try with other card."
+  },
+  {
+   "message_code": "DUPLICATE_TICKET_RESTRICTED_24_HRS",
+   "message": "Sorry, you will not be able to create another ticket for 24 hours. Our team is working to resolve your issue at the earliest. Thank you for your understanding."
+  },
+  {
+   "message_code": "DUPLICATE_TICKET_RESTRICTED_48_HRS",
+   "message": "Sorry, you will not be able to create another ticket for 48 hours. Our team is working to resolve your issue at the earliest. Thank you for your understanding."
+  },
+  {
+   "message_code": "LOYALTY_POINT_NOT_REDEEM_IN_PREV_TRANS",
+   "message": "We are still processing your previous order, and the loyalty points used will be successfully redeemed once it gets confirmed. Please wait for 30mins before placing the next order."
+  },
+  {
+   "message_code": "EMAIL_ALREADY_REGISTERED",
+   "message": "Email ID already exists, please change to proceed"
+  },
+  {
+   "message_code": "PREVIOUS_LOYALTY_NOT_REDEEMED",
+   "message": "We are still processing your previous order, and the loyalty points used will be successfully redeemed once it gets confirmed. Please wait for 30mins before placing the next order."
+  },
+  {
+   "message_code": "MAX_CLAIM_POIN_REACHED",
+   "message": "Maximum loyalty points have been claimed."
+  },
+  {
+   "message_code": "CLAIM_REGISTERED_SUCCESSFULLY",
+   "message": "Claim registered Successfully."
+  },
+  {
+   "message_code": "LOYALITY_ALREADY_CLAIMED",
+   "message": "Loyalty points for this product have been claimed."
+  },
+  {
+   "message_code": "EAN_NOT_AVAILABLE",
+   "message": "This product details not available"
+  },
+  {
+   "message_code": "YOU_CAN_UPDATE_AFTER_1_HOUR_ONLY",
+   "message": "Successfully Updated(If you encounter any issues, please try again in an hour.\n )."
+  },
+  {
+   "message_code": "INVALID_CAPTCHA",
+   "message": "Incorrect Captcha. Retry or refresh."
+  },
+  {
+   "message_code": "PINCODE_NOT_SERVICEABLE",
+   "message": "Pincode is not serviceable."
+  },
+  {
+   "message_code": "PINCODE_NO_RESULTS",
+   "message": "Pincode is not serviceable."
+  },
+  {
+   "message_code": "UPDATE_APP_VERSION",
+   "message": "To ensure optimal functionality and access to the latest features, updating the app to the latest version is mandatory."
+  },
+  {
+   "message_code": "OTP_ATTEMPTS_EXCEEDED",
+   "message": "OTP verification limit exceeded"
+  },
+  {
+   "message_code": "VERIFY_OTP_ATTEMPTS_EXCEEDED",
+   "message": "OTP verification limit exceeded"
+  }
+ ]
+}

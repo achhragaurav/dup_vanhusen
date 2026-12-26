@@ -1,0 +1,29 @@
+{
+  "results": [
+    [
+      "FAQ initial answer and switching",
+      true
+    ],
+    [
+      "signed-out wishlist and login close",
+      true
+    ],
+    [
+      "checkout back and recommendation wishlist",
+      true
+    ],
+    [
+      "blog dismiss",
+      true
+    ],
+    [
+      "shirt search and mobile filter count",
+      true
+    ],
+    [
+      "jeans banner, gallery swipe and size choice",
+      true
+    ]
+  ],
+  "errors": []
+}

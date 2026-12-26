@@ -1,0 +1,4080 @@
+{
+ "path": "/lookbook/view?uid=19023",
+ "status": 200,
+ "events": {
+  "window": [
+   [
+    "load",
+    true,
+    false
+   ],
+   [
+    "mousedown",
+    true,
+    false
+   ],
+   [
+    "pagehide",
+    false,
+    false
+   ],
+   [
+    "pageshow",
+    false,
+    false
+   ],
+   [
+    "pageshow",
+    false,
+    false
+   ],
+   [
+    "pageshow",
+    false,
+    false
+   ],
+   [
+    "message",
+    false,
+    false
+   ],
+   [
+    "message",
+    false,
+    false
+   ],
+   [
+    "scroll",
+    false,
+    false
+   ],
+   [
+    "error",
+    false,
+    false
+   ],
+   [
+    "unhandledrejection",
+    false,
+    false
+   ],
+   [
+    "popstate",
+    false,
+    false
+   ],
+   [
+    "popstate",
+    false,
+    false
+   ],
+   [
+    "online",
+    false,
+    false
+   ],
+   [
+    "offline",
+    false,
+    false
+   ],
+   [
+    "load",
+    false,
+    false
+   ],
+   [
+    "hashchange",
+    false,
+    false
+   ],
+   [
+    "hashchange",
+    false,
+    false
+   ]
+  ],
+  "document": [
+   [
+    "input",
+    true,
+    false
+   ],
+   [
+    "compositionstart",
+    true,
+    false
+   ],
+   [
+    "compositionupdate",
+    true,
+    false
+   ],
+   [
+    "compositionend",
+    true,
+    false
+   ],
+   [
+    "drop",
+    true,
+    false
+   ],
+   [
+    "paste",
+    true,
+    false
+   ],
+   [
+    "keydown",
+    true,
+    false
+   ],
+   [
+    "keyup",
+    true,
+    false
+   ],
+   [
+    "keypress",
+    true,
+    false
+   ],
+   [
+    "abort",
+    true,
+    false
+   ],
+   [
+    "auxclick",
+    true,
+    false
+   ],
+   [
+    "beforetoggle",
+    true,
+    false
+   ],
+   [
+    "cancel",
+    true,
+    false
+   ],
+   [
+    "canplay",
+    true,
+    false
+   ],
+   [
+    "canplaythrough",
+    true,
+    false
+   ],
+   [
+    "click",
+    true,
+    false
+   ],
+   [
+    "close",
+    true,
+    false
+   ],
+   [
+    "contextmenu",
+    true,
+    false
+   ],
+   [
+    "copy",
+    true,
+    false
+   ],
+   [
+    "cut",
+    true,
+    false
+   ],
+   [
+    "drag",
+    true,
+    false
+   ],
+   [
+    "dragend",
+    true,
+    false
+   ],
+   [
+    "dragenter",
+    true,
+    false
+   ],
+   [
+    "dragexit",
+    true,
+    false
+   ],
+   [
+    "dragleave",
+    true,
+    false
+   ],
+   [
+    "dragover",
+    true,
+    false
+   ],
+   [
+    "dragstart",
+    true,
+    false
+   ],
+   [
+    "durationchange",
+    true,
+    false
+   ],
+   [
+    "emptied",
+    true,
+    false
+   ],
+   [
+    "encrypted",
+    true,
+    false
+   ],
+   [
+    "ended",
+    true,
+    false
+   ],
+   [
+    "error",
+    true,
+    false
+   ],
+   [
+    "gotpointercapture",
+    true,
+    false
+   ],
+   [
+    "invalid",
+    true,
+    false
+   ],
+   [
+    "load",
+    true,
+    false
+   ],
+   [
+    "loadeddata",
+    true,
+    false
+   ],
+   [
+    "loadedmetadata",
+    true,
+    false
+   ],
+   [
+    "loadstart",
+    true,
+    false
+   ],
+   [
+    "lostpointercapture",
+    true,
+    false
+   ],
+   [
+    "mousedown",
+    true,
+    false
+   ],
+   [
+    "mousemove",
+    true,
+    false
+   ],
+   [
+    "mouseout",
+    true,
+    false
+   ],
+   [
+    "mouseover",
+    true,
+    false
+   ],
+   [
+    "mouseup",
+    true,
+    false
+   ],
+   [
+    "pause",
+    true,
+    false
+   ],
+   [
+    "play",
+    true,
+    false
+   ],
+   [
+    "playing",
+    true,
+    false
+   ],
+   [
+    "pointercancel",
+    true,
+    false
+   ],
+   [
+    "pointerdown",
+    true,
+    false
+   ],
+   [
+    "pointermove",
+    true,
+    false
+   ],
+   [
+    "pointerout",
+    true,
+    false
+   ],
+   [
+    "pointerover",
+    true,
+    false
+   ],
+   [
+    "pointerup",
+    true,
+    false
+   ],
+   [
+    "progress",
+    true,
+    false
+   ],
+   [
+    "ratechange",
+    true,
+    false
+   ],
+   [
+    "reset",
+    true,
+    false
+   ],
+   [
+    "resize",
+    true,
+    false
+   ],
+   [
+    "seeked",
+    true,
+    false
+   ],
+   [
+    "seeking",
+    true,
+    false
+   ],
+   [
+    "stalled",
+    true,
+    false
+   ],
+   [
+    "submit",
+    true,
+    false
+   ],
+   [
+    "suspend",
+    true,
+    false
+   ],
+   [
+    "timeupdate",
+    true,
+    false
+   ],
+   [
+    "touchcancel",
+    true,
+    false
+   ],
+   [
+    "touchend",
+    true,
+    false
+   ],
+   [
+    "touchstart",
+    true,
+    true
+   ],
+   [
+    "volumechange",
+    true,
+    false
+   ],
+   [
+    "scroll",
+    true,
+    false
+   ],
+   [
+    "toggle",
+    true,
+    false
+   ],
+   [
+    "touchmove",
+    true,
+    true
+   ],
+   [
+    "waiting",
+    true,
+    false
+   ],
+   [
+    "wheel",
+    true,
+    true
+   ],
+   [
+    "scrollend",
+    true,
+    false
+   ],
+   [
+    "animationend",
+    true,
+    false
+   ],
+   [
+    "animationiteration",
+    true,
+    false
+   ],
+   [
+    "animationstart",
+    true,
+    false
+   ],
+   [
+    "dblclick",
+    true,
+    false
+   ],
+   [
+    "focusin",
+    true,
+    false
+   ],
+   [
+    "focusout",
+    true,
+    false
+   ],
+   [
+    "transitionrun",
+    true,
+    false
+   ],
+   [
+    "transitionstart",
+    true,
+    false
+   ],
+   [
+    "transitioncancel",
+    true,
+    false
+   ],
+   [
+    "transitionend",
+    true,
+    false
+   ],
+   [
+    "change",
+    true,
+    false
+   ],
+   [
+    "textInput",
+    true,
+    false
+   ],
+   [
+    "DOMContentLoaded",
+    true,
+    false
+   ],
+   [
+    "input",
+    false,
+    false
+   ],
+   [
+    "compositionstart",
+    false,
+    false
+   ],
+   [
+    "compositionupdate",
+    false,
+    false
+   ],
+   [
+    "compositionend",
+    false,
+    false
+   ],
+   [
+    "drop",
+    false,
+    false
+   ],
+   [
+    "paste",
+    false,
+    false
+   ],
+   [
+    "keydown",
+    false,
+    false
+   ],
+   [
+    "keyup",
+    false,
+    false
+   ],
+   [
+    "keypress",
+    false,
+    false
+   ],
+   [
+    "auxclick",
+    false,
+    false
+   ],
+   [
+    "click",
+    false,
+    false
+   ],
+   [
+    "click",
+    false,
+    false
+   ],
+   [
+    "contextmenu",
+    false,
+    false
+   ],
+   [
+    "contextmenu",
+    false,
+    false
+   ],
+   [
+    "contextmenu",
+    false,
+    true
+   ],
+   [
+    "copy",
+    false,
+    false
+   ],
+   [
+    "cut",
+    false,
+    false
+   ],
+   [
+    "drag",
+    false,
+    false
+   ],
+   [
+    "dragend",
+    false,
+    false
+   ],
+   [
+    "dragenter",
+    false,
+    false
+   ],
+   [
+    "dragexit",
+    false,
+    false
+   ],
+   [
+    "dragleave",
+    false,
+    false
+   ],
+   [
+    "dragover",
+    false,
+    false
+   ],
+   [
+    "dragstart",
+    false,
+    false
+   ],
+   [
+    "gotpointercapture",
+    false,
+    false
+   ],
+   [
+    "lostpointercapture",
+    false,
+    false
+   ],
+   [
+    "mousedown",
+    false,
+    false
+   ],
+   [
+    "mousedown",
+    false,
+    false
+   ],
+   [
+    "mousedown",
+    false,
+    false
+   ],
+   [
+    "mousedown",
+    false,
+    false
+   ],
+   [
+    "mousedown",
+    false,
+    false
+   ],
+   [
+    "mousemove",
+    false,
+    false
+   ],
+   [
+    "mouseout",
+    false,
+    false
+   ],
+   [
+    "mouseover",
+    false,
+    false
+   ],
+   [
+    "mouseup",
+    false,
+    false
+   ],
+   [
+    "pointercancel",
+    false,
+    false
+   ],
+   [
+    "pointercancel",
+    false,
+    true
+   ],
+   [
+    "pointerdown",
+    false,
+    false
+   ],
+   [
+    "pointermove",
+    false,
+    false
+   ],
+   [
+    "pointermove",
+    false,
+    false
+   ],
+   [
+    "pointerout",
+    false,
+    false
+   ],
+   [
+    "pointerout",
+    false,
+    true
+   ],
+   [
+    "pointerover",
+    false,
+    false
+   ],
+   [
+    "pointerup",
+    false,
+    false
+   ],
+   [
+    "pointerup",
+    false,
+    true
+   ],
+   [
+    "reset",
+    false,
+    false
+   ],
+   [
+    "submit",
+    false,
+    false
+   ],
+   [
+    "touchcancel",
+    false,
+    false
+   ],
+   [
+    "touchcancel",
+    false,
+    true
+   ],
+   [
+    "touchend",
+    false,
+    false
+   ],
+   [
+    "touchend",
+    false,
+    true
+   ],
+   [
+    "touchstart",
+    false,
+    true
+   ],
+   [
+    "touchstart",
+    false,
+    false
+   ],
+   [
+    "touchmove",
+    false,
+    true
+   ],
+   [
+    "touchmove",
+    false,
+    false
+   ],
+   [
+    "wheel",
+    false,
+    true
+   ],
+   [
+    "animationend",
+    false,
+    false
+   ],
+   [
+    "animationiteration",
+    false,
+    false
+   ],
+   [
+    "animationstart",
+    false,
+    false
+   ],
+   [
+    "dblclick",
+    false,
+    false
+   ],
+   [
+    "focusin",
+    false,
+    false
+   ],
+   [
+    "focusout",
+    false,
+    false
+   ],
+   [
+    "transitionrun",
+    false,
+    false
+   ],
+   [
+    "transitionstart",
+    false,
+    false
+   ],
+   [
+    "transitioncancel",
+    false,
+    false
+   ],
+   [
+    "transitionend",
+    false,
+    false
+   ],
+   [
+    "change",
+    false,
+    false
+   ],
+   [
+    "textInput",
+    false,
+    false
+   ],
+   [
+    "growthbookpersist",
+    false,
+    false
+   ],
+   [
+    "growthbookrefresh",
+    false,
+    false
+   ],
+   [
+    "visibilitychange",
+    false,
+    false
+   ],
+   [
+    "growthbookdata",
+    false,
+    false
+   ],
+   [
+    "pointerleave",
+    false,
+    true
+   ]
+  ],
+  "document.querySelector(\"main\")": [],
+  "document.querySelector(\"main button\")": [
+   [
+    "click",
+    false,
+    false
+   ]
+  ],
+  "document.querySelector(\"main a\")": []
+ },
+ "assets": {
+  "https://vanheusenindia.abfrl.in/_next/static/css/2ef6f53bef3624cd.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "dab800f96dc7602d",
+   "text/css",
+   46916
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/f05eda750a152760.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "07fbc0b58b66b971",
+   "text/css",
+   76085
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/f231189abe9bc8ee.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "bca77854bfb5c4c5",
+   "text/css",
+   62276
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/1b4ae12cc1031914.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "b588597e9cdc80ef",
+   "text/css",
+   2528
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/626c5b835ca17bed.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "51233258bd485a1f",
+   "text/css",
+   19865
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/b1aca0b87bad88b9.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "b9dadf30da9ee003",
+   "text/css",
+   91172
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/b5f1f348d389086d.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "6ade429877050325",
+   "text/css",
+   20971
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/fd07ba22fa7040a5.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "a0b480262a4f3dfb",
+   "text/css",
+   23429
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/header_brand_logo_VH.png?auto=format": [
+   "45a396d052bfff18",
+   "image/webp",
+   1268
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/icon_sprite.png": [
+   "00c96fa5a743cab1",
+   "image/webp",
+   15024
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/sprite_logo_header_v5.png": [
+   "72a31f5ffc23f511",
+   "image/webp",
+   36774
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Regular.woff2": [
+   "cdfade595a4e7f24",
+   "binary/octet-stream",
+   17908
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Inter/Inter_Regular.woff2": [
+   "9ef8aee392f214b6",
+   "binary/octet-stream",
+   37716
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/381d197f43a614dc.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "a5fd3e6d3572b5c2",
+   "text/css",
+   37340
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Medium.woff2": [
+   "7a5b8a5b0df33b0f",
+   "binary/octet-stream",
+   17908
+  ],
+  "https://assets.vanheusenindia.com/fonts/superapp/Heebo/Heebo-Regular.woff2": [
+   "ab91985808d9b015",
+   "application/font-woff2",
+   40160
+  ],
+  "https://vanheusenindia.abfrl.in/wifiIcon/wifiProblemIcon.svg": [
+   "44d32b7786f1b58f",
+   "image/svg+xml",
+   535
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/arrowright.svg": [
+   "a97ab525a45c6ebd",
+   "image/svg+xml",
+   635
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/location-pin-v11.png?auto=format": [
+   "431e68f848ded139",
+   "image/png",
+   470
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/chevron_arrow_right.svg": [
+   "f301e3b1d2f69d95",
+   "image/svg+xml",
+   990
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/2062786b702412af.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "c6eb0f90e7032ef4",
+   "text/css",
+   73002
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/4fb251faef4dac7e.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "630a2346fcdb43ac",
+   "text/css",
+   1881
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/a90b29ee26fdd9f4.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "a978b2fa0c3b283c",
+   "text/css",
+   4986
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/95639563c4529ff6.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "8e77259066467bc2",
+   "text/css",
+   90909
+  ],
+  "https://vanheusenindia.abfrl.in/_next/static/css/ef07f1d414d7ee97.css?dpl=bbe2de7df6fb03ece3870e4c47593eaf96c64728": [
+   "5459dc508510e3a2",
+   "text/css",
+   28893
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/lookbook_shop_the_look_1795420344914.png?w=521&h=521&auto=format": [
+   "f46066ec5e16b2b3",
+   "image/webp",
+   21578
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/product/4/40242644-32750988.png?auto=format&w=487": [
+   "0db9629330721f7c",
+   "image/webp",
+   30226
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/v-hicon-share.svg": [
+   "a844a77a9c625052",
+   "image/svg+xml",
+   1220
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/lookbook_shop_the_look_1795422617443.png?w=521&h=521&auto=format": [
+   "5f76c3d2457f811c",
+   "image/webp",
+   16428
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/wishlist_icon_black.svg": [
+   "1aeba99ae5bca73c",
+   "image/svg+xml",
+   1007
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/product/4/40225603-32751023.png?auto=format&w=487": [
+   "50155d264362589e",
+   "image/webp",
+   30226
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/lookbook_shop_the_look_1795421680176.png?w=521&h=521&auto=format": [
+   "881f0db36a0fd520",
+   "image/webp",
+   13198
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/lookbook_shop_the_look_1795424797047.jpg?w=521&h=521&auto=format": [
+   "13051766bfa64a79",
+   "image/webp",
+   10880
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/product/4/40006255-20544613.jpg?auto=format&w=487": [
+   "bde511779688a623",
+   "image/webp",
+   39960
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/product/3/39989819-20788026.jpg?auto=format&w=487": [
+   "cb605ae32e3b7073",
+   "image/webp",
+   98560
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/product/3/39989818-20788035.jpg?auto=format&w=487": [
+   "ac912b5ac2460bdb",
+   "image/webp",
+   85710
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/product/4/40052706-21316996.jpg?auto=format&w=487": [
+   "849f62b6dedf2df4",
+   "image/webp",
+   17040
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/product/3/39989854-20142192.jpg?auto=format&w=487": [
+   "1e9dd784ed604c78",
+   "image/webp",
+   13992
+  ],
+  "https://imagescdn.vanheusenindia.com/img/app/product/4/40017401-20801159.jpg?auto=format&w=487": [
+   "c3b1b24824309e0c",
+   "image/webp",
+   123920
+  ],
+  "https://imagescdn.abfrl.in/img/app/brands/superapp/Icons/social_media_logo_1.svg": [
+   "c717bd7dfa19b692",
+   "image/svg+xml",
+   5397
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/footer_Footer_Top_Section_17738167615290.png?fmt=png8-alpha&w=90&h=90&auto=format": [
+   "7f057391a883caab",
+   "image/webp",
+   616
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/footer_Footer_Top_Section_17738167615312.png?fmt=png8-alpha&w=90&h=90&auto=format": [
+   "af818a4f505434e0",
+   "image/webp",
+   1432
+  ],
+  "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/footer_Footer_Top_Section_17738167615301.png?fmt=png8-alpha&w=90&h=90&auto=format": [
+   "27ddeabf7b3b9d66",
+   "image/webp",
+   762
+  ]
+ },
+ "net": [
+  [
+   "document",
+   200,
+   "https://vanheusenindia.abfrl.in/lookbook/view"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/f05eda750a152760.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/2ef6f53bef3624cd.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/f231189abe9bc8ee.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/1b4ae12cc1031914.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/31255-06110bad3a240d7d.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/626c5b835ca17bed.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/b1aca0b87bad88b9.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/957-73b538fd08cbd85a.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/b5f1f348d389086d.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/main-app-59ed80d20ea8aa03.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/8312-fc115144e7ceb78c.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/87702-8cd9344122c3a6a3.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/layout-8be7b3d822c6e08d.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/76849d38-7194b9227e1d1e4b.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/fd07ba22fa7040a5.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/webpack-885c261596e6a8a3.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/4bd1b696-bad92808725a934a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/36767-e3e537cd640bacd7.js"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/header_brand_logo_VH.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/icon_sprite.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/sprite_logo_header_v5.png"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Regular.woff2"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/error-7c4a4476eff8d722.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/81356-339f6f3f393dbac1.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/not-found-195c45b6efc5730a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/96920-abb0bc824b3cca68.js"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Inter/Inter_Regular.woff2"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/62636-27020df000016a68.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/36933-9d171c264ec8df9e.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/12495-6916cb040ffe3735.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/app/lookbook/view/page-94a73a227a9390b4.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/79728.9ea2dc8f2f8f20fe.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/67705.151198f91a625e48.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/15724-384df85926c9bf71.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/81551-041b488f15fc3798.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/46888.96f235b1e3bd510c.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/23782.cfc0b6b18b0321d0.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/59751.2430e1fddd30f9d2.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/64822-02c6edd95440d58a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/33077-76b86abac16cba4d.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/49050.3a48e6108d89b2a1.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/67272.b36b5dcf233c3646.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/12865.2e3497d44ccf12f6.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/74551-1d33587a27c2318e.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/42116.1316bb1bca97e8e1.js"
+  ],
+  [
+   "other",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/favicon/favicon_vh.ico"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/381d197f43a614dc.css"
+  ],
+  [
+   "fetch",
+   200,
+   "https://vanheusenindia.abfrl.in/lookbook/view"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/36519-c28f7fab4b7586a6.js"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/16634.1475288cabbf3324.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/30463.6f962ac44f6a0044.js"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Oswald/Oswald_Medium.woff2"
+  ],
+  [
+   "font",
+   200,
+   "https://assets.vanheusenindia.com/fonts/superapp/Heebo/Heebo-Regular.woff2"
+  ],
+  [
+   "image",
+   200,
+   "https://vanheusenindia.abfrl.in/wifiIcon/wifiProblemIcon.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/arrowright.svg"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "script",
+   200,
+   "https://script.crazyegg.com/pages/scripts/0107/1874.js"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/location-pin-v11.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/chevron_arrow_right.svg"
+  ],
+  [
+   "script",
+   200,
+   "https://cdn.jsdelivr.net/npm/@growthbook/growthbook/dist/bundles/auto.min.js"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "xhr",
+   200,
+   "https://script.crazyegg.com/pages/data-scripts/0107/1874/site/vanheusenindia.abfrl.in.json"
+  ],
+  [
+   "fetch",
+   200,
+   "https://cdn.growthbook.io/api/features/sdk-H5uL0yqvS3SinmMn"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "script",
+   200,
+   "https://script.crazyegg.com/pages/versioned/common-scripts/326541ce96b3560921b6ba9e39c733fd.js"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "xhr",
+   200,
+   "https://script.crazyegg.com/pages/data-scripts/0107/1874/sampling/vanheusenindia.abfrl.in.json"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/65774.7259f4b98984cc28.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/2062786b702412af.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/15966.86c99f6b79ec203e.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/4fb251faef4dac7e.css"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/38123.2f6f25ae08a6cc48.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/20391.ff57f7225be366a7.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/33328.8cab2b4f1922f12a.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/74494.aed7dedb7585976c.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/a90b29ee26fdd9f4.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/68713.3d02dafc601713a4.js"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/74166.50da46c3ffe50878.js"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/95639563c4529ff6.css"
+  ],
+  [
+   "stylesheet",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/css/ef07f1d414d7ee97.css"
+  ],
+  [
+   "script",
+   200,
+   "https://vanheusenindia.abfrl.in/_next/static/chunks/11849.88d614cbad1ec964.js"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/lookbook_shop_the_look_1795420344914.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/product/4/40242644-32750988.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/v-hicon-share.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/lookbook_shop_the_look_1795422617443.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/brands/superapp/Icons/wishlist_icon_black.svg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/product/4/40225603-32751023.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/lookbook_shop_the_look_1795421680176.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/lookbook_shop_the_look_1795424797047.jpg"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/product/4/40006255-20544613.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/product/3/39989819-20788026.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/product/3/39989818-20788035.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/product/4/40052706-21316996.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/product/3/39989854-20142192.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/img/app/product/4/40017401-20801159.jpg"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.abfrl.in/img/app/brands/superapp/Icons/social_media_logo_1.svg"
+  ],
+  [
+   "xhr",
+   200,
+   "https://vanheusenindia.abfrl.in/api/abfrl"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/footer_Footer_Top_Section_17738167615290.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/footer_Footer_Top_Section_17738167615312.png"
+  ],
+  [
+   "image",
+   200,
+   "https://imagescdn.vanheusenindia.com/uploads/micrositmedia/production/footer_Footer_Top_Section_17738167615301.png"
+  ]
+ ],
+ "errors": [],
+ "styleKeys": [
+  "30369551e62e202e",
+  "0d64baf6d239aea2",
+  "8a1e4ce0de5f4a6b",
+  "07a9fe74dd7b808d",
+  "bff69ab2ae0e5720",
+  "b7d1126178bb8f99",
+  "33cf5256fecbcd23",
+  "d97f1b6a303914b1",
+  "7b4321001197d5cb",
+  "ed4578e154a78312",
+  "697ae1d6d8c0eec4",
+  "e04d49551553a7bf",
+  "2e719b96ae525f15",
+  "7cf9b74de1bb1f23",
+  "8336377f91d0fc66",
+  "50bff51bb0bb5d5a",
+  "76a9d4536cc9c32c",
+  "b917ebdf0bee5e83"
+ ],
+ "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen",
+ "url": "https://vanheusenindia.abfrl.in/lookbook/view?uid=19023",
+ "widgets": [
+  {
+   "class": "swiper swiper-initialized swiper-horizontal swiper-backface-hidden",
+   "length": 4,
+   "config": {
+    "speed": 300,
+    "slidesPerView": 1,
+    "slidesPerGroup": 1,
+    "spaceBetween": 0,
+    "effect": "slide",
+    "loop": false,
+    "centeredSlides": false,
+    "rewind": false,
+    "direction": "horizontal",
+    "autoHeight": false
+   }
+  }
+ ],
+ "nodes": {
+  "main.application-wrapper.vanhuesen": {
+   "rect": [
+    0,
+    185,
+    375,
+    2491.953125
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "2491.95px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.": {
+   "rect": [
+    0,
+    185,
+    375,
+    2491.953125
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "2491.95px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.LookBookPage_popup_container__Y3zDq.LookBookPage_VH__AZXPM.LookBookPage_mobileView__rD7pl.MuiBox-root.mui-0": {
+   "rect": [
+    0,
+    185,
+    375,
+    2491.953125
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "1",
+   "width": "375px",
+   "height": "2491.95px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 0px 30px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgb(255, 255, 255)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper.swiper-initialized.swiper-horizontal.swiper-backface-hidden": {
+   "rect": [
+    0,
+    185,
+    375,
+    2461.953125
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "1",
+   "width": "375px",
+   "height": "2461.95px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-wrapper": {
+   "rect": [
+    0,
+    185,
+    375,
+    2461.953125
+   ],
+   "display": "flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "1",
+   "width": "375px",
+   "height": "2461.95px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.swiper-slide.swiper-slide-active": {
+   "rect": [
+    0,
+    185,
+    375,
+    2461.953125
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "2461.95px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-container.MuiGrid-spacing-xs-2.3.MuiGrid-spacing-md-7.7.mui-1li1h4z": {
+   "rect": [
+    -18.390625,
+    166.609375,
+    393.390625,
+    2480.34375
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "393.391px",
+   "height": "2480.34px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "-18.4px 0px 0px -18.4px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.MuiGrid-grid-md-6.LookBookPage_left_Image__TNTme.mui-iol86l": {
+   "rect": [
+    -18.390625,
+    166.609375,
+    393.390625,
+    397.390625
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "393.391px",
+   "height": "397.391px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "18.4px 0px 0px 18.4px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 100%",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "img.": {
+   "rect": [
+    0,
+    185,
+    375,
+    375
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "375px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto 521 / 521",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.MuiGrid-grid-md-6.false.mui-iol86l": {
+   "rect": [
+    -18.390625,
+    564,
+    393.390625,
+    2082.953125
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "393.391px",
+   "height": "2082.95px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "18.4px 0px 0px 18.4px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 100%",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-container.mui-1d3bbye": {
+   "rect": [
+    0,
+    582.390625,
+    375,
+    2064.5625
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "2064.56px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.LookBookPage_right_content__fzDMb.mui-15j76c0": {
+   "rect": [
+    20,
+    582.390625,
+    335,
+    95
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "95px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto",
+   "margin": "0px 20px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 100%",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.LookBookPage_lookbookContent__qsQD_": {
+   "rect": [
+    20,
+    582.390625,
+    335,
+    40
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "40px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "space-between",
+   "alignItems": "flow-start",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.LookBookPage_titleDescription__bpwvr": {
+   "rect": [
+    20,
+    582.390625,
+    189,
+    40
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "189px",
+   "height": "40px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.LookBookPage_titleAndShareFeature__LwSJS": {
+   "rect": [
+    20,
+    582.390625,
+    189,
+    40
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "189px",
+   "height": "40px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "p.MuiTypography-root.MuiTypography-body1.LookBookPage_title__wq0fk.mui-1hovvkq": {
+   "rect": [
+    20,
+    589.390625,
+    105.3125,
+    26
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "105.312px",
+   "height": "26px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "18px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.LookBookPage_shareFeature__s_mWR": {
+   "rect": [
+    125.3125,
+    582.390625,
+    83.6875,
+    40
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "83.6875px",
+   "height": "40px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.Share_shareContainer__ud71P.undefined.null.Share_lookBookPageStyle__lXVoI": {
+   "rect": [
+    125.3125,
+    582.390625,
+    40,
+    40
+   ],
+   "display": "flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "40px",
+   "height": "40px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "end",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.Share_shareIcon__Wzxva": {
+   "rect": [
+    125.3125,
+    580.390625,
+    40,
+    40
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "-2px",
+   "zIndex": "auto",
+   "width": "40px",
+   "height": "40px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "img.Share_shareIconImg__gfoYT": {
+   "rect": [
+    125.3125,
+    580.390625,
+    40,
+    40
+   ],
+   "display": "inline",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "2",
+   "width": "40px",
+   "height": "40px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto 50 / 50",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "p.MuiTypography-root.MuiTypography-body1.LookBookPage_shareText__L5vji.mui-1hovvkq": {
+   "rect": [
+    165.3125,
+    592.390625,
+    43.6875,
+    20
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "43.6875px",
+   "height": "20px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.LookBookPage_pagination__IEB2f": {
+   "rect": [
+    290.671875,
+    584.390625,
+    64.328125,
+    20
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "64.3281px",
+   "height": "20px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "2px 0px 0px 10px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-button-prev.swiper-button-disabled": {
+   "rect": [
+    290.671875,
+    584.390625,
+    20,
+    20
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "50%",
+   "zIndex": "10",
+   "width": "20px",
+   "height": "20px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-pagination": {
+   "rect": [
+    310.671875,
+    586.390625,
+    24.328125,
+    16
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "4px",
+   "zIndex": "auto",
+   "width": "24.3281px",
+   "height": "16px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 0px 1px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.swiper-pagination-current.MuiBox-root.mui-0": {
+   "rect": [
+    310.671875,
+    586.390625,
+    5.578125,
+    15
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.swiper-pagination-total.MuiBox-root.mui-0": {
+   "rect": [
+    327.28125,
+    586.390625,
+    7.71875,
+    15
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.swiper-button-next": {
+   "rect": [
+    335,
+    584.390625,
+    20,
+    20
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "50%",
+   "zIndex": "10",
+   "width": "20px",
+   "height": "20px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "button.MuiButtonBase-root.MuiButton-root.MuiButton-outlined.MuiButton-outlinedSecondaryblack.MuiButton-sizeMedium.MuiButton-outlinedSizeMedium.MuiButton-colorSecondaryblack.MuiButton-fullWidth.LookBookPage_wishlist_btn__UQihX.mui-1d24i1r": {
+   "rect": [
+    20,
+    622.390625,
+    335,
+    35
+   ],
+   "display": "inline-flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "35px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 20px",
+   "padding": "7px 20px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "500",
+   "lineHeight": "21px",
+   "letterSpacing": "0.43px",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(255, 255, 255)",
+   "border": "1px solid rgb(22, 22, 24)",
+   "borderRadius": "4px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.25s cubic-bezier(0.4, 0, 0.2, 1)",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-grid-xs-6.LookBookPage_productcard__KSLrj.LookBookPage_odd__45x4o.mui-51t0hs": {
+   "rect": [
+    0,
+    677.390625,
+    187.5,
+    419.390625
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "187.5px",
+   "height": "419.391px",
+   "maxWidth": "50%",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 2px 0px 0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 50%",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productCardWrapper__Bi_1m.ProductCard_VH__sfnyf.undefined.null": {
+   "rect": [
+    0,
+    677.390625,
+    185.5,
+    379.390625
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "185.5px",
+   "height": "379.391px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "a.": {
+   "rect": [
+    0,
+    677.390625,
+    185.5,
+    379.390625
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productCard__yB6kN.productCard.ProductCard_VH__sfnyf.undefined": {
+   "rect": [
+    0,
+    677.390625,
+    185.5,
+    379.390625
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "185.5px",
+   "height": "379.391px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 5px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_imageContainer__tTmN6": {
+   "rect": [
+    5,
+    677.390625,
+    175.5,
+    263.25
+   ],
+   "display": "flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "175.5px",
+   "height": "263.25px",
+   "maxWidth": "none",
+   "aspectRatio": "2 / 3",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgb(255, 255, 255)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_wishlistContainer__qvRm0": {
+   "rect": [
+    140.5,
+    677.390625,
+    40,
+    40
+   ],
+   "display": "block",
+   "position": "absolute",
+   "top": "0px",
+   "zIndex": "2",
+   "width": "40px",
+   "height": "40px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_imageCarouselContainer__WFydw": {
+   "rect": [
+    5,
+    677.390625,
+    175.5,
+    263.25
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "175.5px",
+   "height": "263.25px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_imageWrapper__l_1dP.ProductCard_VH__sfnyf": {
+   "rect": [
+    5,
+    677.390625,
+    175.5,
+    263.25
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "175.5px",
+   "height": "263.25px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_imgAspectContainer__CzUZd.ProductCard_VH__sfnyf": {
+   "rect": [
+    5,
+    677.390625,
+    175.5,
+    263.25
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "175.5px",
+   "height": "263.25px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 0px 263.25px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "img.ProductCard_productImage__9eAey": {
+   "rect": [
+    5,
+    677.390625,
+    178.5,
+    267.5625
+   ],
+   "display": "block",
+   "position": "absolute",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "178.5px",
+   "height": "267.562px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto 487 / 731",
+   "margin": "0px -3px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productInfo__b7bHJ.productInfo": {
+   "rect": [
+    5,
+    940.640625,
+    175.5,
+    116.140625
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "175.5px",
+   "height": "116.141px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 40px",
+   "padding": "10px 0px 20px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_title__1OCu6.title": {
+   "rect": [
+    5,
+    950.640625,
+    175.5,
+    17
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "175.5px",
+   "height": "17px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "0.5px",
+   "color": "rgb(136, 136, 136)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(136, 136, 136)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_description__saIH8.description": {
+   "rect": [
+    5,
+    970.640625,
+    157.9375,
+    36.09375
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "157.938px",
+   "height": "36.0938px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "3px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "14px",
+   "fontWeight": "400",
+   "lineHeight": "18.06px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productPrice__EobQm.productPrice": {
+   "rect": [
+    5,
+    1018.734375,
+    175.5,
+    18.046875
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "175.5px",
+   "height": "18.0469px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "12px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "baseline",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "14px",
+   "fontWeight": "600",
+   "lineHeight": "18.06px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.actual-price": {
+   "rect": [
+    44.234375,
+    1020.734375,
+    33.4375,
+    15.46875
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "33.4375px",
+   "height": "15.4688px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "500",
+   "lineHeight": "15.48px",
+   "letterSpacing": "normal",
+   "color": "rgb(188, 188, 188)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(188, 188, 188)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "i.rupee_symbol": {
+   "rect": [
+    44.234375,
+    1019.734375,
+    8.921875,
+    17
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "500",
+   "lineHeight": "15.48px",
+   "letterSpacing": "normal",
+   "color": "rgb(188, 188, 188)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(188, 188, 188)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "i.": {
+   "rect": [
+    44.234375,
+    1019.734375,
+    8.921875,
+    17
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "500",
+   "lineHeight": "15.48px",
+   "letterSpacing": "normal",
+   "color": "rgb(188, 188, 188)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(188, 188, 188)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.": {
+   "rect": [
+    53.15625,
+    1019.734375,
+    24.515625,
+    17
+   ],
+   "display": "inline",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "auto",
+   "height": "auto",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "500",
+   "lineHeight": "15.48px",
+   "letterSpacing": "normal",
+   "color": "rgb(188, 188, 188)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(188, 188, 188)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.price": {
+   "rect": [
+    5,
+    1018.734375,
+    34.234375,
+    18.046875
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "34.2344px",
+   "height": "18.0469px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 5px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "14px",
+   "fontWeight": "700",
+   "lineHeight": "18.06px",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.discount": {
+   "rect": [
+    85.671875,
+    1020.734375,
+    41.609375,
+    15.46875
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "41.6094px",
+   "height": "15.4688px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 0px 0px 8px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "500",
+   "lineHeight": "15.48px",
+   "letterSpacing": "normal",
+   "color": "rgb(181, 18, 18)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(181, 18, 18)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-grid-xs-6.LookBookPage_productcard__KSLrj.LookBookPage_even__Z3fiV.mui-51t0hs": {
+   "rect": [
+    187.5,
+    677.390625,
+    187.5,
+    419.390625
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "187.5px",
+   "height": "419.391px",
+   "maxWidth": "50%",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px 0px 0px 2px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 50%",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.MuiGrid-root.MuiGrid-grid-xs-12.LookBookPage_right_content__fzDMb.mui-1kdfnvg": {
+   "rect": [
+    20,
+    1096.78125,
+    335,
+    26
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "26px",
+   "maxWidth": "100%",
+   "aspectRatio": "auto",
+   "margin": "0px 20px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 100%",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "p.MuiTypography-root.MuiTypography-body1.LookBookPage_title__wq0fk.false.mui-1hovvkq": {
+   "rect": [
+    20,
+    1096.78125,
+    335,
+    26
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "26px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "18px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(0, 0, 0)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_colorWrapper___wmxz.colorWrapper": {
+   "rect": [
+    5,
+    1482.171875,
+    175.5,
+    53
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "175.5px",
+   "height": "53px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "space-between",
+   "alignItems": "baseline",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productColorInfo__r60lD.productColorInfo": {
+   "rect": [
+    5,
+    1497.171875,
+    34.078125,
+    38
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "34.0781px",
+   "height": "38px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "15px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "flow-start",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_colorOptions__V_cZp": {
+   "rect": [
+    5,
+    1497.171875,
+    34.078125,
+    15
+   ],
+   "display": "flex",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "34.0781px",
+   "height": "15px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "0px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_colorContainer__rOmmK.ProductCard_activeColor__6UxIi": {
+   "rect": [
+    5,
+    1497.171875,
+    15,
+    15
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "15px",
+   "height": "15px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px 14px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "0px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "1px solid rgb(136, 136, 136)",
+   "borderRadius": "50%",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_colordiv__oO3Ly": {
+   "rect": [
+    6,
+    1498.171875,
+    13,
+    0
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "13px",
+   "height": "0px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "0px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "span.ProductCard_colorOption__rFvzQ.undefined": {
+   "rect": [
+    7,
+    1499.171875,
+    11,
+    11
+   ],
+   "display": "block",
+   "position": "absolute",
+   "top": "6.5px",
+   "zIndex": "auto",
+   "width": "11px",
+   "height": "11px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "0px",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgb(106, 62, 47)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "50%",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, -5.5, -5.5)",
+   "transition": "all",
+   "animation": "none"
+  },
+  "div.ProductCard_productColorText__Slosp": {
+   "rect": [
+    5,
+    1517.171875,
+    34.078125,
+    18
+   ],
+   "display": "block",
+   "position": "static",
+   "top": "auto",
+   "zIndex": "auto",
+   "width": "34.0781px",
+   "height": "18px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "5px 0px 0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "400",
+   "lineHeight": "18px",
+   "letterSpacing": "normal",
+   "color": "rgb(136, 136, 136)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgb(136, 136, 136)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "all",
+   "animation": "none"
+  },
+  "button.MuiButtonBase-root.MuiButton-root.MuiButton-outlined.MuiButton-outlinedSecondaryblack.MuiButton-sizeMedium.MuiButton-outlinedSizeMedium.MuiButton-colorSecondaryblack.LookBookPage_viewmore_btn__0hQCj.mui-i5cnbh": {
+   "rect": [
+    20,
+    2559.953125,
+    335,
+    40
+   ],
+   "display": "flex",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "335px",
+   "height": "40px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "20px 20px 47px",
+   "padding": "7px 20px",
+   "gap": "normal",
+   "justifyContent": "center",
+   "alignItems": "center",
+   "flex": "0 1 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "center",
+   "fontFamily": "Oswald",
+   "fontSize": "12px",
+   "fontWeight": "500",
+   "lineHeight": "21px",
+   "letterSpacing": "0.43px",
+   "color": "rgb(0, 0, 0)",
+   "backgroundColor": "rgb(255, 255, 255)",
+   "border": "1px solid rgb(22, 22, 24)",
+   "borderRadius": "4px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "none",
+   "transition": "background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.25s cubic-bezier(0.4, 0, 0.2, 1)",
+   "animation": "none"
+  },
+  "div.swiper-slide.swiper-slide-next": {
+   "rect": [
+    375,
+    185,
+    375,
+    379
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "379px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  },
+  "div.swiper-slide": {
+   "rect": [
+    750,
+    185,
+    375,
+    379
+   ],
+   "display": "block",
+   "position": "relative",
+   "top": "0px",
+   "zIndex": "auto",
+   "width": "375px",
+   "height": "379px",
+   "maxWidth": "none",
+   "aspectRatio": "auto",
+   "margin": "0px",
+   "padding": "0px",
+   "gap": "normal",
+   "justifyContent": "normal",
+   "alignItems": "normal",
+   "flex": "0 0 auto",
+   "gridTemplateColumns": "none",
+   "textAlign": "start",
+   "fontFamily": "inter",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "normal",
+   "letterSpacing": "normal",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "border": "0px none rgba(0, 0, 0, 0.87)",
+   "borderRadius": "0px",
+   "boxShadow": "none",
+   "objectFit": "fill",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "transition": "transform",
+   "animation": "none"
+  }
+ },
+ "nav": [
+  [
+   "Casual TrousersWomen Grey Solid Formal Trousers₹ 3499₹ 171451% OFF",
+   "https://vanheusenindia.abfrl.in/p/women-grey-solid-casual-genericfit-trousers-40225603.html?source=lookbook"
+  ],
+  [
+   "Casual BlazersWomen Grey Solid Blazer₹ 5999₹ 293951% OFF",
+   "https://vanheusenindia.abfrl.in/p/women-grey-textured-blazer-40242644.html?source=lookbook"
+  ],
+  [
+   "Casual TrousersWomen Brown Solid Casual Trousers₹ 2999₹ 146951% OFFBrown",
+   "https://vanheusenindia.abfrl.in/p/women-brown-solid-casual-genericfit-trousers-40006255.html?source=lookbook"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/women-brown-solid-casual-genericfit-trousers-40006255.html?source=lookbook"
+  ],
+  [
+   "Casual TrousersWomen Black Solid Casual Trousers₹ 3897₹ 190951% OFFBlack",
+   "https://vanheusenindia.abfrl.in/p/women-black-solid-casual-genericfit-trousers-39989819.html?source=lookbook"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/women-black-solid-casual-genericfit-trousers-39989819.html?source=lookbook"
+  ],
+  [
+   "Casual TrousersWomen Beige Solid Casual Trousers₹ 2999₹ 146951% OFFBeige",
+   "https://vanheusenindia.abfrl.in/p/women-beige-solid-casual-genericfit-trousers-40052706.html?source=lookbook"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/women-beige-solid-casual-genericfit-trousers-40052706.html?source=lookbook"
+  ],
+  [
+   "Casual TrousersWomen Beige Solid Casual Trousers₹ 3897₹ 190951% OFFBeige",
+   "https://vanheusenindia.abfrl.in/p/women-beige-solid-casual-genericfit-trousers-39989818.html?source=lookbook"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/women-beige-solid-casual-genericfit-trousers-39989818.html?source=lookbook"
+  ],
+  [
+   "Casual TrousersWomen Black Solid Casual Trousers₹ 2699₹ 132251% OFFBlack",
+   "https://vanheusenindia.abfrl.in/p/women-black-solid-casual-genericfit-trousers-39989854.html?source=lookbook"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/women-black-solid-casual-genericfit-trousers-39989854.html?source=lookbook"
+  ],
+  [
+   "Casual TrousersWomen Black Solid Casual Trousers₹ 4213₹ 206451% OFFBlack",
+   "https://vanheusenindia.abfrl.in/p/women-black-solid-casual-genericfit-trousers-40017401.html?source=lookbook"
+  ],
+  [
+   "",
+   "https://vanheusenindia.abfrl.in/p/women-black-solid-casual-genericfit-trousers-40017401.html?source=lookbook"
+  ]
+ ],
+ "intro": "POWER IN GREY\n\nShare\n\n1 / 4\nWISHLIST THE LOOK\nCASUAL TROUSERS\nWomen Grey Solid Formal Trousers\n₹ 3499\n₹ 1714\n51% OFF\nCASUAL BLAZERS\nWomen Grey Solid Blazer\n₹ 5999\n₹ 2939\n51% OFF\n\nSIMILAR PRODUCTS\n\nCASUAL TROUSERS\nWomen Brown Solid Casual Trousers\n₹ 2",
+ "images": 28,
+ "scrollHeight": 2492
+}

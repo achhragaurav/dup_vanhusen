@@ -1,0 +1,520 @@
+{
+  "0": {
+    "path": "/",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.187
+  },
+  "1": {
+    "path": "/c/allproducts?page=1&orderby=popular&orderway=asc&fp[]=Category__fq%3ABras%7CCategory__fq%3ABriefs%7CCategory__fq%3ACamisoles%7CCategory__fq%3ABoxers%7CDiscount__fq%3A30-40",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 1.507
+  },
+  "2": {
+    "path": "/faq",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 1.892
+  },
+  "3": {
+    "path": "/contactus",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "4": {
+    "path": "/wishlist",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": ""
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.625
+  },
+  "5": {
+    "path": "/storelocator/details?id=21591",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.92
+  },
+  "6": {
+    "path": "/c/men-formal-shirts",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Upto 30% to 50% OFF on Mens Formal Shirts in India | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Buy Men's Formal Shirts Online - Van Heusen"
+    },
+    "percent": 0.931
+  },
+  "7": {
+    "path": "/p/men-charcoal-slim-fit-solid-full-sleeves-formal-shirt-40586334.html",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]",
+        "￟ is not defined"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Buy Men Charcoal Slim Fit Solid Full Sleeves Formal Shirt Online - 40586334 | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men Charcoal Slim Fit Solid Full Sleeves Formal Shirt | Van Heusen"
+    },
+    "percent": 0.873
+  },
+  "8": {
+    "path": "/c/men-jeans",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Buy Men's Jeans Online - Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Buy Men's Jeans Online - Van Heusen"
+    },
+    "percent": 0.784
+  },
+  "9": {
+    "path": "/c/search?search_query=shirt",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]",
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 1.244
+  },
+  "10": {
+    "path": "/lookbook",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.506
+  },
+  "11": {
+    "path": "/storelocator",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "12": {
+    "path": "/faqdetail",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.52
+  },
+  "13": {
+    "path": "/sale/suit-style-guide",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "14": {
+    "path": "/blog",
+    "source": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women Fashion Blog | Outfits & Styling Ideas - Van Heusen Blogs"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 4.381
+  },
+  "15": {
+    "path": "/sale/suit-store",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "16": {
+    "path": "/shipping-policy",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "17": {
+    "path": "/returns-cancel-policy",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "18": {
+    "path": "/sale/handbags",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "19": {
+    "path": "/terms-and-conditions/refer-earn",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "20": {
+    "path": "/terms-and-conditions-for-membership-program",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "21": {
+    "path": "/lookbook/view?uid=19023",
+    "source": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 2.934
+  },
+  "22": {
+    "path": "/cart",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": ""
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.649
+  },
+  "23": {
+    "path": "/checkout",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": ""
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0.351
+  },
+  "24": {
+    "path": "/privacy-policy",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 0
+  },
+  "25": {
+    "path": "/bulkorder",
+    "source": {
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]"
+      ],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "local": {
+      "status": 200,
+      "errors": [],
+      "broken": [],
+      "width": 375,
+      "title": "Men & Women's Online Shopping Store - Clothing, Accessories & Footwear Online | Van Heusen"
+    },
+    "percent": 64.75
+  }
+}

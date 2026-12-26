@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Van Heusen India · Homepage review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9e8e6;color:#171716;font:14px/1.45 Arial,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#171716;color:white;padding:14px 3vw;display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+h1{margin:0;font:600 17px/1.35 Arial,sans-serif;margin-right:auto}button,select{color:inherit;border:1px solid #666;background:#252525;font:inherit;padding:7px 10px}
+button{cursor:pointer}button[aria-pressed=true]{background:#f7e8d5;color:#181512}
+section{background:#fff;border-bottom:1px solid #d3d2d0;padding:14px 3vw}p{margin:3px 0}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:10px 2vw 40px;gap:14px}
+main.single{grid-template-columns:minmax(0,1fr)}figure{margin:0;min-width:0}figcaption{font-weight:bold;margin:8px 0;text-align:center}
+img{display:block;margin:auto;width:100%;max-width:var(--w);background:white;border:1px solid #ddd}summary{cursor:pointer}
+a{color:#673920}
+</style>
+</head>
+<body>
+<header>
+<h1>Van Heusen India · Homepage review</h1>
+<select aria-label="Viewport" id="width"><option>1440</option><option>1024</option><option>768</option><option>375</option></select>
+<nav><button aria-pressed="true">Side by side</button> <button aria-pressed="false">Difference</button> <button aria-pressed="false">Local</button> <button aria-pressed="false">Reference</button></nav>
+</header>
+<section>
+<p id="measurements"></p>
+<details><summary>How to read these comparisons</summary>
+<p>Both pages were captured in Chrome with the first-visit dialog dismissed. The hero uses the first hydrated slide. Continuous animations were paused at four seconds. The reference was captured on 25 December 2026.</p>
+<p>Red marks pixels outside a Pixelmatch threshold of 0.1. Antialiasing is excluded. The percentage measures image differences and does not establish feature completeness or a maximum offset in pixels.</p>
+<p><a href="verification/home.json">Homepage results</a> · <a href="verification/flows.json">Interaction results</a> · <a href="verification/routes.json">Route samples</a> · <a href="routes.md">Route inventory</a></p></details>
+</section>
+<main></main>
+<script>
+const stats={"375":"1.001","768":"0.468","1024":"0.305","1440":"0.282"};
+let mode=0;
+const buttons=[...document.querySelectorAll('button')];
+const select=document.querySelector('select');
+const main=document.querySelector('main');
+function show(){
+ const w=select.value;
+ const files=['full-'+w+'.png','verification/'+w+'-home-full.png','verification/'+w+'-home-diff.png'];
+ const labels=['Live reference','Next.js replica','Pixel differences'];
+ document.querySelector('#measurements').textContent=w+' px viewport · '+stats[w]+'% differing pixels · 0 px page-height difference · 0 measured layout shift';
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode));
+ main.classList.toggle('single',mode!==0);
+ main.style.setProperty('--w',w+'px');
+ main.replaceChildren();
+ for(const i of [[0,1],[2],[1],[0]][mode]){
+   const fig=document.createElement('figure'),cap=document.createElement('figcaption'),im=new Image();
+   cap.textContent=im.alt=labels[i];im.src=files[i];fig.append(cap,im);main.append(fig);
+ }
+}
+buttons.forEach((b,i)=>b.onclick=()=>{mode=i;show()});
+select.onchange=()=>{show();window.scrollTo(0,0)};
+show();
+</script>
+</body>
+</html>

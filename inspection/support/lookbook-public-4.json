@@ -1,0 +1,1564 @@
+{
+ "success": true,
+ "msg": "",
+ "results": {
+  "collections": [
+   {
+    "CategoryID": 19023,
+    "doc_count": 2,
+    "key": "Power in grey"
+   },
+   {
+    "CategoryID": 19024,
+    "doc_count": 2,
+    "key": "the executive code"
+   },
+   {
+    "CategoryID": 19025,
+    "doc_count": 2,
+    "key": "Suits that mean business"
+   },
+   {
+    "CategoryID": 19217,
+    "doc_count": 1,
+    "key": "Simply Structured"
+   }
+  ],
+  "categoryResults": [
+   {
+    "body": {
+     "took": 4,
+     "timed_out": false,
+     "_shards": {
+      "total": 3,
+      "successful": 3,
+      "skipped": 0,
+      "failed": 0
+     },
+     "hits": {
+      "total": {
+       "value": 3,
+       "relation": "eq"
+      },
+      "max_score": 2.130122,
+      "hits": [
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "79108ec00175de0e9be18d5dd82e7be3",
+        "_score": 2.130122,
+        "_source": {
+         "referenceKey": "NLMTFYDDKTB3653MHYZW",
+         "name": "Power in grey",
+         "displayName": "",
+         "categoryId": 19023,
+         "realURL": "/c/power-in-grey?source=menu&page=1",
+         "siteLinkRewrite": "/c/power-in-grey",
+         "linkRewrite": "power-in-grey",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "desktop",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4640,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1265,
+         "menuL1LinkId": 4640,
+         "menuL2LinkId": 97378,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19023,
+           "name": "Power in grey",
+           "linkRewrite": "power-in-grey",
+           "fulLink": "c/power-in-grey"
+          }
+         ]
+        }
+       },
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "e2fc83bf8561e7038af623eae194866c",
+        "_score": 2.130122,
+        "_source": {
+         "referenceKey": "PVKDV27SSU3JI5IVWQ0G",
+         "name": "Power in grey",
+         "displayName": "",
+         "categoryId": 19023,
+         "realURL": "/c/power-in-grey?source=menu&page=1",
+         "siteLinkRewrite": "/c/power-in-grey",
+         "linkRewrite": "power-in-grey",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "app",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4642,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1267,
+         "menuL1LinkId": 4642,
+         "menuL2LinkId": 97380,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19023,
+           "name": "Power in grey",
+           "linkRewrite": "power-in-grey",
+           "fulLink": "c/power-in-grey"
+          }
+         ]
+        }
+       },
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "16658b3e42b3036624b5d3965ff4e283",
+        "_score": 2.130122,
+        "_source": {
+         "referenceKey": "IO6IFSDR2UAN3G9NI1HA",
+         "name": "Power in grey",
+         "displayName": "",
+         "categoryId": 19023,
+         "realURL": "/c/power-in-grey?source=menu&page=1",
+         "siteLinkRewrite": "/c/power-in-grey",
+         "linkRewrite": "power-in-grey",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "mobile",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4641,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1266,
+         "menuL1LinkId": 4641,
+         "menuL2LinkId": 97379,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19023,
+           "name": "Power in grey",
+           "linkRewrite": "power-in-grey",
+           "fulLink": "c/power-in-grey"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "body": {
+     "took": 6,
+     "timed_out": false,
+     "_shards": {
+      "total": 3,
+      "successful": 3,
+      "skipped": 0,
+      "failed": 0
+     },
+     "hits": {
+      "total": {
+       "value": 3,
+       "relation": "eq"
+      },
+      "max_score": 2.1284304,
+      "hits": [
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "a9413f876ebd0558770cb8d7e2c9a424",
+        "_score": 2.1284304,
+        "_source": {
+         "referenceKey": "X1GCWTHZCW6Z6GOIQ5ZN",
+         "name": "Suits that mean business",
+         "displayName": "",
+         "categoryId": 19025,
+         "realURL": "/c/suits-that-mean-business?source=menu&page=1",
+         "siteLinkRewrite": "/c/suits-that-mean-business",
+         "linkRewrite": "suits-that-mean-business",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "mobile",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4641,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1266,
+         "menuL1LinkId": 4641,
+         "menuL2LinkId": 97385,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19025,
+           "name": "Suits that mean business",
+           "linkRewrite": "suits-that-mean-business",
+           "fulLink": "c/suits-that-mean-business"
+          }
+         ]
+        }
+       },
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "0bb01c6c1e060a143097a2abe129d49c",
+        "_score": 2.1284304,
+        "_source": {
+         "referenceKey": "T9JU6A7MPN8D5IB8FU61",
+         "name": "Suits that mean business",
+         "displayName": "",
+         "categoryId": 19025,
+         "realURL": "/c/suits-that-mean-business?source=menu&page=1",
+         "siteLinkRewrite": "/c/suits-that-mean-business",
+         "linkRewrite": "suits-that-mean-business",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "app",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4642,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1267,
+         "menuL1LinkId": 4642,
+         "menuL2LinkId": 97386,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19025,
+           "name": "Suits that mean business",
+           "linkRewrite": "suits-that-mean-business",
+           "fulLink": "c/suits-that-mean-business"
+          }
+         ]
+        }
+       },
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "c5787e3db36ef22a736f8f3c691e640d",
+        "_score": 2.1276028,
+        "_source": {
+         "referenceKey": "U9G3F32N5MKC9PZ0KH44",
+         "name": "Suits that mean business",
+         "displayName": "",
+         "categoryId": 19025,
+         "realURL": "/c/suits-that-mean-business?source=menu&page=1",
+         "siteLinkRewrite": "/c/suits-that-mean-business",
+         "linkRewrite": "suits-that-mean-business",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "desktop",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4640,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1265,
+         "menuL1LinkId": 4640,
+         "menuL2LinkId": 97384,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19025,
+           "name": "Suits that mean business",
+           "linkRewrite": "suits-that-mean-business",
+           "fulLink": "c/suits-that-mean-business"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "body": {
+     "took": 2,
+     "timed_out": false,
+     "_shards": {
+      "total": 3,
+      "successful": 3,
+      "skipped": 0,
+      "failed": 0
+     },
+     "hits": {
+      "total": {
+       "value": 3,
+       "relation": "eq"
+      },
+      "max_score": 2.127685,
+      "hits": [
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "a4d9ffc2af7538de2629970ad76adec8",
+        "_score": 2.127685,
+        "_source": {
+         "referenceKey": "RQSYHVHCEJNRLR9R1HJZ",
+         "name": "the executive code",
+         "displayName": "",
+         "categoryId": 19024,
+         "realURL": "/c/the-executive-code?source=menu&page=1",
+         "siteLinkRewrite": "/c/the-executive-code",
+         "linkRewrite": "the-executive-code",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "mobile",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4641,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1266,
+         "menuL1LinkId": 4641,
+         "menuL2LinkId": 97382,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19024,
+           "name": "the executive code",
+           "linkRewrite": "the-executive-code",
+           "fulLink": "c/the-executive-code"
+          }
+         ]
+        }
+       },
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "23c106cc064493a18f85ae3032985ef8",
+        "_score": 2.1276028,
+        "_source": {
+         "referenceKey": "QZW8N1EXU8YUYJFBGK1R",
+         "name": "the executive code",
+         "displayName": "",
+         "categoryId": 19024,
+         "realURL": "/c/the-executive-code?source=menu&page=1",
+         "siteLinkRewrite": "/c/the-executive-code",
+         "linkRewrite": "the-executive-code",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "app",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4642,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1267,
+         "menuL1LinkId": 4642,
+         "menuL2LinkId": 97383,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19024,
+           "name": "the executive code",
+           "linkRewrite": "the-executive-code",
+           "fulLink": "c/the-executive-code"
+          }
+         ]
+        }
+       },
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "7eb4d659771f954a26089ca1175ddec4",
+        "_score": 2.1276028,
+        "_source": {
+         "referenceKey": "RYWR73391WS55AKH2DQ9",
+         "name": "the executive code",
+         "displayName": "",
+         "categoryId": 19024,
+         "realURL": "/c/the-executive-code?source=menu&page=1",
+         "siteLinkRewrite": "/c/the-executive-code",
+         "linkRewrite": "the-executive-code",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "desktop",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4640,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1265,
+         "menuL1LinkId": 4640,
+         "menuL2LinkId": 97381,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19024,
+           "name": "the executive code",
+           "linkRewrite": "the-executive-code",
+           "fulLink": "c/the-executive-code"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "body": {
+     "took": 5,
+     "timed_out": false,
+     "_shards": {
+      "total": 3,
+      "successful": 3,
+      "skipped": 0,
+      "failed": 0
+     },
+     "hits": {
+      "total": {
+       "value": 3,
+       "relation": "eq"
+      },
+      "max_score": 2.1284304,
+      "hits": [
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "35a92a83665edc432e835793c1bd19f6",
+        "_score": 2.1284304,
+        "_source": {
+         "referenceKey": "WU1LZ40IL017X1AVEZHW",
+         "name": "Simply Structured",
+         "displayName": "",
+         "categoryId": 19217,
+         "realURL": "/c/simply-structured?source=menu&page=1",
+         "siteLinkRewrite": "/c/simply-structured",
+         "linkRewrite": "simply-structured",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "app",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4642,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1267,
+         "menuL1LinkId": 4642,
+         "menuL2LinkId": 98500,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19217,
+           "name": "Simply Structured",
+           "linkRewrite": "simply-structured",
+           "fulLink": "c/simply-structured"
+          }
+         ]
+        }
+       },
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "d69eb5ba06d1beb5475d22fbd9a7c588",
+        "_score": 2.1284304,
+        "_source": {
+         "referenceKey": "DO02LEFM2C7C8HPDNBB9",
+         "name": "Simply Structured",
+         "displayName": "",
+         "categoryId": 19217,
+         "realURL": "/c/simply-structured?source=menu&page=1",
+         "siteLinkRewrite": "/c/simply-structured",
+         "linkRewrite": "simply-structured",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "mobile",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4641,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1266,
+         "menuL1LinkId": 4641,
+         "menuL2LinkId": 98499,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19217,
+           "name": "Simply Structured",
+           "linkRewrite": "simply-structured",
+           "fulLink": "c/simply-structured"
+          }
+         ]
+        }
+       },
+       {
+        "_index": "flyte_productioin_category_menu_v1",
+        "_id": "3ffa90723e4dab608487200d6c208e72",
+        "_score": 2.1276028,
+        "_source": {
+         "referenceKey": "CIAF0CNOXE9CEJ7V5XY7",
+         "name": "Simply Structured",
+         "displayName": "",
+         "categoryId": 19217,
+         "realURL": "/c/simply-structured?source=menu&page=1",
+         "siteLinkRewrite": "/c/simply-structured",
+         "linkRewrite": "simply-structured",
+         "position": 0,
+         "metaTitle": "",
+         "metaDescription": "",
+         "metaKeywords": "",
+         "description": "",
+         "target": "NEW",
+         "menuStatus": 1,
+         "menuL1Name": "Holi Collection",
+         "menuL1LinkRewrite": "/shop/-collections?source=menu&page=1",
+         "menuL0Name": "Others",
+         "menuL0LinkRewrite": "/c/collections?source=menu&page=1",
+         "device": "desktop",
+         "gender": "Home",
+         "genderCategoryId": 12,
+         "categoryStatus": 1,
+         "parentCategoryName": "Collections",
+         "parentCategoryId": 454,
+         "stage": 3,
+         "shopId": 6,
+         "shopName": "Van Heusen",
+         "includedInMenu": 0,
+         "categorySuggestions": "",
+         "groupId": 4640,
+         "parentCategoryLinkRewrite": "collections",
+         "isHomePageCollection": 0,
+         "isLookBookCollection": 0,
+         "menuL0LinkId": 1265,
+         "menuL1LinkId": 4640,
+         "menuL2LinkId": 98498,
+         "restriction": "No_restriction",
+         "categoryType": null,
+         "heading": null,
+         "tagLine": null,
+         "pageType": "/c/",
+         "sizePermits": "",
+         "newCatalogueCount": 1,
+         "totalProductsCount": 1,
+         "media": {
+          "banners": [],
+          "menu": [],
+          "promotionalBanners": [],
+          "pageBreakers": [],
+          "menuHover": [],
+          "genderPageBanners": []
+         },
+         "hierarchy": [
+          {
+           "position": 1,
+           "id": 454,
+           "name": "Home",
+           "linkRewrite": "",
+           "fulLink": ""
+          },
+          {
+           "position": 2,
+           "id": 454,
+           "name": "Collections",
+           "linkRewrite": "collections",
+           "fulLink": "c/collections"
+          },
+          {
+           "position": 3,
+           "id": 19217,
+           "name": "Simply Structured",
+           "linkRewrite": "simply-structured",
+           "fulLink": "c/simply-structured"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "products": [
+   {
+    "products": {
+     "total": {
+      "value": 10000,
+      "relation": "gte"
+     },
+     "max_score": 0,
+     "hits": [
+      {
+       "_index": "flyte_production_products_v2",
+       "_id": "538236",
+       "_score": 0,
+       "_ignored": [
+        "CustomerCareDetails.keyword"
+       ],
+       "_source": {
+        "ProductViews": 0,
+        "OrdersCount": 0,
+        "ProductID": 538236,
+        "StyleCode": "ILTS1LWSHG55415",
+        "Price": "699.000000",
+        "PublishedDate": "2020-08-31 13:19:50",
+        "FirstInStock": "2020-08-31 13:19:50",
+        "IsReturnable": 1,
+        "Name": "Antiviral Full Sleeve Tee",
+        "Description": "Elevate your loungewear collection with this Van Heusen Intimates relaxed fit top in a stunning honey gold hue. Featuring a classic round neckline and full sleeves, it blends comfort with an effortlessly chic aesthetic. The breathable fabric ensures all-day ease, making it perfect for casual outings or cozy nights in. Embrace elegance and sophistication while indulging in this stylish essential. Ideal for layering or wearing solo, this piece is a must-have!",
+        "ShortDescription": "This round neck full sleeve t-shirt is treated with HeiQ Antiviral finish that reduces &ge; 99% viral activity in 2 hours & &ge; 92% viral activity in 1 hour as tested by labs*. Lycra Stretch fabric gives freedom of movement and the breathable cotton fabric keeps you comfortable all day long.",
+        "LinkRewrite": "antiviral-full-sleeve-tee",
+        "MetaTitle": "Buy Women Honey Gold Round Neck Online - 538236 | Van Heusen",
+        "DefaultCategoryID": 5078,
+        "CategoryGroupID": null,
+        "DefaultCategoryName": "T-Shirts",
+        "DefaultCategoryLinkRewrite": "women-t-shirts",
+        "Active": 1,
+        "ShopID": 6,
+        "ManufacturerInfo": "Aditya Birla Lifestyle Brands Limited,<br/>Divyashree Technopolis Ground floor, KH No: 118/110/1, Building 2,<br/>Yemalur Post, Off HAL Airport Road,<br/>Bengaluru 560037",
+        "CountryOfOrigin": "India",
+        "MonthAndYearOfManufacturer": "5/2020",
+        "CustomerCareDetails": "Contact Customer Care Executive,<br/>Aditya Birla Lifestyle Brands Limited,<br/>Divyashree Technopolis Ground floor, KH No: 118/110/1, Building 2,<br/>Yemalur Post, Off HAL Airport Road, Bengaluru 560037<br/>Contact Number : 8105060501<br/>(10 AM to 7 PM IST Daily)<br/>Email ID: HAPPYTOHELP@ABLBL.IN",
+        "ShopIDs": [
+         1,
+         6,
+         17
+        ],
+        "GenderID": 24,
+        "Gender": "Women",
+        "GenderLinkRewrite": "women",
+        "Features": {
+         "Brand": "Van Heusen",
+         "Color": "Honey Gold",
+         "ColorGroup": "Yellow Ochre",
+         "ColorHex": "#BF7300",
+         "CustomerStyleCode": "55415",
+         "Fabric": "95% Cotton and 5% Elastane",
+         "Fit": "Relaxed Fit",
+         "Neck": "Round Neck",
+         "Sleeves": "Full Sleeves",
+         "Subbrand": "Van Heusen Intimates",
+         "ModelSize": ""
+        },
+        "PDPEnabledFeatures": [
+         {
+          "Position": 1,
+          "DisplayName": "ColorHex",
+          "FeatureName": "ColorHex",
+          "FeatureValueName": "#BF7300"
+         },
+         {
+          "Position": 2,
+          "DisplayName": "Brand",
+          "FeatureName": "Brand",
+          "FeatureValueName": "Van Heusen"
+         },
+         {
+          "Position": 3,
+          "DisplayName": "Sub brand",
+          "FeatureName": "Subbrand",
+          "FeatureValueName": "Van Heusen Intimates"
+         },
+         {
+          "Position": 4,
+          "DisplayName": "Fit",
+          "FeatureName": "Fit",
+          "FeatureValueName": "Relaxed Fit"
+         },
+         {
+          "Position": 8,
+          "DisplayName": "Colour",
+          "FeatureName": "Color",
+          "FeatureValueName": "Honey Gold"
+         },
+         {
+          "Position": 13,
+          "DisplayName": "Sleeve Length",
+          "FeatureName": "Sleeves",
+          "FeatureValueName": "Full Sleeves"
+         },
+         {
+          "Position": 26,
+          "DisplayName": "Neck",
+          "FeatureName": "Neck",
+          "FeatureValueName": "Round Neck"
+         },
+         {
+          "Position": 94,
+          "DisplayName": "CustomerStyleCode",
+          "FeatureName": "CustomerStyleCode",
+          "FeatureValueName": 55415
+         },
+         {
+          "Position": 108,
+          "DisplayName": "BriefFeatures",
+          "FeatureName": "BriefFeatures",
+          "FeatureValueName": "Stretchable"
+         },
+         {
+          "Position": 110,
+          "DisplayName": "WashCareIcons",
+          "FeatureName": "WashCareIcons",
+          "FeatureValueName": "Do Not Bleach,Do Not Dry Clean,Wash with Like Colours,Tumble Dry Low,Low Iron,Do Not Iron on Label / Embroidery"
+         },
+         {
+          "Position": 114,
+          "DisplayName": "Color Group",
+          "FeatureName": "ColorGroup",
+          "FeatureValueName": "Yellow Ochre"
+         },
+         {
+          "Position": 114,
+          "DisplayName": "T Shirt Length",
+          "FeatureName": "TShirtLength",
+          "FeatureValueName": "Perfect Long"
+         }
+        ],
+        "Discount": {
+         "Type": "percentage",
+         "Amount": 35,
+         "StartDate": "2026-12-17 20:00:00",
+         "EndDate": "2027-03-31 23:30:00"
+        },
+        "SellingPrice": "454.00",
+        "SimilarProducts": "",
+        "Media": {
+         "Images": [
+          {
+           "Extension": "jpg",
+           "360Image": 0,
+           "WaBFlag": 0,
+           "Position": 1,
+           "ID": 4195484,
+           "SFO": 1,
+           "Name": "538236-4195484"
+          },
+          {
+           "Extension": "jpg",
+           "360Image": 0,
+           "WaBFlag": 0,
+           "Position": 2,
+           "ID": 4195487,
+           "SFO": 1,
+           "Name": "538236-4195487"
+          },
+          {
+           "Extension": "jpg",
+           "360Image": 0,
+           "WaBFlag": 0,
+           "Position": 3,
+           "ID": 4195485,
+           "SFO": 1,
+           "Name": "538236-4195485"
+          }
+         ],
+         "Swatch": "538236-4195486",
+         "SwatchExtension": "jpg",
+         "Videos": []
+        },
+        "Sizes": [
+         {
+          "IsDefault": 1,
+          "HSN": "61091000",
+          "Discount": {
+           "StartDate": "2026-12-17 20:00:00",
+           "Type": "percentage",
+           "Amount": 35,
+           "EndDate": "2027-03-31 23:30:00"
+          },
+          "ArticleCode": "0",
+          "StoreIds": [],
+          "Reference": "ILTS1LWSHG55415_ILTS1LWSHG55415_S",
+          "Quantity": 1,
+          "Sequence": 4,
+          "DollarDiscount": {},
+          "SellerIds": [
+           "ABFRL"
+          ],
+          "Name": "S",
+          "SellingPrice": "454.00",
+          "DollarSellingPrice": "0.00",
+          "EAN": "8905189799146",
+          "Price": "699.00",
+          "TaxClassificationOnArt": 1,
+          "ID": 2868688,
+          "DollarPrice": "0.00"
+         },
+         {
+          "IsDefault": 0,
+          "HSN": "61091000",
+          "Discount": {
+           "StartDate": "2026-12-17 20:00:00",
+           "Type": "percentage",
+           "Amount": 35,
+           "EndDate": "2027-03-31 23:30:00"
+          },
+          "ArticleCode": "0",
+          "StoreIds": [],
+          "Reference": "ILTS1LWSHG55415_ILTS1LWSHG55415_M",
+          "Quantity": 0,
+          "Sequence": 5,
+          "DollarDiscount": {},
+          "SellerIds": [
+           "ABFRL"
+          ],
+          "Name": "M",
+          "SellingPrice": "454.00",
+          "DollarSellingPrice": "0.00",
+          "EAN": "8905189799153",
+          "Price": "699.00",
+          "TaxClassificationOnArt": 1,
+          "ID": 2868689,
+          "DollarPrice": "0.00"
+         },
+         {
+          "IsDefault": 0,
+          "HSN": "61091000",
+          "Discount": {
+           "StartDate": "2026-12-17 20:00:00",
+           "Type": "percentage",
+           "Amount": 35,
+           "EndDate": "2027-03-31 23:30:00"
+          },
+          "ArticleCode": "0",
+          "StoreIds": [],
+          "Reference": "ILTS1LWSHG55415_ILTS1LWSHG55415_L",
+          "Quantity": 0,
+          "Sequence": 6,
+          "DollarDiscount": {},
+          "SellerIds": [
+           "ABFRL"
+          ],
+          "Name": "L",
+          "SellingPrice": "454.00",
+          "DollarSellingPrice": "0.00",
+          "EAN": "8905189799160",
+          "Price": "699.00",
+          "TaxClassificationOnArt": 1,
+          "ID": 2868690,
+          "DollarPrice": "0.00"
+         },
+         {
+          "IsDefault": 0,
+          "HSN": "61091000",
+          "Discount": {
+           "StartDate": "2026-12-17 20:00:00",
+           "Type": "percentage",
+           "Amount": 35,
+           "EndDate": "2027-03-31 23:30:00"
+          },
+          "ArticleCode": "0",
+          "StoreIds": [],
+          "Reference": "ILTS1LWSHG55415_ILTS1LWSHG55415_XL",
+          "Quantity": 0,
+          "Sequence": 7,
+          "DollarDiscount": {},
+          "SellerIds": [
+           "ABFRL"
+          ],
+          "Name": "XL",
+          "SellingPrice": "460.00",
+          "DollarSellingPrice": "0.00",
+          "EAN": "8905189799177",
+          "Price": "709.00",
+          "TaxClassificationOnArt": 1,
+          "ID": 2868691,
+          "DollarPrice": "0.00"
+         },
+         {
+          "IsDefault": 0,
+          "HSN": "61091000",
+          "Discount": {
+           "StartDate": "2026-12-17 20:00:00",
+           "Type": "percentage",
+           "Amount": 35,
+           "EndDate": "2027-03-31 23:30:00"
+          },
+          "ArticleCode": "0",
+          "StoreIds": [],
+          "Reference": "ILTS1LWSHG55415_ILTS1LWSHG55415_XXL",
+          "Quantity": 0,
+          "Sequence": 8,
+          "DollarDiscount": {},
+          "SellerIds": [],
+          "Name": "XXL",
+          "SellingPrice": "460.00",
+          "DollarSellingPrice": "0.00",
+          "EAN": "8905189799184",
+          "Price": "709.00",
+          "TaxClassificationOnArt": 1,
+          "ID": 2868692,
+          "DollarPrice": "0.00"
+         }
+        ],
+        "Quantity": 1
+       }
+      }
+     ]
+    },
+    "aggregations": {
+     "categories": {
+      "buckets": {
+       "19023": {
+        "doc_count": 2
+       },
+       "19024": {
+        "doc_count": 2
+       },
+       "19025": {
+        "doc_count": 2
+       },
+       "19217": {
+        "doc_count": 1
+       }
+      }
+     }
+    },
+    "categoryId": 1,
+    "similarProductIds": ""
+   }
+  ],
+  "esQueryObj": {
+   "from": 0,
+   "size": 1,
+   "_source": [
+    "FirstInStock",
+    "LastInStockOut",
+    "ProductID",
+    "Active",
+    "SimilarProducts",
+    "Quantity",
+    "IsReturnable",
+    "OrdersCount",
+    "Name",
+    "LinkRewrite",
+    "Media",
+    "Price",
+    "SellingPrice",
+    "Discount",
+    "Sizes",
+    "Description",
+    "ShortDescription",
+    "GenderID",
+    "StyleCode",
+    "MetaTitle",
+    "Color",
+    "Features",
+    "PDPEnabledFeatures",
+    "DefaultCategoryID",
+    "CategoryGroupID",
+    "DefaultCategoryName",
+    "DefaultCategoryLinkRewrite",
+    "GenderLinkRewrite",
+    "GenderName",
+    "Gender",
+    "MonthAndYearOfManufacturer",
+    "ManufacturerInfo",
+    "CustomerCareDetails",
+    "bestSeller",
+    "ProductViews",
+    "PublishedDate",
+    "onlineExclusive",
+    "CountryOfOrigin",
+    "ShopID",
+    "ShopIDs"
+   ],
+   "query": {
+    "bool": {
+     "filter": [
+      {
+       "term": {
+        "ShopIDs": {
+         "value": 6
+        }
+       }
+      },
+      {
+       "range": {
+        "Active": {
+         "gt": 0
+        }
+       }
+      },
+      {
+       "range": {
+        "Quantity": {
+         "gt": 0
+        }
+       }
+      },
+      {
+       "nested": {
+        "path": "Sizes",
+        "query": {
+         "range": {
+          "Sizes.Quantity": {
+           "gt": 0
+          }
+         }
+        }
+       }
+      }
+     ],
+     "must_not": [
+      {
+       "term": {
+        "CategoryIDs": 158
+       }
+      }
+     ]
+    }
+   },
+   "sort": [
+    {
+     "_score": {
+      "order": "desc"
+     }
+    }
+   ],
+   "aggs": {
+    "categories": {
+     "filters": {
+      "filters": {
+       "19023": {
+        "term": {
+         "CategoryIDs": 19023
+        }
+       },
+       "19024": {
+        "term": {
+         "CategoryIDs": 19024
+        }
+       },
+       "19025": {
+        "term": {
+         "CategoryIDs": 19025
+        }
+       },
+       "19217": {
+        "term": {
+         "CategoryIDs": 19217
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

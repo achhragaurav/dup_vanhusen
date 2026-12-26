@@ -1,0 +1,34 @@
+[
+  {
+    "width": 1440,
+    "top": 568,
+    "cardsCompared": 8,
+    "total": 207,
+    "gridPixels": 478080,
+    "changed": 0
+  },
+  {
+    "width": 1024,
+    "top": 579,
+    "cardsCompared": 8,
+    "total": 207,
+    "gridPixels": 328704,
+    "changed": 10
+  },
+  {
+    "width": 768,
+    "top": 620,
+    "cardsCompared": 8,
+    "total": 207,
+    "gridPixels": 215040,
+    "changed": 236
+  },
+  {
+    "width": 375,
+    "top": 405,
+    "cardsCompared": 4,
+    "total": 207,
+    "gridPixels": 152625,
+    "changed": 6871
+  }
+]

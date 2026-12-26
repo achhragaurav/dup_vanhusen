@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="72px" height="72px" viewBox="0 0 72 72" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="loading-spinner">
+    <title>3A0EAF9F-C8C2-4C77-87E0-22459B1ED6DA</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#C59A37" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="loader" transform="translate(1.000000, 1.000000)">
+            <circle id="Oval-Copy-7" stroke="#FFFFFF" cx="35" cy="35" r="35"></circle>
+            <path d="M35,0 C15.6700338,0 0,15.6700338 0,35" id="Path-Copy" stroke="url(#linearGradient-1)" stroke-linecap="round"></path>
+        </g>
+    </g>
+</svg>
