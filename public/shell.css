@@ -54,6 +54,8 @@
   color: #c59a37;
 }
 .shell-dialog .shell-message,
+/* Match the composited text rendering in the reference footer. */
+footer { transform: translateZ(0) }
 footer .shell-message {
   font: 400 12px/1.35 Inter, sans-serif;
   margin-top: 8px;

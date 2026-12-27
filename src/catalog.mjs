@@ -31,6 +31,7 @@ export function listingUrl(pathname,params){
     url.searchParams.set('orderby',availableSorts.has(sort)?sort:'popular');
     url.searchParams.set('orderway',params.get('orderway')==='desc'?'desc':'asc');
   }
+  if(pathname==='/c/search')url.searchParams.set('search_query',(params.get('search_query')||'').trim().slice(0,100));
   // The storefront tests the raw parameter name before decoding the value.
   // Encoding the brackets as %5B%5D silently requests the whole catalog.
   if(filters.length)url.search+='&fp[]='+encodeURIComponent(filters.join('|'));
@@ -41,7 +42,7 @@ function lookupKey(target){
   const p=target.searchParams;
   const sort=p.get('orderby')||'popular',dir=p.get('orderway')||'asc';
   const filters=(p.get('fp[]')||'').split('|').sort();
-  return JSON.stringify([target.pathname,p.get('page')||'1',sort,dir,filters]);
+  return JSON.stringify([target.pathname,p.get('page')||'1',sort,dir,filters,p.get('search_query')]);
 }
 
 const snapshots=new Map();
@@ -132,7 +133,8 @@ async function detail(href){
   const response=await fetch(source+href,{redirect:'error',signal:AbortSignal.timeout(4500)});
   if(!response.ok)return null;
   const info=pageProps(await response.text());
-  return compactProduct(info.product);
+  const product=compactProduct(info.product);
+  return product&&{...product,pageTitle:info.pageTitle};
 }
 
 const words=text=>text.toLowerCase().split(/[^a-z0-9]+/).filter(v=>v&&!['all','for','and','by','van','heusen','collection'].includes(v)).map(v=>v.replace(/s$/,''));
@@ -162,11 +164,18 @@ export async function catalogApi(url){
     return {id,href,images,name:href.slice(3,-6-id.length).replaceAll('-',' '),sizes:[],features:{},breadcrumbs:[],brand:'Van Heusen',unavailable:true};
   }
   if(url.pathname!=='/api/catalog/list')return null;
-  if(href==='/c/search')return localResults(href,(params.get('search_query')||'').trim().slice(0,100));
+  if(href==='/c/search'){
+    const target=listingUrl(href,params);
+    const query=target.searchParams.get('search_query');
+    if(query){
+      const result=await cached(lookupKey(target),()=>browse(target));
+      if(result)return {...result,title:result.title||'Search results for “'+query+'”'};
+    }
+    return localResults(href,query);
+  }
   if(!/^\/(?:c|shop|b)\/[a-zA-Z0-9_-]+$/.test(href)||!categories.has(href))return null;
   const target=listingUrl(href,params), saved=lists.get(href);
   const snapshot=snapshots.get(lookupKey(target));
-  if(saved&&!target.search&&!snapshot)return saved;
   // Reuse captured continuation pages only while the current first page
   // agrees with the capture. A changed count or ranking requires fresh pages.
   if(snapshot&&Number(target.searchParams.get('page'))>1){
@@ -182,6 +191,7 @@ export async function catalogApi(url){
   const live=await cached(lookupKey(target),()=>browse(target));
   if(live)return live;
   if(snapshot)return {...snapshot,fromSnapshot:true};
+  if(saved&&!target.search)return saved;
   if(Number(target.searchParams.get('page'))>1)throw new Error('Could not retrieve the next page');
   return {...(saved||localResults(href)),local:true};
 }

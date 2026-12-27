@@ -14,6 +14,18 @@ function request(path){
   return catalogApi(url);
 }
 
+test('search preserves the query through filtering and falls back to matching saved items offline',async()=>{
+  const params=new URLSearchParams({search_query:'  black & blue  ',page:'2','fp[]':'Category__fq:Jeans'});
+  const url=listingUrl('/c/search',params);
+  assert.equal(url.searchParams.get('search_query'),'black & blue');
+  assert.equal(url.searchParams.get('page'),'2');
+  assert.ok(url.search.includes('&fp[]=Category__fq%3AJeans'));
+  const result=await request('/c/search?search_query=black+heels');
+  assert.ok(result.local);
+  assert.ok(result.items.some(item=>item.id==='39689459'));
+  assert.ok(result.items.every(item=>/black/i.test(item.name+' '+item.href)));
+});
+
 test('catalog upstream receives literal brackets and encoded filter values',()=>{
   assert.equal(paths.length,13);
   for(const path of paths){

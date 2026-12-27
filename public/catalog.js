@@ -243,7 +243,7 @@ async function listing(main){
     const current=++revision
     page=1
     urlState()
-    if(location.pathname==='/c/search'){render();return}
+    if(location.pathname==='/c/search'&&source.local){render();return}
     grid.setAttribute('aria-busy','true')
     more.hidden=true
     const data=await readCatalog('list',params).catch(()=>null)
@@ -330,7 +330,7 @@ async function listing(main){
 function productPage(main,p){
   if(!p)return unavailable(main)
   main.innerHTML=phone()?layout.mPdp:layout.pdp
-  document.title=p.name+' | Van Heusen'
+  document.title=p.pageTitle||'Buy '+p.name+' Online - '+p.id+' | Van Heusen'
   breadcrumb(main,p.breadcrumbs||[],true)
   setText(main,'PDPDetails_productTitle_name',p.name)
   setText(main,'Color_pdpColor_text_value',p.color||'')
@@ -340,7 +340,7 @@ function productPage(main,p){
   const prices=el(main,'PDPDetails_prodPrice_content_priceWrap')
   prices.innerHTML=p.unavailable?'Currently unavailable':'<span class="price">'+money(Number(p.price).toFixed(2))+'</span>'+(p.discount?'<span class="PDPDetails_prodPrice_content_priceLabel__nBwo8">MRP</span><s class="actual-price">'+money(Number(p.mrp).toFixed(2))+'</s><span class="discount">'+p.discount+'% OFF</span>':'')
   const gallery=el(main,'PDPMedia_pdpMediaContainer')
-  if(p.noGallery)gallery.hidden=true
+  gallery.hidden=!p.images.length
   gallery.innerHTML='<div class="cat-gallery">'+p.images.map((src,i)=>'<button type="button" data-photo="'+i+'"><img width="487" height="731" loading="'+(i<2?'eager':'lazy')+'" src="'+esc(img(src,730))+'" alt="'+esc(p.name)+'"></button>').join('')+'</div>'
   if(phone()){
     gallery.classList.add('cat-mobile-gallery')

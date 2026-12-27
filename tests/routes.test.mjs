@@ -56,6 +56,7 @@ for(const device of ['desktop','mobile']){
 }
 
 test('catalog endpoint rejects unknown category and product identifiers',async()=>{
+  process.env.CATALOG_OFFLINE='1';
   const {catalogApi}=await import('../src/catalog.mjs');
   assert.equal(await catalogApi(new URL('http://localhost/api/catalog/product?path=/p/unknown-1.html')),null);
   assert.equal(await catalogApi(new URL('http://localhost/api/catalog/list?path=/c/unknown-test')),null);

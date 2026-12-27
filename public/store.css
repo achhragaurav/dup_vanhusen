@@ -15,11 +15,12 @@ main.application-wrapper:empty { min-height:100vh }
 .empty-bag h3{font:26px/41px Oswald;text-transform:uppercase;margin:0 auto 20px;max-width:1240px}
 .bag-picks{display:flex;overflow:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 10px 40px;margin-left:max(0px,calc(50% - 625px))}
 .bag-picks article{flex:0 0 295.55px;position:relative;scroll-snap-align:start;padding:0 10px;scroll-margin-left:10px;font:14px/20px Oswald}
-.bag-picks article a>img{display:block;width:100%;height:auto;margin-bottom:10px}
-.bag-picks article button{position:absolute;right:12px;top:0;border:0;padding:0;background:none;cursor:pointer}
+.bag-picks article a>img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;margin-bottom:10px}
+.bag-picks article button{position:absolute;right:10px;top:0;border:0;padding:0;background:none;cursor:pointer}
 .bag-picks article button[aria-pressed=true]{filter:invert(20%) sepia(99%) saturate(5000%)}
 .bag-picks small{color:#888}.bag-picks span{color:#b0725d}
-.bag-picks small{display:block}
+.bag-picks small{display:block;text-transform:uppercase}
+.bag-picks strong{text-transform:uppercase;border-radius:0 2px 2px 0}
 .bag-picks strong{position:absolute;top:10px;left:10px;background:linear-gradient(105deg,#333,#000);color:white;padding:4px 10px;font:500 11px/17px Oswald}
 .bag-carousel{position:relative}
 .bag-carousel>button{position:absolute;top:265px;left:max(0px,calc(50% - 624px));width:45px;height:45px;box-shadow:0 2px 7px #0003;background:white;border:0;border-radius:50%;font:25px/45px Inter;cursor:pointer}
